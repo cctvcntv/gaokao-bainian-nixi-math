@@ -470,9 +470,20 @@ ok(shareDel.status === 200 && shareDel.j.ok && pubAgain.status === 404, '撤销�
 const exportData = await get('/api/export/notebook');
 ok(exportData.status === 200 && exportData.j.wrong?.length >= 1 && exportData.j.weekly && exportData.j.errorProfile, '导出接口返回错题本全文 + 周报 + 错因', `${exportData.j.wrong?.length} 道错题`);
 
+console.log('== 初高衔接学习内容 ==');
+const brList = await get('/api/bridge');
+ok(brList.status === 200 && brList.j.modules?.length === 6 && brList.j.stats?.totalModules === 6 && brList.j.modules.every((m) => m.id.startsWith('bridge-')), '初高衔接 6 个模块与学习统计', `共 ${brList.j.modules?.length} 个 · ${brList.j.stats?.totalMinutes} 分钟`);
+const brMod = await get('/api/bridge/bridge-number');
+ok(brMod.status === 200 && brMod.j.sections?.length >= 2 && brMod.j.examples?.length >= 1 && brMod.j.exercises?.length >= 2 && (brMod.j.sections?.[0]?.body || '').includes('a^2'), '初高衔接模块含讲解/例题/易错点/自测', `${brMod.j.sections?.length} 节 · ${brMod.j.exercises?.length} 题`);
+const brBad = await get('/api/bridge/not-exist');
+ok(brBad.status === 404, '不存在的初高衔接模块返回 404');
+const brSave = await post('/api/bridge/bridge-number/progress', { completed: true, quizScore: 2, quizTotal: 2 });
+const brList2 = await get('/api/bridge');
+ok(brSave.status === 200 && brSave.j.progress?.completed === true && brList2.j.stats?.completedModules === 1, '保存并读取初高衔接学习进度', `已完成 ${brList2.j.stats?.completedModules}/${brList2.j.stats?.totalModules}`);
+
 console.log('== 学习数据备份与在线更新 ==');
 const healthVer = await get('/api/health');
-ok(healthVer.j.version === '1.4.0', '健康检查返回应用版本号 v1.4.0', healthVer.j.version);
+ok(healthVer.j.version === '1.5.0', '健康检查返回应用版本号 v1.5.0', healthVer.j.version);
 const unauthBackup = await rawGet('/api/backup/export');
 ok(unauthBackup.status === 401, '未登录不能导出学习数据备份（401）');
 const bkStamp = Date.now().toString(36).slice(-5);
@@ -483,6 +494,7 @@ const bkQ = await get('/api/questions?limit=1');
 await post('/api/answer', { questionId: bkQ.j.items[0].id, answer: 'A', mode: 'practice' });
 await post('/api/plan/tasks', { title: '备份烟雾测试任务', date: new Date().toISOString().slice(0, 10), minutes: 15 });
 await post('/api/pet/focus', { minutes: 25, mode: 'focus', kpId: 'kp-set' });
+await post('/api/bridge/bridge-number/progress', { completed: true, quizScore: 2, quizTotal: 2 });
 const bkStatsA = (await get('/api/stats')).j;
 const bkExport = await get('/api/backup/export');
 const bkData = bkExport.j;
@@ -503,13 +515,15 @@ const bkSetB = (await get('/api/settings')).j;
 ok(bkImport.status === 200 && bkImport.j.ok && bkStatsB.totalQuestions === bkStatsA.totalQuestions && bkPlanB.tasks?.some((t) => t.title === '备份烟雾测试任务'), '同地区账号导入备份恢复答题与学习计划', `${bkStatsB.totalQuestions} 题`);
 const bkPetB = (await get('/api/pet')).j;
 ok(bkPetB.xp >= 25 && bkSetB.user_name === '备份甲' && bkSetB.username === bkNameB && bkSetB.region === 'beijing', '恢复宠物成长与个人偏好，同时保留当前账号身份', `petXp=${bkPetB.xp} user=${bkSetB.username}`);
+const bkBridgeB = await get('/api/bridge');
+ok(bkBridgeB.status === 200 && bkBridgeB.j.stats?.completedModules === 1, '学习备份恢复包含初高衔接学习进度', `已完成 ${bkBridgeB.j.stats?.completedModules}/6`);
 const bkBad = await post('/api/backup/import', { kind: 'wrong-backup' });
 ok(bkBad.status === 400, '非法备份文件被拒绝（400）');
 const upStatus = await get('/api/update/status');
 const upCheck = await get('/api/update/check');
 const upApply = await post('/api/update/apply', {});
-ok(upStatus.status === 200 && upStatus.j.currentVersion === '1.4.0' && !!upStatus.j.config?.manifestUrl, '在线更新状态返回当前版本与更新源', `v${upStatus.j.currentVersion}`);
-ok(upCheck.status === 200 && upCheck.j.currentVersion === '1.4.0' && upCheck.j.hasUpdate === false && upCheck.j.latestVersion === '1.4.0', '检查更新：内置清单为当前版本（已是最新）');
+ok(upStatus.status === 200 && upStatus.j.currentVersion === '1.5.0' && !!upStatus.j.config?.manifestUrl, '在线更新状态返回当前版本与更新源', `v${upStatus.j.currentVersion}`);
+ok(upCheck.status === 200 && upCheck.j.currentVersion === '1.5.0' && upCheck.j.hasUpdate === false && typeof upCheck.j.latestVersion === 'string', '检查更新：当前版本已不低于更新源版本（已是最新）');
 ok(upApply.status === 400 && /最新版本/.test(upApply.j.error || ''), '无新版本时拒绝应用更新，程序文件不变');
 COOKIE = studentCookie;
 

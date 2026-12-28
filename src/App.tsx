@@ -3,7 +3,7 @@ import { Routes, Route, NavLink, useLocation, Navigate } from 'react-router-dom'
 import { AuthProvider, useAuth } from './auth';
 import LoginPage from './pages/LoginPage';
 import {
-  Home, Map as MapIcon, Library, Timer, RotateCcw, Rocket, Sparkles, Video, BarChart3, Settings, User, Flame, GraduationCap, CalendarCheck, Flag, Swords, Layers, TrendingUp, Database,
+  Home, Map as MapIcon, Library, Timer, RotateCcw, Rocket, Sparkles, Video, BarChart3, Settings, User, Flame, GraduationCap, CalendarCheck, Flag, Swords, Layers, TrendingUp, Database, BookOpen,
 } from 'lucide-react';
 import { apiGet } from './api';
 import { ToastProvider } from './components/ui';
@@ -30,10 +30,12 @@ import WeeklyPage from './pages/WeeklyPage';
 import ParentPage from './pages/ParentPage';
 import ExportPage from './pages/ExportPage';
 import BackupPage from './pages/BackupPage';
+import BridgePage from './pages/BridgePage';
 import LicenseRequiredModal from './components/LicenseRequiredModal';
 
 const NAV_LEARN = [
   { to: '/', label: '今日学习', icon: Home, end: true },
+  { to: '/bridge', label: '初高衔接', icon: BookOpen },
   { to: '/plan', label: '学习计划', icon: CalendarCheck },
   { to: '/campaign', label: '百日作战', icon: Flag },
   { to: '/map', label: '学习地图', icon: MapIcon },
@@ -186,6 +188,7 @@ function Gated() {
         <Route path="/weekly" element={<WeeklyPage />} />
         <Route path="/export" element={<ExportPage />} />
         <Route path="/backup" element={<BackupPage />} />
+        <Route path="/bridge" element={<BridgePage />} />
         <Route path="/settings" element={<SettingsPage />} />
         <Route path="/me" element={<MePage />} />
         <Route path="/login" element={<Navigate to="/" replace />} />

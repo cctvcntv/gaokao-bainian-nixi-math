@@ -29,6 +29,7 @@ import { getLicenseStatus, publicLicenseStatus } from './licenseService.js';
 import { getAppVersion } from './version.js';
 import { getBackupSummary, exportUserData, importUserData } from './backup.js';
 import { checkUpdate, applyUpdate, getUpdateConfig, getUpdateState, restartServer } from './update.js';
+import { getBridgeModules, getBridgeModule, saveBridgeProgress } from './bridge.js';
 
 initSchema();
 const importResult = importCorpus();
@@ -499,6 +500,19 @@ app.post('/api/backup/import', wrap(async (req, res) => {
   res.json(r);
 }));
 
+// ---------- 初高衔接学习内容 ----------
+app.get('/api/bridge', wrap(async (req, res) => {
+  res.json(getBridgeModules(req.uid));
+}));
+app.get('/api/bridge/:id', wrap(async (req, res) => {
+  const m = getBridgeModule(req.uid, String(req.params.id || ''));
+  if (!m) return res.status(404).json({ error: '初高衔接模块不存在' });
+  res.json(m);
+}));
+app.post('/api/bridge/:id/progress', wrap(async (req, res) => {
+  res.json(saveBridgeProgress(req.uid, String(req.params.id || ''), req.body || {}));
+}));
+
 // ---------- 在线更新（下载并校验更新包，替换 server/dist/package.json 后自动重启） ----------
 app.get('/api/update/status', wrap(async (req, res) => {
   res.json({ currentVersion: getAppVersion(), config: getUpdateConfig(), state: getUpdateState() });
@@ -572,7 +586,7 @@ app.post('/api/license/activate', wrap(async (req, res) => {
 }));
 
 app.post('/api/settings/reset', wrap(async (req, res) => {
-  for (const t of ['attempts', 'mastery', 'review_items', 'daily', 'achievements', 'exams', 'plan_tasks', 'focus_sessions', 'score_snapshots', 'share_links', 'streak_state', 'flashcard_reviews', 'quick_quizzes', 'campaign_badges']) {
+  for (const t of ['attempts', 'mastery', 'review_items', 'daily', 'achievements', 'exams', 'plan_tasks', 'focus_sessions', 'score_snapshots', 'share_links', 'streak_state', 'flashcard_reviews', 'quick_quizzes', 'campaign_badges', 'bridge_progress']) {
     db.prepare(`DELETE FROM ${t} WHERE user_id=?`).run(req.uid);
   }
   db.prepare("UPDATE pet SET xp=0, total_sessions=0, total_minutes=0, last_focus_date=NULL, updated_at=NULL WHERE user_id=?").run(req.uid);

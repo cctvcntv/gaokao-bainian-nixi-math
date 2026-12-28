@@ -6,7 +6,20 @@ import rehypeKatex from 'rehype-katex';
 import { Star, CheckCircle2, X, Loader2 } from 'lucide-react';
 
 /* ---------------- Markdown ---------------- */
-export function Markdown({ children, className = '' }: { children: string; className?: string }) {
+export function Markdown({ children, className = '', inline = false }: { children: string; className?: string; inline?: boolean }) {
+  if (inline) {
+    return (
+      <span className={`md md-inline ${className}`}>
+        <ReactMarkdown
+          remarkPlugins={[remarkMath, remarkGfm]}
+          rehypePlugins={[[rehypeKatex, { throwOnError: false, strict: false }]]}
+          components={{ p: ({ children: c }) => <>{c}</> }}
+        >
+          {children || ''}
+        </ReactMarkdown>
+      </span>
+    );
+  }
   return (
     <div className={`md ${className}`}>
       <ReactMarkdown

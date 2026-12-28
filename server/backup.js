@@ -26,6 +26,7 @@ export const BACKUP_TABLES = {
   flashcard_reviews: ['card_id', 'due_date', 'interval_days', 'ease', 'repetitions', 'last_known', 'last_at'],
   quick_quizzes: ['score', 'total', 'detail', 'created_at'],
   campaign_badges: ['badge_id', 'unlocked_at'],
+  bridge_progress: ['module_id', 'completed', 'quiz_score', 'quiz_total', 'updated_at'],
 };
 
 const PREF_KEYS = ['user_name', 'exam_date', 'daily_minutes', 'target_score'];
