@@ -1,0 +1,370 @@
+{
+  "region": "guizhou",
+  "year": 2024,
+  "paper": "2024年普通高等学校招生全国统一考试（新课标Ⅱ卷）数学（贵州新高考卷）",
+  "sourceUrls": [
+    "https://static-gkcx.gaokao.cn/upload/zhenti/20240609/1717916348_1990.pdf",
+    "http://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202406/20240613032717_L1o5MA.pdf"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "贵州自 2024 年起新高考使用新课标Ⅱ卷。8 单选×5 + 3 多选×6 + 3 填空×5 + 5 解答（13/15/15/17/17）。原卷附答案与解析，slot 按贵州卷得分位映射。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 19,
+    "got": 19
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "已知 $z=-1-\\mathrm{i}$，则 $|z|=$（　　）",
+      "options": [
+        "$0$",
+        "$1$",
+        "$\\sqrt{2}$",
+        "$2$"
+      ],
+      "answer": "C",
+      "explanation": "由复数模的定义，$|z|=\\sqrt{(-1)^2+(-1)^2}=\\sqrt{2}$，故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-logic"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "已知命题 $p:\\forall x\\in\\mathbf{R},\\ |x+1|>1$；命题 $q:\\exists x>0,\\ x^3=x$，则（　　）",
+      "options": [
+        "$p$ 和 $q$ 都是真命题",
+        "$\\neg p$ 和 $q$ 都是真命题",
+        "$p$ 和 $\\neg q$ 都是真命题",
+        "$\\neg p$ 和 $\\neg q$ 都是真命题"
+      ],
+      "answer": "B",
+      "explanation": "对 $p$，取 $x=-1$，则 $|x+1|=0<1$，故 $p$ 为假命题，$\\neg p$ 为真命题；对 $q$，取 $x=1>0$，有 $1^3=1$，故 $q$ 为真命题，$\\neg q$ 为假命题。因此 $\\neg p$ 和 $q$ 都是真命题，故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-vector"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "已知向量 $\\vec{a},\\vec{b}$ 满足 $|\\vec{a}|=1$，$|\\vec{a}+2\\vec{b}|=2$，且 $(\\vec{b}-2\\vec{a})\\perp\\vec{b}$，则 $|\\vec{b}|=$（　　）",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{\\sqrt{2}}{2}$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$1$"
+      ],
+      "answer": "B",
+      "explanation": "由 $(\\vec{b}-2\\vec{a})\\perp\\vec{b}$ 得 $(\\vec{b}-2\\vec{a})\\cdot\\vec{b}=0$，即 $|\\vec{b}|^2=2\\vec{a}\\cdot\\vec{b}$。又 $|\\vec{a}+2\\vec{b}|^2=4$，即 $|\\vec{a}|^2+4\\vec{a}\\cdot\\vec{b}+4|\\vec{b}|^2=4$，代入 $|\\vec{a}|=1$ 与 $\\vec{a}\\cdot\\vec{b}=\\frac{1}{2}|\\vec{b}|^2$，得 $1+2|\\vec{b}|^2+4|\\vec{b}|^2=4$，即 $6|\\vec{b}|^2=3$，故 $|\\vec{b}|=\\frac{\\sqrt{2}}{2}$，故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-stats-basic"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "某农业研究部门在面积相等的 $100$ 块稻田上种植一种新型水稻，得到各块稻田的亩产量（均在 $[900,1200)$ 之间，单位：$\\mathrm{kg}$）并部分整理下表：\n\n| 亩产量 | $[900,950)$ | $[950,1000)$ | $[1000,1050)$ | $[1100,1150)$ | $[1150,1200)$ |\n|---|---|---|---|---|---|\n| 频数 | $6$ | $12$ | $18$ | $24$ | $10$ |\n\n据表中数据，结论中正确的是（　　）",
+      "options": [
+        "$100$ 块稻田亩产量的中位数小于 $1050\\,\\mathrm{kg}$",
+        "$100$ 块稻田中亩产量低于 $1100\\,\\mathrm{kg}$ 的稻田所占比例超过 $80\\%$",
+        "$100$ 块稻田亩产量的极差介于 $200\\,\\mathrm{kg}$ 至 $300\\,\\mathrm{kg}$ 之间",
+        "$100$ 块稻田亩产量的平均值介于 $900\\,\\mathrm{kg}$ 至 $1000\\,\\mathrm{kg}$ 之间"
+      ],
+      "answer": "C",
+      "explanation": "A：前三组频数之和 $6+12+18=36<50$，故中位数不小于 $1050\\,\\mathrm{kg}$，A 错误。B：亩产量不低于 $1100\\,\\mathrm{kg}$ 的频数为 $24+10=34$，故低于 $1100\\,\\mathrm{kg}$ 的占比为 $\\frac{100-34}{100}=66\\%<80\\%$，B 错误。C：极差最大为 $1200-900=300$，最小为 $1150-950=200$，故极差介于 $200$ 至 $300$ 之间，C 正确。D：$[1050,1100)$ 的频数为 $100-(6+12+18+24+10)=30$，平均值约为 $\\frac{1}{100}(6\\times925+12\\times975+18\\times1025+30\\times1075+24\\times1125+10\\times1175)=1067$，不在 $900$ 至 $1000$ 之间，D 错误。故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-func-concept"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "已知曲线 $C:x^2+y^2=16\\ (y>0)$，从 $C$ 上任意一点 $P$ 向 $x$ 轴作垂线段 $PP'$，$P'$ 为垂足，则线段 $PP'$ 的中点 $M$ 的轨迹方程为（　　）",
+      "options": [
+        "$\\frac{x^2}{16}+\\frac{y^2}{4}=1\\ (y>0)$",
+        "$\\frac{x^2}{16}+\\frac{y^2}{8}=1\\ (y>0)$",
+        "$\\frac{y^2}{16}+\\frac{x^2}{4}=1\\ (y>0)$",
+        "$\\frac{y^2}{16}+\\frac{x^2}{8}=1\\ (y>0)$"
+      ],
+      "answer": "A",
+      "explanation": "设 $M(x,y)$，则 $P'(x,0)$，$P(x,2y)$。因为 $P$ 在曲线 $x^2+y^2=16\\ (y>0)$ 上，所以 $x^2+(2y)^2=16\\ (y>0)$，即 $\\frac{x^2}{16}+\\frac{y^2}{4}=1\\ (y>0)$，故选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-func-zero"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "设函数 $f(x)=a(x+1)^2-1$，$g(x)=\\cos x+2ax$，当 $x\\in(-1,1)$ 时，曲线 $y=f(x)$ 与 $y=g(x)$ 恰有一个交点，则 $a=$（　　）",
+      "options": [
+        "$-1$",
+        "$\\frac{1}{2}$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": "D",
+      "explanation": "令 $h(x)=f(x)-g(x)=ax^2+a-1-\\cos x$，$x\\in(-1,1)$。$h(x)$ 为偶函数，若 $h(x)$ 在 $(-1,1)$ 上恰有一个零点，则该零点只能为 $0$，故 $h(0)=a-2=0$，得 $a=2$。检验：$a=2$ 时 $h(x)=2x^2+1-\\cos x$，因 $2x^2\\ge0$，$1-\\cos x\\ge0$，且仅在 $x=0$ 时同时取等号，故 $h(x)\\ge0$ 且仅有一个零点 $0$，符合题意。故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-solid-basic"
+      ],
+      "slot": "gz-single-hard",
+      "stem": "已知正三棱台 $ABC-A_1B_1C_1$ 的体积为 $\\frac{52}{3}$，$AB=6$，$A_1B_1=2$，则 $A_1A$ 与平面 $ABC$ 所成角的正切值为（　　）",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "answer": "B",
+      "explanation": "上、下底面面积分别为 $S_1=\\frac{\\sqrt{3}}{4}\\times2^2=\\sqrt{3}$，$S_2=\\frac{\\sqrt{3}}{4}\\times6^2=9\\sqrt{3}$。由台体体积公式 $V=\\frac{1}{3}h(S_1+S_2+\\sqrt{S_1S_2})=\\frac{1}{3}h(\\sqrt{3}+9\\sqrt{3}+3\\sqrt{3})=\\frac{13\\sqrt{3}}{3}h=\\frac{52}{3}$，得高 $h=\\frac{4\\sqrt{3}}{3}$。将棱台补成正三棱锥 $P-ABC$，由 $\\frac{PA_1}{PA}=\\frac{A_1B_1}{AB}=\\frac{1}{3}$ 得 $V_{P-ABC}=\\frac{27}{26}\\cdot\\frac{52}{3}=18$，设其高为 $d$，则 $\\frac{1}{3}d\\cdot9\\sqrt{3}=18$，得 $d=2\\sqrt{3}$。底面中心 $O$ 满足 $AO=\\frac{2}{3}\\cdot\\frac{\\sqrt{3}}{2}\\times6=2\\sqrt{3}$，故 $A_1A$ 与平面 $ABC$ 所成角的正切值为 $\\frac{d}{AO}=\\frac{2\\sqrt{3}}{2\\sqrt{3}}=1$，故选 B。",
+      "figureNote": "正三棱台 $ABC-A_1B_1C_1$，下底面 $ABC$ 边长 $6$，上底面 $A_1B_1C_1$ 边长 $2$，两底面平行且中心在同一竖直线上。"
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-func-zero",
+        "kp-ineq"
+      ],
+      "slot": "gz-single-hard",
+      "stem": "设函数 $f(x)=(x+a)\\ln(x+b)$，若 $f(x)\\geq 0$ 对定义域内一切 $x$ 恒成立，则 $a^{2}+b^{2}$ 的最小值为（　　）",
+      "options": [
+        "$\\frac{1}{8}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{2}$",
+        "$1$"
+      ],
+      "answer": "C",
+      "explanation": "$f(x)$ 的定义域为 $(-b,+\\infty)$。令 $x+a=0$ 得 $x=-a$；令 $\\ln(x+b)=0$ 得 $x=1-b$。\n\n当 $x\\in(-b,1-b)$ 时 $\\ln(x+b)<0$，要使 $f(x)\\ge 0$ 需 $x+a\\le 0$，故 $1-b+a\\le 0$；当 $x\\in(1-b,+\\infty)$ 时 $\\ln(x+b)>0$，需 $x+a\\ge 0$，故 $1-b+a\\ge 0$。因此 $1-b+a=0$，即 $b=a+1$。\n\n于是 $a^{2}+b^{2}=a^{2}+(a+1)^{2}=2\\left(a+\\frac{1}{2}\\right)^{2}+\\frac{1}{2}\\ge\\frac{1}{2}$，当且仅当 $a=-\\frac{1}{2},b=\\frac{1}{2}$ 时取等号。故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 9,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "gz-multi",
+      "stem": "对于函数 $f(x)=\\sin 2x$ 和 $g(x)=\\sin\\left(2x-\\frac{\\pi}{4}\\right)$，下列说法正确的有（　　）",
+      "options": [
+        "$f(x)$ 与 $g(x)$ 有相同的零点",
+        "$f(x)$ 与 $g(x)$ 有相同的最大值",
+        "$f(x)$ 与 $g(x)$ 有相同的最小正周期",
+        "$f(x)$ 与 $g(x)$ 的图像有相同的对称轴"
+      ],
+      "answer": "BC",
+      "explanation": "A：令 $\\sin 2x=0$ 得 $x=\\frac{k\\pi}{2}$；令 $\\sin\\left(2x-\\frac{\\pi}{4}\\right)=0$ 得 $x=\\frac{k\\pi}{2}+\\frac{\\pi}{8}$，零点不同，A 错。\n\nB：两函数最大值均为 $1$，B 对。\n\nC：两函数最小正周期均为 $T=\\frac{2\\pi}{2}=\\pi$，C 对。\n\nD：$f(x)$ 的对称轴满足 $2x=k\\pi+\\frac{\\pi}{2}$，即 $x=\\frac{k\\pi}{2}+\\frac{\\pi}{4}$；$g(x)$ 的对称轴满足 $2x-\\frac{\\pi}{4}=k\\pi+\\frac{\\pi}{2}$，即 $x=\\frac{k\\pi}{2}+\\frac{3\\pi}{8}$，对称轴不同，D 错。\n\n故选 BC。",
+      "figureNote": ""
+    },
+    {
+      "no": 10,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-parabola",
+        "kp-circle"
+      ],
+      "slot": "gz-multi",
+      "stem": "抛物线 $C:y^{2}=4x$ 的准线为 $l$，$P$ 为 $C$ 上的动点，过 $P$ 作 $\\odot A:x^{2}+(y-4)^{2}=1$ 的一条切线，$Q$ 为切点，过 $P$ 作 $l$ 的垂线，垂足为 $B$，则（　　）",
+      "options": [
+        "$l$ 与 $\\odot A$ 相切",
+        "当 $P,A,B$ 三点共线时，$|PQ|=\\sqrt{15}$",
+        "当 $|PB|=2$ 时，$PA\\perp AB$",
+        "满足 $|PA|=|PB|$ 的点 $P$ 有且仅有 $2$ 个"
+      ],
+      "answer": "ABD",
+      "explanation": "A：准线 $l:x=-1$，圆心 $A(0,4)$ 到 $l$ 的距离为 $1$，等于半径，故 $l$ 与 $\\odot A$ 相切，A 对。\n\nB：$P,A,B$ 共线时 $PA\\perp l$，故 $y_P=4$，由 $y_P^{2}=4x_P$ 得 $x_P=4$，即 $P(4,4)$，$|PA|=4$，切线长 $|PQ|=\\sqrt{|PA|^{2}-r^{2}}=\\sqrt{16-1}=\\sqrt{15}$，B 对。\n\nC：$|PB|=2$ 时 $x_P=1$，$y_P=\\pm 2$。取 $P(1,2)$，则 $B(-1,2)$，$A(0,4)$，$k_{PA}=\\frac{4-2}{0-1}=-2$，$k_{AB}=\\frac{4-2}{0-(-1)}=2$，$k_{PA}k_{AB}=-4\\ne -1$；取 $P(1,-2)$ 同理 $k_{PA}k_{AB}=-36\\ne-1$，故 $PA\\perp AB$ 不成立，C 错。\n\nD：由抛物线定义 $|PB|=|PF|$（$F(1,0)$ 为焦点），故条件等价于 $|PA|=|PF|$，即 $P$ 在 $AF$ 的垂直平分线上。$AF$ 中点为 $\\left(\\frac{1}{2},2\\right)$，$k_{AF}=-4$，中垂线斜率为 $\\frac{1}{4}$，方程为 $y=\\frac{2x+15}{8}$。与 $y^{2}=4x$ 联立得 $y^{2}-16y+30=0$，$\\Delta=256-120=136>0$，有两个交点，故满足条件的 $P$ 有且仅有 $2$ 个，D 对。\n\n故选 ABD。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-deriv-mono",
+        "kp-func-zero"
+      ],
+      "slot": "gz-multi",
+      "stem": "设函数 $f(x)=2x^{3}-3ax^{2}+1$，则（　　）",
+      "options": [
+        "当 $a>1$ 时，$f(x)$ 有三个零点",
+        "当 $a<0$ 时，$x=0$ 是 $f(x)$ 的极大值点",
+        "存在 $a,b$，使得 $x=b$ 为曲线 $y=f(x)$ 的对称轴",
+        "存在 $a$，使得点 $(1,f(1))$ 为曲线 $y=f(x)$ 的对称中心"
+      ],
+      "answer": "AD",
+      "explanation": "$f'(x)=6x^{2}-6ax=6x(x-a)$。\n\nA：$a>1$ 时，$f(x)$ 在 $(-\\infty,0)$、$(a,+\\infty)$ 上递增，在 $(0,a)$ 上递减；$f(0)=1>0$，$f(a)=1-a^{3}<0$，$f(-1)=-1-3a<0$，$f(2a)=4a^{3}+1>0$，故在 $(-1,0)$、$(0,a)$、$(a,2a)$ 上各有一个零点，共三个零点，A 对。\n\nB：$a<0$ 时，$f(x)$ 在 $(a,0)$ 上递减、在 $(0,+\\infty)$ 上递增，$x=0$ 为极小值点，B 错。\n\nC：三次函数图像为中心对称图形，不可能有对称轴（若 $f(x)=f(2b-x)$ 恒成立，两边 $x^{3}$ 系数分别为 $2$ 与 $-2$，矛盾），C 错。\n\nD：$f''(x)=12x-6a$，令 $f''(x)=0$ 得 $x=\\frac{a}{2}$，三次函数的对称中心为 $\\left(\\frac{a}{2},f\\left(\\frac{a}{2}\\right)\\right)$。取 $a=2$ 时对称中心为 $(1,f(1))$，D 对。\n\n故选 AD。",
+      "figureNote": ""
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-arith"
+      ],
+      "slot": "gz-fill-basic",
+      "stem": "记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和，若 $a_3+a_4=7$，$3a_2+a_5=5$，则 $S_{10}=$ ______。",
+      "options": [],
+      "answer": "95",
+      "explanation": "设首项为 $a_1$，公差为 $d$。由 $a_3+a_4=2a_1+5d=7$，$3a_2+a_5=4a_1+7d=5$，解得 $a_1=-4$，$d=3$。\n\n故 $S_{10}=10a_1+\\frac{10\\times 9}{2}d=10\\times(-4)+45\\times 3=95$。",
+      "figureNote": ""
+    },
+    {
+      "no": 13,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-trig-def",
+        "kp-trig-graph"
+      ],
+      "slot": "gz-fill-basic",
+      "stem": "已知 $\\alpha$ 为第一象限角，$\\beta$ 为第三象限角，$\\tan\\alpha+\\tan\\beta=4$，$\\tan\\alpha\\tan\\beta=\\sqrt{2}+1$，则 $\\sin(\\alpha+\\beta)=$ ______。",
+      "options": [],
+      "answer": "$-\\frac{2\\sqrt{2}}{3}$",
+      "explanation": "由两角和的正切公式，$\\tan(\\alpha+\\beta)=\\frac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}=\\frac{4}{1-(\\sqrt{2}+1)}=-2\\sqrt{2}$。\n\n由 $\\alpha\\in\\left(2k\\pi,2k\\pi+\\frac{\\pi}{2}\\right)$，$\\beta\\in\\left(2m\\pi+\\pi,2m\\pi+\\frac{3\\pi}{2}\\right)$，得 $\\alpha+\\beta\\in\\left((2m+2k)\\pi+\\pi,(2m+2k)\\pi+2\\pi\\right)$。又 $\\tan(\\alpha+\\beta)<0$，故 $\\alpha+\\beta$ 在第四象限，$\\sin(\\alpha+\\beta)<0$。\n\n由 $\\frac{\\sin(\\alpha+\\beta)}{\\cos(\\alpha+\\beta)}=-2\\sqrt{2}$ 及 $\\sin^{2}+\\cos^{2}=1$，解得 $\\sin(\\alpha+\\beta)=-\\frac{2\\sqrt{2}}{3}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-counting",
+        "kp-innovation"
+      ],
+      "slot": "gz-fill-hard",
+      "stem": "在如图的 $4\\times 4$ 方格表中选 4 个方格，要求每行和每列均恰有一个方格被选中，则共有 ___ 种选法，在所有符合上述要求的选法中，选中方格中的 4 个数之和的最大值是 ___。",
+      "options": [],
+      "answer": "24；112",
+      "explanation": "（1）每行每列恰选一个方格，相当于在 4 行与 4 列之间建立一一对应，选法数为 $4!=24$ 种。\n（2）要使 4 个数之和最大，应尽量选大数。第一列最大为 15（第 4 行），第二列最大为 24（第 4 行），但同一行不能选两个，故需权衡。逐一比较可得最优选法为 $(15,21,33,43)$（分别位于第 4、1、2、3 行，第 1、2、3、4 列），其和为 $15+21+33+43=112$。",
+      "figureNote": "4×4 方格表，各行数字为：第1行 11,21,31,40；第2行 12,22,33,42；第3行 13,22,33,43；第4行 15,24,34,44。"
+    },
+    {
+      "no": 15,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-triangle",
+        "kp-trig-graph"
+      ],
+      "slot": "gz-sol-15",
+      "stem": "记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，已知 $\\sin A+\\sqrt{3}\\cos A=2$。\n（1）求 $A$；\n（2）若 $a=2$，$\\sqrt{2}b\\sin C=c\\sin 2B$，求 $\\triangle ABC$ 的周长。",
+      "options": [],
+      "answer": "（1）$A=\\frac{\\pi}{6}$；（2）周长为 $2+\\sqrt{6}+3\\sqrt{2}$",
+      "explanation": "（1）由 $\\sin A+\\sqrt{3}\\cos A=2$ 得 $\\frac{1}{2}\\sin A+\\frac{\\sqrt{3}}{2}\\cos A=1$，即 $\\sin\\left(A+\\frac{\\pi}{3}\\right)=1$。因 $A\\in(0,\\pi)$，故 $A+\\frac{\\pi}{3}\\in\\left(\\frac{\\pi}{3},\\frac{4\\pi}{3}\\right)$，所以 $A+\\frac{\\pi}{3}=\\frac{\\pi}{2}$，得 $A=\\frac{\\pi}{6}$。\n（2）由正弦定理，$\\sqrt{2}b\\sin C=c\\sin 2B$ 化为 $\\sqrt{2}\\sin B\\sin C=2\\sin C\\sin B\\cos B$。因 $\\sin B\\sin C\\neq0$，得 $\\cos B=\\frac{\\sqrt{2}}{2}$，故 $B=\\frac{\\pi}{4}$，$C=\\pi-A-B=\\frac{7\\pi}{12}$。\n$\\sin C=\\sin\\frac{7\\pi}{12}=\\frac{\\sqrt{6}+\\sqrt{2}}{4}$。由 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$ 及 $a=2,\\sin A=\\frac{1}{2}$ 得 $b=2\\sqrt{2}$，$c=\\sqrt{6}+\\sqrt{2}$。\n故周长为 $a+b+c=2+2\\sqrt{2}+\\sqrt{6}+\\sqrt{2}=2+\\sqrt{6}+3\\sqrt{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-deriv-basic",
+        "kp-deriv-mono"
+      ],
+      "slot": "gz-sol-16",
+      "stem": "已知函数 $f(x)=\\mathrm{e}^{x}-ax-a^{3}$。\n（1）当 $a=1$ 时，求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；\n（2）若 $f(x)$ 有极小值，且极小值小于 $0$，求 $a$ 的取值范围。",
+      "options": [],
+      "answer": "（1）$(\\mathrm{e}-1)x-y-1=0$；（2）$(1,+\\infty)$",
+      "explanation": "（1）当 $a=1$ 时，$f(x)=\\mathrm{e}^{x}-x-1$，$f'(x)=\\mathrm{e}^{x}-1$。$f(1)=\\mathrm{e}-2$，$f'(1)=\\mathrm{e}-1$。切线方程为 $y-(\\mathrm{e}-2)=(\\mathrm{e}-1)(x-1)$，即 $(\\mathrm{e}-1)x-y-1=0$。\n（2）$f'(x)=\\mathrm{e}^{x}-a$。若 $a\\leq0$，则 $f'(x)>0$ 恒成立，$f(x)$ 在 $\\mathbb{R}$ 上单调递增，无极小值，舍去。\n若 $a>0$，令 $f'(x)=0$ 得 $x=\\ln a$；当 $x<\\ln a$ 时 $f'(x)<0$，当 $x>\\ln a$ 时 $f'(x)>0$，故 $f(x)$ 在 $(-\\infty,\\ln a)$ 递减、在 $(\\ln a,+\\infty)$ 递增，极小值为 $f(\\ln a)=a-a\\ln a-a^{3}$。\n由极小值小于 $0$ 得 $a-a\\ln a-a^{3}<0$，即 $a^{2}+\\ln a-1>0$。令 $g(a)=a^{2}+\\ln a-1$（$a>0$），$g'(a)=2a+\\frac{1}{a}>0$，$g(a)$ 单调递增，且 $g(1)=0$，故 $g(a)>0$ 等价于 $a>1$。\n所以 $a$ 的取值范围为 $(1,+\\infty)$。",
+      "figureNote": ""
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-space-vec",
+        "kp-solid-perp"
+      ],
+      "slot": "gz-sol-17",
+      "stem": "如图，平面四边形 $ABCD$ 中，$AB=8$，$CD=3$，$AD=5\\sqrt{3}$，$\\angle ADC=90^{\\circ}$，$\\angle BAD=30^{\\circ}$，点 $E,F$ 满足 $\\overrightarrow{AE}=\\frac{2}{5}\\overrightarrow{AD}$，$\\overrightarrow{AF}=\\frac{1}{2}\\overrightarrow{AB}$，将 $\\triangle AEF$ 沿 $EF$ 对折至 $\\triangle PEF$，使得 $PC=4\\sqrt{3}$。\n（1）证明：$EF\\perp PD$；\n（2）求面 $PCD$ 与面 $PBF$ 所成的二面角的正弦值。",
+      "options": [],
+      "answer": "（1）证明见解析；（2）$\\frac{8\\sqrt{65}}{65}$",
+      "explanation": "（1）由 $\\overrightarrow{AE}=\\frac{2}{5}\\overrightarrow{AD}$ 得 $AE=2\\sqrt{3}$，由 $\\overrightarrow{AF}=\\frac{1}{2}\\overrightarrow{AB}$ 得 $AF=4$。在 $\\triangle AEF$ 中，$\\angle EAF=30^{\\circ}$，由余弦定理 $EF^{2}=AE^{2}+AF^{2}-2AE\\cdot AF\\cos30^{\\circ}=12+16-24=4$，故 $EF=2$。于是 $AE^{2}+EF^{2}=12+4=16=AF^{2}$，所以 $AE\\perp EF$，即 $AD\\perp EF$。对折后 $PE\\perp EF$，$DE\\perp EF$，又 $PE\\cap DE=E$，故 $EF\\perp$ 平面 $PDE$，而 $PD\\subset$ 平面 $PDE$，所以 $EF\\perp PD$。\n（2）连接 $CE$。由 $\\angle ADC=90^{\\circ}$，$ED=AD-AE=3\\sqrt{3}$，$CD=3$，得 $CE^{2}=ED^{2}+CD^{2}=27+9=36$，$CE=6$。在 $\\triangle PEC$ 中，$PE=2\\sqrt{3}$，$EC=6$，$PC=4\\sqrt{3}$，有 $PE^{2}+EC^{2}=12+36=48=PC^{2}$，故 $PE\\perp EC$。又 $PE\\perp EF$，$EC\\cap EF=E$，所以 $PE\\perp$ 平面 $ABCD$，从而 $PE\\perp ED$，$PE,EF,ED$ 两两垂直。\n以 $E$ 为原点，$\\overrightarrow{EF},\\overrightarrow{ED},\\overrightarrow{EP}$ 分别为 $x,y,z$ 轴正方向建系：$E(0,0,0)$，$P(0,0,2\\sqrt{3})$，$D(0,3\\sqrt{3},0)$，$C(3,3\\sqrt{3},0)$，$F(2,0,0)$，$A(0,-2\\sqrt{3},0)$，由 $F$ 为 $AB$ 中点得 $B(4,2\\sqrt{3},0)$。\n$\\overrightarrow{PC}=(3,3\\sqrt{3},-2\\sqrt{3})$，$\\overrightarrow{PD}=(0,3\\sqrt{3},-2\\sqrt{3})$，$\\overrightarrow{PB}=(4,2\\sqrt{3},-2\\sqrt{3})$，$\\overrightarrow{PF}=(2,0,-2\\sqrt{3})$。\n设平面 $PCD$ 的法向量 $\\vec{n}=(x_1,y_1,z_1)$，由 $\\vec{n}\\cdot\\overrightarrow{PC}=0$、$\\vec{n}\\cdot\\overrightarrow{PD}=0$ 得 $3x_1+3\\sqrt{3}y_1-2\\sqrt{3}z_1=0$，$3\\sqrt{3}y_1-2\\sqrt{3}z_1=0$，取 $y_1=2$ 得 $\\vec{n}=(0,2,3)$。\n设平面 $PBF$ 的法向量 $\\vec{m}=(x_2,y_2,z_2)$，由 $\\vec{m}\\cdot\\overrightarrow{PB}=0$、$\\vec{m}\\cdot\\overrightarrow{PF}=0$ 得 $4x_2+2\\sqrt{3}y_2-2\\sqrt{3}z_2=0$，$2x_2-2\\sqrt{3}z_2=0$，取 $x_2=\\sqrt{3}$ 得 $\\vec{m}=(\\sqrt{3},-1,1)$。\n$|\\cos\\langle\\vec{m},\\vec{n}\\rangle|=\\frac{|\\vec{m}\\cdot\\vec{n}|}{|\\vec{m}||\\vec{n}|}=\\frac{1}{\\sqrt{5}\\cdot\\sqrt{13}}=\\frac{\\sqrt{65}}{65}$。设二面角为 $\\theta$，则 $\\sin\\theta=\\sqrt{1-\\cos^{2}\\theta}=\\frac{8\\sqrt{65}}{65}$。",
+      "figureNote": "平面四边形 ABCD：AB=8，AD=5√3，∠BAD=30°，∠ADC=90°，CD=3；E 在 AD 上且 AE=2√3，F 为 AB 中点；沿 EF 将 △AEF 折起为 △PEF，使 PC=4√3。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 17,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-prob-basic",
+        "kp-dist"
+      ],
+      "slot": "gz-sol-18",
+      "stem": "某投篮比赛分为两个阶段，每个参赛队由两名队员组成，比赛具体规则如下：第一阶段由参赛队中一名队员投篮 3 次，若 3 次都未投中，则该队被淘汰，比赛成绩为 0 分；若至少投中一次，则该队进入第二阶段，由该队的另一名队员投篮 3 次，每次投中得 5 分，未投中得 0 分，该队的比赛成绩为第二阶段的得分总和。某参赛队由甲、乙两名队员组成，设甲每次投中的概率为 $p$，乙每次投中的概率为 $q$，各次投中与否相互独立。\n（1）若 $p=0.4$，$q=0.5$，甲参加第一阶段比赛，求甲、乙所在队的比赛成绩不少于 5 分的概率；\n（2）假设 $0<p<q$，\n（i）为使得甲、乙所在队的比赛成绩为 15 分的概率最大，应该由谁参加第一阶段的比赛？\n（ii）为使得甲、乙所在队的比赛成绩的数学期望最大，应该由谁参加第一阶段比赛？",
+      "options": [],
+      "answer": "（1）$0.686$；（2）（i）由甲参加第一阶段比赛；（ii）由甲参加第一阶段比赛",
+      "explanation": "（1）成绩不少于 5 分需甲第一阶段至少投中 1 次且乙第二阶段至少投中 1 次，概率 $P=(1-0.6^{3})(1-0.5^{3})=0.784\\times0.875=0.686$。\n（2）（i）若甲先参加第一阶段，成绩为 15 分的概率 $P_{\\text{甲}}=[1-(1-p)^{3}]q^{3}$；若乙先参加，$P_{\\text{乙}}=[1-(1-q)^{3}]p^{3}$。\n$P_{\\text{甲}}-P_{\\text{乙}}=q^{3}-(q-pq)^{3}-p^{3}+(p-pq)^{3}=3pq(p-q)(pq-p-q)=3pq(p-q)[(1-p)(1-q)-1]$。因 $0<p<q<1$，有 $p-q<0$，$(1-p)(1-q)-1<0$，故 $P_{\\text{甲}}-P_{\\text{乙}}>0$，即 $P_{\\text{甲}}>P_{\\text{乙}}$，应由甲参加第一阶段比赛。\n（ii）若甲先参加第一阶段，设比赛成绩为 $X$，则 $X$ 取 $0,5,10,15$，$P(X=15)=[1-(1-p)^{3}]q^{3}$，$P(X=10)=[1-(1-p)^{3}]\\mathrm{C}_3^2q^{2}(1-q)$，$P(X=5)=[1-(1-p)^{3}]\\mathrm{C}_3^1q(1-q)^{2}$，$P(X=0)=(1-p)^{3}+[1-(1-p)^{3}](1-q)^{3}$。\n$E(X)=15[1-(1-p)^{3}]q=15(p^{3}-3p^{2}+3p)q$。同理乙先参加时 $E(Y)=15(q^{3}-3q^{2}+3q)p$。\n$E(X)-E(Y)=15pq[(p^{2}-3p+3)-(q^{2}-3q+3)]=15pq(p-q)(p+q-3)$。因 $0<p<q<1$，$p-q<0$，$p+q-3<0$，故 $E(X)-E(Y)>0$，即 $E(X)>E(Y)$，应由甲参加第一阶段比赛。",
+      "figureNote": ""
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 17,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-hyperbola",
+        "kp-seq-recur"
+      ],
+      "slot": "gz-sol-19",
+      "stem": "已知双曲线 $C: x^{2}-y^{2}=m\\ (m>0)$，点 $P_1(5,4)$ 在 $C$ 上，$k$ 为常数，$0<k<1$，按照如下方式依次构造点 $P_n\\ (n=2,3,\\cdots)$：过 $P_{n-1}$ 作斜率为 $k$ 的直线与 $C$ 的左支交于点 $Q_{n-1}$，令 $P_n$ 为 $Q_{n-1}$ 关于 $y$ 轴的对称点，记 $P_n$ 的坐标为 $(x_n,y_n)$。\n（1）若 $k=\\frac{1}{2}$，求 $x_2,y_2$；\n（2）证明：数列 $\\{x_n-y_n\\}$ 是公比为 $\\frac{1+k}{1-k}$ 的等比数列；\n（3）设 $S_n$ 为 $\\triangle P_nP_{n+1}P_{n+2}$ 的面积，证明：对任意的正整数 $n$，$S_n=S_{n+1}$。",
+      "options": [],
+      "answer": "（1）$x_2=3$，$y_2=0$；（2）证明见解析；（3）证明见解析",
+      "explanation": "（1）由 $P_1(5,4)$ 在 $C$ 上得 $m=25-16=9$，$C: x^{2}-y^{2}=9$。当 $k=\\frac{1}{2}$ 时，过 $P_1$ 的直线为 $y=\\frac{1}{2}(x-5)+4=\\frac{x+3}{2}$，代入 $x^{2}-y^{2}=9$ 得 $x^{2}-\\left(\\frac{x+3}{2}\\right)^{2}=9$，即 $3x^{2}-6x-45=0$，解得 $x=5$ 或 $x=-3$。故 $Q_1(-3,0)$，其关于 $y$ 轴的对称点为 $P_2(3,0)$，所以 $x_2=3$，$y_2=0$。\n（2）过 $P_n(x_n,y_n)$ 且斜率为 $k$ 的直线为 $y=k(x-x_n)+y_n$，代入 $x^{2}-y^{2}=9$ 得 $(1-k^{2})x^{2}-2k(y_n-kx_n)x-(y_n-kx_n)^{2}-9=0$。因 $x=x_n$ 是其一根，由韦达定理另一根为 $x=\\frac{2k(y_n-kx_n)}{1-k^{2}}-x_n=\\frac{2ky_n-x_n-k^{2}x_n}{1-k^{2}}$，相应 $y=\\frac{y_n+k^{2}y_n-2kx_n}{1-k^{2}}$。故 $Q_n\\left(\\frac{2ky_n-x_n-k^{2}x_n}{1-k^{2}},\\frac{y_n+k^{2}y_n-2kx_n}{1-k^{2}}\\right)$，关于 $y$ 轴对称得 $P_{n+1}\\left(\\frac{x_n+k^{2}x_n-2ky_n}{1-k^{2}},\\frac{y_n+k^{2}y_n-2kx_n}{1-k^{2}}\\right)$。\n于是 $x_{n+1}-y_{n+1}=\\frac{(1+k^{2}+2k)x_n-(1+k^{2}+2k)y_n}{1-k^{2}}=\\frac{(1+k)^{2}}{1-k^{2}}(x_n-y_n)=\\frac{1+k}{1-k}(x_n-y_n)$。又 $x_1-y_1=1\\neq0$，故 $\\{x_n-y_n\\}$ 是公比为 $\\frac{1+k}{1-k}$ 的等比数列。\n（3）同理 $x_{n+1}+y_{n+1}=\\frac{(1-k)^{2}}{1-k^{2}}(x_n+y_n)=\\frac{1-k}{1+k}(x_n+y_n)$，且 $x_1+y_1=9\\neq0$，故 $\\{x_n+y_n\\}$ 是公比为 $\\frac{1-k}{1+k}$ 的等比数列。\n对任意正整数 $m$，$x_ny_{n+m}-y_nx_{n+m}=\\frac{1}{2}(x_n-y_n)(x_{n+m}+y_{n+m})-\\frac{1}{2}(x_n+y_n)(x_{n+m}-y_{n+m})=\\frac{1}{2}\\left[\\left(\\frac{1-k}{1+k}\\right)^{m}-\\left(\\frac{1+k}{1-k}\\right)^{m}\\right](x_n^{2}-y_n^{2})=\\frac{9}{2}\\left[\\left(\\frac{1-k}{1+k}\\right)^{m}-\\left(\\frac{1+k}{1-k}\\right)^{m}\\right]$，该式只与 $m$ 有关而与 $n$ 无关。\n由 $S_n=\\frac{1}{2}|(x_{n+1}-x_n)(y_{n+2}-y_{n+1})-(y_{n+1}-y_n)(x_{n+2}-x_{n+1})|=\\frac{1}{2}|(x_{n+1}y_{n+2}-y_{n+1}x_{n+2})+(x_ny_{n+1}-y_nx_{n+1})-(x_ny_{n+2}-y_nx_{n+2})|$，其中三项分别对应 $m=1,1,2$ 的上述表达式，均与 $n$ 无关，故 $S_n$ 是与 $n$ 无关的定值，从而 $S_n=S_{n+1}$。",
+      "figureNote": ""
+    }
+  ]
+}

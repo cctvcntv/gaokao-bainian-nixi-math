@@ -1,0 +1,491 @@
+## 2018 年北京市高考理科数学逐题解析
+
+## 一、 选择题共 8 小题，每小题 5 分，共 40 分。在每小题列出的四个选项中，选出符合题目要求的一项。
+
+1. 已知集合  $ A=\{x \mid |x|<2\} $ ， $ B=\{-2,0,1,2\} $ ，则  $ A \cap B= $ 
+
+A. $ \{0,1\} $  B. $ \{-1,0,1\} $ 
+
+C. $ \{-2,0,1,2\} $  D. $ \{-1,0,1,2\} $ 
+
+【答案】A
+
+【解析】本题考查集合的运算.
+
+集合  $ A=\{x\mid-2<x<2\} $ ， $ B=\{-2,0,1,2\} $ ，所以  $ A\cap B=\{0,1\} $ ，故选 A。
+
+2.在复平面内,复数 $ \frac{1}{1-i} $ 的共轭复数对应的点位于
+
+A. 第一象限 B. 第二象限
+
+C. 第三象限 D. 第四象限
+
+【答案】D
+
+【解析】本题考查复数.
+
+设  $ z=\frac{1}{1-\mathrm{i}}=\frac{1+\mathrm{i}}{(1-\mathrm{i})(1+\mathrm{i})}=\frac{1}{2}+\frac{1}{2}\mathrm{i} $ ，则  $ \overline{z}=\frac{1}{2}-\frac{1}{2}i $ ，所以复数  $ \overline{z} $  对应点的坐标为  $ \left(\frac{1}{2},-\frac{1}{2}\right) $ ，位于第四象限，故选 D.
+
+3.执行如图所示的程序框图,输出的s值为
+
+A. $ \frac{1}{2} $  B. $ \frac{5}{6} $  C. $ \frac{7}{6} $  D. $ \frac{7}{12} $ 
+
+## 【答案】B
+
+【解析】本题考查程序框图.
+
+初始:k=1,s=1;
+
+第一次循环: $ s=\frac{1}{2},k=2; $ 
+
+第二次循环: $ s=\frac{5}{6},k=3. $ 
+
+k 满足  $ k \geq 3 $ , 输出  $ s = \frac{5}{6} $ . 故选 B.
+
+4.“十二平均律”是通用的音律体系,明代朱载堉最早用数学方法计算出半音比例,为这个理论的发展做出了重要贡献.十二平均律将一个纯八度音程分成十二份,依次得到十三个单音,从第二个单音起,每一个单音的频率与它的前一个单音的频率的比都等于 $ \sqrt[12]{2} $ .若第一个单音的频率为f,则第八个单音的频率为
+
+A. $ \sqrt[3]{2}f $  B. $ \sqrt[3]{2^{2}}f $  C. $ \sqrt[12]{2^{5}}f $  D. $ \sqrt[12]{2^{7}}f $ 
+
+![](https://aka.doubaocdn.com/s/YNT2hUtdEA)【答案】D
+
+【解析】本题考查等比数列.
+
+由题意可知,单音的频率构成以 $ a_{1}=f $ 为首项, $ q=\sqrt[12]{2} $ 为公比的等比数列,则 $ a_{8}=a_{1}q^{7}=f\cdot(\sqrt[12]{2})^{7}=\sqrt[12]{2^{7}}f $ .故选D.
+
+5. 某四棱锥的三视图如图所示, 在此四棱锥的侧面中, 直角三角形的个
+
+![](https://aka.doubaocdn.com/s/9mK4gtLziq)数为
+
+A.1
+
+B.2
+
+C.3
+
+D.4
+
+![](https://aka.doubaocdn.com/s/2vuVq74b3m)![](https://aka.doubaocdn.com/s/4VKVokuhfv)侧（左）视图
+
+![](https://aka.doubaocdn.com/s/Lvnz2cWSbG)【答案】C
+
+俯视图
+
+【解析】本题考查三视图
+
+由图可知
+
+![](https://aka.doubaocdn.com/s/fXWmfBf7t6)![](https://aka.doubaocdn.com/s/V13CBZKPDY)![](https://aka.doubaocdn.com/s/484MQDQXoU) $ \triangle ADP $  和  $ \triangle CDP $  为直角三角形
+
+ $ \because AB \perp $  平面  $ ADP, AP \subset $  平面 ADP
+
+ $ \therefore AB \perp AP $ 
+
+ $ \therefore \triangle ABP $  为直角三角形.
+
+ $ \because BC = \sqrt{5}, PB = 3, PC = 2\sqrt{2} $ 
+
+ $ \therefore \triangle BCP $  不是直角三角形.
+
+∴四个侧面中,有三个直角三角形.
+
+故选 C.
+
+6. 设 a, b 均为单位向量, 则 “ $ |a - 3b| = |3a + b| $ ” 是 “ $ a \perp b $ ” 的
+
+A. 充分而不必要条件 B. 必要而不充分条件
+
+C. 充分必要条件 D. 既不充分也不必要条件
+
+【答案】C
+
+【解析】本题考查平面向量及充分必要条件.
+
+由题意得
+
+ $ \left|a-3b\right|=\sqrt{a^{2}-6a\cdot b+9b^{2}} $ 
+
+ $ \left|3a+b\right|=\sqrt{9a^{2}+6a\cdot b+b^{2}} $ 
+
+必要性: 新东方在线
+
+ $ \because\left|a-3b\right|=\left|3a+b\right| $ 
+
+ $ \therefore a^{2}-6a\cdot b+9b^{2}=9a^{2}+6a\cdot b+b^{2} $ 
+
+又  $ \because\left|a\right|=1,\left|b\right|=1, $ 
+
+ $ \therefore a^{2}=b^{2}=1 $ 
+
+ $ \therefore a^{2}+9b^{2}=9a^{2}+b^{2} $ 
+
+ $ \therefore -6a\cdot b=6a\cdot b $ 
+
+即  $ a\cdot b=0 $ 
+
+ $ \therefore a\perp b $ 
+
+必要性得证.
+
+充分性:
+
+∵  $ a \perp b $ 
+
+∴  $ a \cdot b = 0 $ 
+
+又∵ $ |a|=|b|=1 $ 
+
+∴  $ a^{2}-6a\cdot b+9b^{2}=9a^{2}+6a\cdot b+b^{2} $ 
+
+∴  $ (a-3b)^{2}=(3a+b)^{2} $ 
+
+∴  $ |a-3b|=|3a+b| $ 
+
+充分性得证.
+
+故选 C.
+
+7.在平面直角坐标系中,记d为点 $ P(\cos\theta,\sin\theta) $ 到直线x-my-2=0的距离.当 $ \theta,m $ 变化时,d的最大值为
+
+A.1 B.2 C.3 D.4
+
+【答案】C
+
+【解析】本题考查直线与圆的位置关系.
+
+![](https://aka.doubaocdn.com/s/n4oEZFZZPo)点  $ P(\cos\theta,\sin\theta) $  是单位圆  $ x^{2}+y^{2}=1 $  上的点, 直线 x-my-2=0 过定点  $ (2,0) $ , 当直线与圆相离时, d 可取到最大值, 设圆心到直线的距离为  $ d_{0} $ ,  $ d_{0}=\frac{2}{\sqrt{1+m^{2}}} $ ,  $ d=d_{0}+1=\frac{2}{\sqrt{1+m^{2}}}+1 $ , 可知, 当 m=0 时,  $ d_{\max}=3 $ .
+
+故选 C.
+
+8.设集合  $ A=\{(x,y)\mid x-y\geq1,ax+y>4,x-ay\leq2\} $ ，则
+
+A. 对任意实数  $ a, (2,1) \in A $ 
+
+B. 对任意实数  $ a, (2,1) \notin A $ 
+
+C. 当且仅当 a < 0 时， $ (2,1) \notin A $ 
+
+D. 当且仅当  $ a \leq \frac{3}{2} $  时， $ (2,1) \notin A $ 
+
+【答案】D 新东方在线 Koolearn 新东方在线 【解析】本题考查集合与线性规划.
+
+根据选项可知,只需判断点 $ (2,1) $ 是否在集合A内.
+
+若点 $ (2,1)\in A $ ,则需满足 $ \begin{cases}2-1\geq1\\2a+1>4\\2-a\leq2\end{cases} $ ,解得 $ a>\frac{3}{2} $ .
+
+所以当且仅当 $ a>\frac{3}{2} $ 时, $ (2,1)\in A $ ;反之,当且仅当 $ a\leq\frac{3}{2} $ 时, $ (2,1)\notin A $ .故选 D.
+
+## 二、 填空题共 6 小题，每小题 5 分，共 30 分。
+
+9. 设  $ \{a_{n}\} $  是等差数列, 且  $ a_{1}=3, a_{2}+a_{5}=36 $ , 则  $ \{a_{n}\} $  的通项公式为
+
+【答案】 $ a_{n}=6n-3 $ 
+
+【解析】本题考查等差数列.
+
+ $$ a_{2}+a_{5}=(a_{1}+d)+(a_{1}+4d)=36 $$ 
+
+又∵ $ a_{1}=3,\therefore d=6,\therefore a_{n}=3+(n-1)\times6=6n-3. $ 
+
+10. 在极坐标系中, 直线  $ \rho\cos\theta + \rho\sin\theta = a (a > 0) $  与圆  $ \rho = 2\cos\theta $  相切, 则  $ a = \_\_\_ $ .
+
+【答案】 $ 1+\sqrt{2} $ 
+
+【解析】本题考查极坐标方程及直线与圆的位置关系.
+
+直线方程为 $ x+y-a=0 $ ，
+
+ $ \rho=2\cos\theta $  得  $ \rho^{2}=2\rho\cos\theta $ , learn 新东方 XDF.CN 东方优播
+
+ $ \therefore x^{2}+y^{2}=2x, $  即  $ (x-1)^{2}+y^{2}=1 $ 
+
+∴圆心为 $ (1,0) $ ，半径为1.
+
+∵直线与圆相切,
+
+∴圆心到直线的距离d=r
+
+ $$ d=\frac{\left|1+0-a\right|}{\sqrt{1^{2}+1^{2}}}=\frac{\left|1-a\right|}{\sqrt{2}}=1 $$ 
+
+解得 $ a=1\pm\sqrt{2} $ ,
+
+又∵a>0,
+
+ $$ \therefore a=1+\sqrt{2} $$ 
+
+11. 设函数  $ f(x)=\cos(\omega x-\frac{\pi}{6})(\omega>0) $ . 若  $ f(x)\leq f(\frac{\pi}{4}) $  对任意的实数 x 都成立, 则  $ \omega $  的最小值为 ___.
+
+【答案】 $ \frac{2}{3} $ 
+
+【解析】本题考查三角函数.
+
+【解析】本题考查三角函数.
+
+ $ \because f(x) \leq f\left(\frac{\pi}{4}\right) $  对任意  $ x \in R $  恒成立,
+
+ $ \therefore f(\frac{\pi}{4}) $  为  $ f(x) $  的最大值,
+
+ $ \therefore f(\frac{\pi}{4})=\cos(\frac{\pi}{4}\omega-\frac{\pi}{6})=1, $ 
+
+ $ \therefore \frac{\pi}{4}\omega - \frac{\pi}{6} = 2k\pi, $ 
+
+解得  $ \omega = 8k + \frac{2}{3}, k \in Z, $ 
+
+又 $ \because \omega > 0, $ 
+
+∴  $ \omega $  的最小值为  $ \frac{2}{3} $ .
+
+12. 若 x, y 满足  $ x + 1 \leq y \leq 2x $ , 则 2y - x 的最小值是 ___.
+
+【答案】3
+
+【解析】本题考查线性规划.
+
+由  $ x+1 \leq y \leq 2x $  转化为
+
+ $$ 
+
+\begin{cases}
+
+y \geq x + 1 \\
+
+y \leq 2x \\
+
+x + 1 \leq 2x
+
+\end{cases}
+
+ $$ 
+
+ $$ 
+
+\begin{aligned}
+
+& \text{优能} \\
+
+\text{U-CAN SECOND}
+
+\end{aligned}
+
+ $$ 
+
+可行域如图所示,
+
+![](https://aka.doubaocdn.com/s/kYQKCe2UQ1)令目标函数z=2y-x
+
+转化为  $ y=\frac{1}{2}x+\frac{1}{2}z $  在点  $ (1,2) $  处取得最小值,即最小值为3.
+
+13.能说明“若  $ f(x)>f(0) $  对任意的  $ x\in(0,2] $  都成立,则  $ f(x) $  在  $ [0,2] $  上是增函数”为假命题的一个函数是 ___.
+
+【答案】 $ y=\sin x $  （答案不唯一）
+
+【解析】本题考查函数与简易逻辑.
+
+ $ y=\sin x $  在  $ (0,2] $  上满足  $ f(x)>f(0) $ ，且在  $ (0,\frac{\pi}{2}) $  上为增函数，在  $ (\frac{\pi}{2},2] $  上为减函数.
+
+14. 已知椭圆  $ M: \frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = 1 (a > b > 0) $ ，双曲线  $ N: \frac{x^{2}}{m^{2}} - \frac{y^{2}}{n^{2}} = 1 $ . 若双曲线 N 的两条渐近线与椭圆 M 的四个交点及椭圆 M 的两个焦点恰为一个正六边形的顶点，则椭圆 M 的离心率为 ___；双曲线 N 的离心率为 ___.
+
+【答案】 $ \sqrt{3}-1;2 $ 
+
+【解析】本题考查圆锥曲线（椭圆和双曲线）.
+
+①如图:连接 $ AF_{1} $ ,
+
+由正六边形的性质可知, $ \triangle AF_{2}F_{1} $ 为直角三角形,且 $ \angle AF_{2}F_{1}=60^{\circ} $ ,
+
+ $ \angle AF_{1}F_{2}=30^{\circ} $ 
+
+所以在 $ \triangle AF_{2}F_{1} $ 中,
+
+ $ |AF_{2}|=c,|AF_{1}|=\sqrt{3}c. $ 
+
+又由椭圆的定义可知,
+
+ $ |AF_{1}|+|AF_{2}|=2a,|F_{1}F_{2}|=2c. $ 
+
+ $ \therefore (1+\sqrt{3})c=2a, $ 
+
+ $ \therefore e=\frac{c}{a}=\frac{2}{1+\sqrt{3}}=\sqrt{3}-1. $ 
+
+②由正六边形的性质可知,
+
+ $ \angle AOF_{2}=60^{\circ} $ 
+
+ $ \tan\angle AOF_{2}=\sqrt{3}=\frac{n}{m} $ 
+
+![](https://aka.doubaocdn.com/s/8KhZ2xCoP4)又由双曲线的性质可知:
+
+![](https://aka.doubaocdn.com/s/3yt5gnHkrr) $$ \therefore e=\sqrt{1+\left(\frac{n}{m}\right)^{2}}=\sqrt{1+\left(\sqrt{3}\right)^{2}}=2. $$ 
+
+## 三、 解答题共 6 小题，共 80 分。解答应写出文字说明，演算步骤或证明过程。
+
+15\.（本小题13分）
+
+在 $ \triangle ABC $ 中,a=7,b=8, $ \cos B=-\frac{1}{7} $ .
+
+（Ⅰ）求  $ \angle A $ ;
+
+（Ⅱ）求AC边上的高.
+
+【答案】 $ \frac{\pi}{3},\frac{3\sqrt{3}}{2} $ 
+
+【解析】
+
+（Ⅰ）在 $ \triangle ABC $ 中
+
+ $ \because \cos B = -\frac{1}{7} $ 
+
+ $ \therefore B \in (\frac{\pi}{2}, \pi) $ 
+
+ $ \therefore \sin B = \sqrt{1 - \cos^{2}B} = \frac{4\sqrt{3}}{7} $  新东方在线
+
+由正弦定理得
+
+ $$ \frac{a}{\sin A}=\frac{b}{\sin B}\Rightarrow\frac{7}{\sin A}=\frac{8}{\frac{4\sqrt{3}}{7}} $$ 
+
+ $$ \therefore\sin A=\frac{\sqrt{3}}{2} $$ 
+
+ $$ \because B\in(\frac{\pi}{2},\pi) $$ 
+
+ $$ \therefore A\in(0,\frac{\pi}{2}) $$ 
+
+ $$ \therefore\angle A=\frac{\pi}{3}. $$ 
+
+新东方
+
+XDF.CN
+
+新东方 | 东方优播 DFUB
+
+（Ⅱ）$\sin C=\sin(\pi-C)=\sin(A+B)$
+
+ $$ =\sin A\cos B+\sin B\cos A $$ 
+
+ $$ =\frac{\sqrt{3}}{2}\times(-\frac{1}{7})+\frac{1}{2}\times\frac{4\sqrt{3}}{7} $$ 
+
+ $$ =\frac{3\sqrt{3}}{14} $$ 
+
+14
+
+如图所示,在 $ \triangle ABC $ 中
+
+ $ \because \sin C = \frac{h}{BC} $ 
+
+![](https://aka.doubaocdn.com/s/LuEQfHCcDu) $$ \therefore h=BC\cdot\sin C=7\times\frac{3\sqrt{3}}{14}=\frac{3\sqrt{3}}{2} $$ 
+
+∴ AC 边上的高为  $ \frac{3\sqrt{3}}{2} $ 
+
+### 16 \.（本小题14分）
+
+如图,在三棱柱  $ ABC-A_{1}B_{1}C_{1} $  中, $ CC_{1}\perp $  平面 ABC,D,E,F,G 分别为  $ AA_{1},AC,A_{1}C_{1},BB_{1} $  的中点, $ AB=BC=\sqrt{5},AC=AA_{1}=2. $ 
+
+（Ⅰ）求证: $ AC \perp $ 平面BEF；
+
+（Ⅱ）求二面角  $ B-CD-C_{1} $  的余弦值；
+
+（III）证明:直线FG与平面BCD相交.
+
+【解析】
+
+（ I ）∵ BA = BC, E 为 AC 的中点
+
+ $ \therefore BE \perp AC $ 
+
+![](https://aka.doubaocdn.com/s/bHgkZau5YW)∵ D, E, F, G 分别为  $ AA_{1}, AC, A_{1}C_{1}, BB_{1} $  的中点
+
+ $ \therefore EF // AA_{1} // CC_{1} $ 
+
+∵  $ CC_{1} \perp $  平面 ABC ∴  $ EF \perp $  平面 ABC
+
+∵  $ AC \subset $  平面 ABC ∴  $ EF \perp AC $ 
+
+∵  $ EF \cap BE = E, EF \subset $  平面 BEF,  $ BE \subset $  平面 BEF
+
+∴ AC ⊥ 平面 BEF
+
+（Ⅱ）∵EA,EB,EF 两两垂直
+
+ $$ E-xyz $$ 
+
+∴ 建立如图所示的空间直角坐标系E
+
+ $ \because AC=2,E $  为 AC 的中点
+
+ $ \therefore EA = EC = 1 $ 
+
+在  $ Rt\triangle ABC $  中
+
+ $ \angle BEC = 90^{\circ}, BC^{2} = BE^{2} + EC^{2} $ 
+
+ $ \therefore BE = 2 $ 
+
+![](https://aka.doubaocdn.com/s/NaAH8crbGx) $$ \therefore A(1,0,0),B(0,2,0),C(-1,0,0) $$ 
+
+ $ A_{1}(1,0,2),D(1,0,1),C_{1}(-1,0,2),B_{1}(0,2,2),G(0,2,1) $ 
+
+ $ \because BE \perp AC, BE \perp EF, AC \cap EF = E $ 
+
+ $ \therefore BE \perp $ 平面  $ ACC_{1}A_{1} $ 
+
+∴平面 $ CDC_{1} $ 的法向量为 $ \overrightarrow{EB}=(0,2,0) $ 
+
+ $ \therefore \overrightarrow{CD} = (2,0,1), \overrightarrow{CB} = (1,2,0) $ 
+
+设平面 BCD 的法向量为  $ \vec{n}=(a,b,c) $ 
+
+\therefore \left\{\begin{aligned}\vec{n}\cdot\overrightarrow{CD}=0\\ \vec{n}\cdot\overrightarrow{CB}=0\end{aligned}\right.\therefore \left\{\begin{aligned}2a+c=0\\ a+2b=0\end{aligned}\right.
+
+令a=2
+
+ $ \therefore b=-1,c=-4 $ 
+
+ $ \therefore $ 平面 BCD 的法向量  $ \vec{n}=(2,1,-4) $ 
+
+ $ \therefore \cos<\vec{n},EB>=\frac{-2}{2\times\sqrt{21}}=-\frac{\sqrt{21}}{21} $ 
+
+由图可得二面角  $ B-CD-C_{1} $  为钝角
+
+所以二面角  $ B-CD-C_{1} $  的余弦值为  $ -\frac{\sqrt{21}}{21} $ 
+
+（III）平面 BCD 的法向量为  $ \vec{n}=(2,-1,-4) $ 
+
+ $ \because G(0,2,1),F(0,0,2) $ 
+
+ $ \therefore \overrightarrow{GF}=(0,-2,1) $ 
+
+ $ \therefore \vec{n}\cdot\overrightarrow{GF}=-2 $ 
+
+ $ \therefore \vec{n} $  与  $ \overrightarrow{GF} $  不垂直
+
+ $ \therefore GF $  与平面 BCD 不平行且不在平面 BCD 内
+
+ $ \therefore GF $  与平面 BCD 相交
+
+17\.（本小题12分）
+
+电影公司随机收集了电影的有关数据,经分类整理得到下表:
+
+
+
+| 电影类型 | 第一类 第二类 第三类 第四类 第五类 第六类 |
+|---|---|
+
+
+
+| 电影部数 | 140 | 50 | 300 | 200 | 800 | 510 |
+|---|---|---|---|---|---|---|
+| 好评率 | 0.4 | 0.2 | 0.15 | 0.25 | 0.2 | 0.1 |
+
+好评率是指:一类电影中获得好评的部数与该类电影的部数的比值.
+
+假设所有电影是否获得好评相互独立.
+
+## 新东
+
+（Ⅰ）从电影公司收集的电影中随机选取1部,求这部电影是获得好评的第四类电影的概率;
+
+（Ⅱ）从第四类电影和第五类电影中各随机选取1部,估计恰有1部获得好评的概率;
+
+（III）假设每类电影得到人们喜欢的概率与表格中该类电影的好评率相等，用“ $ \xi_{k}=1 $ ”表示第k类电影得到人们喜欢，“ $ \xi_{k}=0 $ ”表示第k类电影没有得到人们喜欢（k=1,2,3,4,5,6），写出方差 $ D\xi_{1},D\xi_{2},D\xi_{3},D\xi_{4},D\xi_{5},D\xi_{6} $ 的大小关系.
+
+【答案】0.025;0.35; $ D\xi_{1}>D\xi_{4}>D\xi_{2}=D\xi_{5}>D\xi_{3}>D\xi_{6} $ 
+

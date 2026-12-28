@@ -1,0 +1,560 @@
+{
+  "subject": "数学",
+  "region": "北京卷",
+  "textbook": "人教A版（2019）",
+  "updatedAt": "2026-12-27",
+  "note": "知识图谱以《普通高中数学课程标准（2017年版2020年修订）》与人教A版教材为纲，知识点编号用于题库打标与掌握度追踪；得分位蓝图按 2024–2026 北京卷实际结构（10 选择 + 5 填空 + 6 解答，满分 150）设定。",
+  "slots": [
+    {
+      "id": "choice-basic", "name": "选择·基础", "short": "第1–7题", "score": 28, "count": 7,
+      "tier": "foundation", "coreKps": ["kp-set", "kp-complex", "kp-vector", "kp-exp-log", "kp-trig-def"],
+      "desc": "集合、复数、向量、指对比较、三角定义等基础小题，目标是 28 分全拿"
+    },
+    {
+      "id": "choice-hard", "name": "选择·压轴", "short": "第8–10题", "score": 12, "count": 3,
+      "tier": "advanced", "coreKps": ["kp-new-def-set", "kp-func-zero", "kp-choice-hard", "kp-quad-ineq"],
+      "desc": "第8–10题常考计数、函数图像与性质、新定义，是全卷区分度的第一道关口"
+    },
+    {
+      "id": "fill-basic", "name": "填空·基础", "short": "第11–13题", "score": 15, "count": 3,
+      "tier": "foundation", "coreKps": ["kp-ineq", "kp-triangle", "kp-parabola", "kp-hyperbola", "kp-arith"],
+      "desc": "解三角形、圆锥曲线、二项式、数列等基础填空，一空多答要写全"
+    },
+    {
+      "id": "fill-hard", "name": "填空·压轴", "short": "第14–15题", "score": 10, "count": 2,
+      "tier": "advanced", "coreKps": ["kp-choice-hard", "kp-new-def-set", "kp-conic-range"],
+      "desc": "第14–15题常为圆与向量、函数与数列的新定义多空题，采取“先拿第一空”策略"
+    },
+    {
+      "id": "trig", "name": "解答·三角", "short": "第16题", "score": 13, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-trig-graph", "kp-triangle"],
+      "desc": "三角恒等变换、y=Asin(ωx+φ) 性质或解三角形，属于必拿分题"
+    },
+    {
+      "id": "prob-stat", "name": "解答·概率统计", "short": "第17题", "score": 14, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-prob-basic", "kp-cond-prob", "kp-dist", "kp-stats-basic"],
+      "desc": "以真实情境（如天文星等、保险理赔）为背景考查分布列、期望与统计判断"
+    },
+    {
+      "id": "solid", "name": "解答·立体几何", "short": "第18题", "score": 14, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-solid-basic", "kp-solid-par", "kp-solid-perp", "kp-space-vec"],
+      "desc": "第(1)问证明平行垂直，第(2)(3)问用空间向量求角与探索点"
+    },
+    {
+      "id": "conic", "name": "解答·解析几何", "short": "第19题", "score": 14, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-ellipse", "kp-conic-line", "kp-conic-fixed"],
+      "desc": "椭圆方程、直线与椭圆位置关系、定点定值，第(1)问必须稳拿"
+    },
+    {
+      "id": "deriv", "name": "解答·导数", "short": "第20题", "score": 15, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-deriv-basic", "kp-deriv-mono", "kp-deriv-zero", "kp-deriv-proof"],
+      "desc": "切线、单调性、零点与不等式证明，分步给分，第(1)问是底线"
+    },
+    {
+      "id": "new-def", "name": "解答·新定义", "short": "第21题", "score": 15, "count": 1,
+      "tier": "sprint", "coreKps": ["kp-new-def-seq", "kp-new-def-set", "kp-innovation", "kp-seq-recur"],
+      "desc": "北京卷标志性压轴题，以数列或集合新定义考查阅读、构造与论证，冲清北必攻"
+    }
+  ],
+  "kps": [
+    {
+      "id": "kp-set", "name": "集合的概念与运算", "grade": "高一", "term": "上学期", "module": "集合与常用逻辑用语",
+      "textbook": "必修第一册 第一章", "difficulty": 1, "weight": 3, "prereq": [], "slots": ["choice-basic"],
+      "core": "先化简集合（解不等式、求值域），再借助数轴或韦恩图求交、并、补。",
+      "examNote": "北京卷第1题常客，多与一元二次不等式、函数定义域/值域结合，注意代表元素的含义与端点取舍。"
+    },
+    {
+      "id": "kp-logic", "name": "充分条件、必要条件与量词", "grade": "高一", "term": "上学期", "module": "集合与常用逻辑用语",
+      "textbook": "必修第一册 第一章", "difficulty": 1, "weight": 2, "prereq": ["kp-set"], "slots": ["choice-basic", "choice-hard"],
+      "core": "小范围推出大范围：p⇒q 时 p 是 q 的充分条件；判断否定命题注意量词互换。",
+      "examNote": "常与不等式解集、函数单调性、数列结合，以“充分不必要”形式出现在选择前段或中段。"
+    },
+    {
+      "id": "kp-ineq", "name": "不等式性质与基本不等式", "grade": "高一", "term": "上学期", "module": "一元二次函数、方程和不等式",
+      "textbook": "必修第一册 第二章", "difficulty": 2, "weight": 3, "prereq": [], "slots": ["choice-basic", "fill-basic"],
+      "core": "基本不等式 a+b≥2√(ab) 要验证“一正二定三相等”，配凑定值是关键。",
+      "examNote": "常以小题考最值或大小比较，也可作为函数、数列最值的工具出现。"
+    },
+    {
+      "id": "kp-quad-ineq", "name": "一元二次不等式与恒成立", "grade": "高一", "term": "上学期", "module": "一元二次函数、方程和不等式",
+      "textbook": "必修第一册 第二章", "difficulty": 2, "weight": 3, "prereq": ["kp-ineq"], "slots": ["choice-basic", "choice-hard"],
+      "core": "二次不等式看开口与判别式；恒成立优先分离参数，其次讨论二次项系数与端点。",
+      "examNote": "集合题的分母、分段函数定义域、导数讨论的底层工具，选填压轴常嵌套考查。"
+    },
+    {
+      "id": "kp-func-concept", "name": "函数的概念与表示", "grade": "高一", "term": "上学期", "module": "函数的概念与性质",
+      "textbook": "必修第一册 第三章", "difficulty": 1, "weight": 3, "prereq": [], "slots": ["choice-basic"],
+      "core": "定义域优先；分段函数求值由内向外，解方程/不等式要分段讨论并验证。",
+      "examNote": "常与集合、分段函数求值、实际情境建模结合出现在选择前段。"
+    },
+    {
+      "id": "kp-func-props", "name": "函数的单调性、奇偶性与周期性", "grade": "高一", "term": "上学期", "module": "函数的概念与性质",
+      "textbook": "必修第一册 第三章", "difficulty": 2, "weight": 4, "prereq": ["kp-func-concept"], "slots": ["choice-basic", "choice-hard"],
+      "core": "奇偶看对称、单调看趋势、周期看平移；抽象函数不等式用单调性脱去 f。",
+      "examNote": "北京卷高频：比较大小、解抽象不等式、函数图像识别，近年常与导数或新定义结合。"
+    },
+    {
+      "id": "kp-power", "name": "幂函数与对勾函数", "grade": "高一", "term": "上学期", "module": "函数的概念与性质",
+      "textbook": "必修第一册 第三章", "difficulty": 2, "weight": 2, "prereq": ["kp-func-props"], "slots": ["choice-basic"],
+      "core": "幂函数抓住第一象限图像与指数大小；对勾函数 y=x+a/x 在 √a 处取最值。",
+      "examNote": "多作为比较大小、求最值、函数图像题的背景，注意定义域与奇偶性。"
+    },
+    {
+      "id": "kp-exp-log", "name": "指数对数运算与比较大小", "grade": "高一", "term": "上学期", "module": "指数函数与对数函数",
+      "textbook": "必修第一册 第四章", "difficulty": 2, "weight": 4, "prereq": ["kp-func-props"], "slots": ["choice-basic"],
+      "core": "比较大小先找中间量 0、1，再化同底或同指，必要时构造函数或作差。",
+      "examNote": "北京卷几乎年年考：指对幂比较大小、指对运算、图像交点，如 2025 年第 3 题。"
+    },
+    {
+      "id": "kp-func-zero", "name": "函数图像、零点与数形结合", "grade": "高一", "term": "上学期", "module": "指数函数与对数函数",
+      "textbook": "必修第一册 第四章", "difficulty": 3, "weight": 4, "prereq": ["kp-exp-log"], "slots": ["choice-hard", "fill-hard"],
+      "core": "零点个数转化为两图像交点个数，画图抓定点、渐近线、奇偶与单调。",
+      "examNote": "选填压轴的常客：分段函数零点个数、参数范围、图像交点，如 2025 年第 7 题。"
+    },
+    {
+      "id": "kp-vector", "name": "平面向量的线性运算与数量积", "grade": "高一", "term": "下学期", "module": "平面向量及其应用",
+      "textbook": "必修第二册 第六章", "difficulty": 2, "weight": 4, "prereq": [], "slots": ["choice-basic"],
+      "core": "基底法或坐标法；数量积 a·b=|a||b|cosθ=x1x2+y1y2，投影与夹角公式要熟。",
+      "examNote": "北京卷选择题常客，近年多考坐标运算、夹角、模长与最值，如 2025 年第 5 题。"
+    },
+    {
+      "id": "kp-complex", "name": "复数的概念与四则运算", "grade": "高一", "term": "下学期", "module": "复数",
+      "textbook": "必修第二册 第七章", "difficulty": 1, "weight": 3, "prereq": [], "slots": ["choice-basic"],
+      "core": "分母实数化乘共轭复数，i²=-1；共轭、模、对应点坐标三者要分清。",
+      "examNote": "北京卷第 2 题常驻，属于送分题，务必 30 秒内拿下并检查符号。"
+    },
+    {
+      "id": "kp-trig-def", "name": "三角函数定义、诱导公式与同角关系", "grade": "高一", "term": "下学期", "module": "三角函数",
+      "textbook": "必修第一册 第五章", "difficulty": 1, "weight": 3, "prereq": [], "slots": ["choice-basic", "fill-basic"],
+      "core": "终边定义与单位圆结合，诱导公式口诀“奇变偶不变，符号看象限”。",
+      "examNote": "常与解三角形、恒等变换合并考查，也可能出现在填空题第一空。"
+    },
+    {
+      "id": "kp-trig-graph", "name": "三角恒等变换与 y=Asin(ωx+φ) 的图像性质", "grade": "高一", "term": "下学期", "module": "三角函数",
+      "textbook": "必修第一册 第五章", "difficulty": 3, "weight": 5, "prereq": ["kp-trig-def"], "slots": ["trig"],
+      "core": "降幂 → 辅助角化一角一次 → 整体代换求周期、单调区间与值域。",
+      "examNote": "第 16 题常客（如 2025 年），拿到解析式后必须写全定义域与整体区间。"
+    },
+    {
+      "id": "kp-triangle", "name": "解三角形（正弦定理、余弦定理、面积）", "grade": "高一", "term": "下学期", "module": "平面向量及其应用",
+      "textbook": "必修第二册 第六章", "difficulty": 2, "weight": 5, "prereq": ["kp-trig-graph"], "slots": ["trig", "fill-basic"],
+      "core": "知两角一边用正弦，知两边夹角或三边用余弦；面积 S=½ab·sinC，注意多解取舍。",
+      "examNote": "2024 年第 16 题、2025 年填空第 11 题均考，北京卷偏爱“条件选择型”与最值型。"
+    },
+    {
+      "id": "kp-solid-basic", "name": "空间几何体的表面积与体积", "grade": "高一", "term": "下学期", "module": "立体几何初步",
+      "textbook": "必修第二册 第八章", "difficulty": 2, "weight": 3, "prereq": [], "slots": ["solid", "choice-basic"],
+      "core": "柱锥台球公式要熟，割补、等体积转化与展开图是求表面积的三板斧。",
+      "examNote": "常与数学文化（刘徽、祖暅原理）或外接球结合，如 2025 年第 6 题。"
+    },
+    {
+      "id": "kp-solid-par", "name": "空间线面平行的判定与性质", "grade": "高一", "term": "下学期", "module": "立体几何初步",
+      "textbook": "必修第二册 第八章", "difficulty": 2, "weight": 3, "prereq": ["kp-solid-basic"], "slots": ["solid"],
+      "core": "线面平行找线线平行（中位线、平行四边形），书写时“面内、面外、平行”三要素写全。",
+      "examNote": "解答题第(1)问的常见设问，证明规范是拿分关键。"
+    },
+    {
+      "id": "kp-solid-perp", "name": "空间线面垂直的判定与性质", "grade": "高一", "term": "下学期", "module": "立体几何初步",
+      "textbook": "必修第二册 第八章", "difficulty": 2, "weight": 4, "prereq": ["kp-solid-par"], "slots": ["solid"],
+      "core": "线线垂直推线面垂直，需两条相交直线；线面垂直再推线线垂直，是立体几何证明的核心链条。",
+      "examNote": "第(1)问证明垂直或第(2)问建系的依据，如 2025 年第 18 题证 CF⊥BD。"
+    },
+    {
+      "id": "kp-stats-basic", "name": "抽样方法与样本数字特征", "grade": "高一", "term": "下学期", "module": "统计",
+      "textbook": "必修第二册 第九章", "difficulty": 2, "weight": 3, "prereq": [], "slots": ["prob-stat", "choice-basic"],
+      "core": "分层抽样按比例分配；平均数、方差、中位数、百分位数的计算与“稳定性”解释要准确。",
+      "examNote": "概率统计解答题的第(1)(3)问常考用频率估计概率、比较方差或做决策判断。"
+    },
+    {
+      "id": "kp-prob-basic", "name": "古典概型与事件的关系运算", "grade": "高一", "term": "下学期", "module": "概率",
+      "textbook": "必修第二册 第十章", "difficulty": 1, "weight": 3, "prereq": [], "slots": ["prob-stat"],
+      "core": "古典概型数清基本事件总数与有利个数；互斥用加法、独立用乘法、对立用 1 减。",
+      "examNote": "第 17 题第(1)问的基础，常以真实情境（如 2025 年星等数据）给出表格。"
+    },
+    {
+      "id": "kp-line", "name": "直线方程与两直线位置关系", "grade": "高二", "term": "上学期", "module": "直线和圆的方程",
+      "textbook": "选择性必修第一册 第二章", "difficulty": 2, "weight": 2, "prereq": [], "slots": ["conic", "choice-basic"],
+      "core": "斜率与倾斜角、点到直线距离、平行（斜率相等或截距不同）与垂直（k1k2=-1 或 A1A2+B1B2=0）。",
+      "examNote": "解析几何的基础工具，也常在圆与圆锥曲线题中作为中间步骤出现。"
+    },
+    {
+      "id": "kp-circle", "name": "圆的方程与直线、圆的位置关系", "grade": "高二", "term": "上学期", "module": "直线和圆的方程",
+      "textbook": "选择性必修第一册 第二章", "difficulty": 2, "weight": 3, "prereq": ["kp-line"], "slots": ["fill-hard", "choice-basic"],
+      "core": "几何法优先：弦长用垂径定理 r²=d²+(l/2)²，切线用圆心到直线距离等于半径。",
+      "examNote": "近年来填空第 14 题常以圆为载体考查向量、三角或最值，如 2025 年第 14 题。"
+    },
+    {
+      "id": "kp-space-vec", "name": "空间向量与立体几何", "grade": "高二", "term": "上学期", "module": "空间向量与立体几何",
+      "textbook": "选择性必修第一册 第一章", "difficulty": 3, "weight": 5, "prereq": ["kp-solid-perp"], "slots": ["solid"],
+      "core": "建系 → 写点 → 求法向量 → 用夹角公式；二面角注意锐钝判断，探索点设参数列方程。",
+      "examNote": "北京卷第 18 题的核心，第(2)(3)问基本都用空间向量完成。"
+    },
+    {
+      "id": "kp-ellipse", "name": "椭圆的定义、方程与几何性质", "grade": "高二", "term": "上学期", "module": "圆锥曲线的方程",
+      "textbook": "选择性必修第一册 第三章", "difficulty": 2, "weight": 4, "prereq": ["kp-circle"], "slots": ["conic"],
+      "core": "定义 |PF1|+|PF2|=2a，抓住 a、b、c 的勾股关系与离心率 e=c/a。",
+      "examNote": "第 19 题第(1)问求方程/离心率，属于必拿分，如 2025 年第 19 题。"
+    },
+    {
+      "id": "kp-hyperbola", "name": "双曲线的定义、方程与渐近线", "grade": "高二", "term": "上学期", "module": "圆锥曲线的方程",
+      "textbook": "选择性必修第一册 第三章", "difficulty": 2, "weight": 4, "prereq": ["kp-ellipse"], "slots": ["fill-basic", "choice-basic"],
+      "core": "||PF1|-|PF2||=2a，渐近线 y=±(b/a)x，焦点在实轴所在轴上，注意 a² 与 b² 谁正。",
+      "examNote": "填空第 12–13 题常客，近年也结合旋转坐标系、整点个数出新定义式填空（如 2025 年第 13 题）。"
+    },
+    {
+      "id": "kp-parabola", "name": "抛物线的定义、方程与焦点弦", "grade": "高二", "term": "上学期", "module": "圆锥曲线的方程",
+      "textbook": "选择性必修第一册 第三章", "difficulty": 2, "weight": 4, "prereq": ["kp-ellipse"], "slots": ["fill-basic"],
+      "core": "焦半径等于到准线距离，焦点弦用 x1+x2+p；标准方程四种形式与 p 的几何意义（焦点到准线距离）。",
+      "examNote": "填空常考方程与焦点、准线、焦点弦，如 2025 年第 12 题。"
+    },
+    {
+      "id": "kp-conic-line", "name": "直线与圆锥曲线的位置关系", "grade": "高二", "term": "上学期", "module": "圆锥曲线的方程",
+      "textbook": "选择性必修第一册 第三章", "difficulty": 3, "weight": 5, "prereq": ["kp-ellipse", "kp-hyperbola", "kp-parabola"], "slots": ["conic"],
+      "core": "设线联立 → 判别式与韦达定理 → 弦长公式 → 面积/斜率条件；设线方式（y=kx+m 或 x=my+t）要避开斜率不存在。",
+      "examNote": "第 19 题第(2)问的主战场，重在表达向量/斜率条件并化归到 x1+x2、x1x2。"
+    },
+    {
+      "id": "kp-conic-fixed", "name": "圆锥曲线中的定点、定值与证明", "grade": "高二", "term": "下学期", "module": "圆锥曲线的方程",
+      "textbook": "选择性必修第一册 第三章", "difficulty": 4, "weight": 5, "prereq": ["kp-conic-line"], "slots": ["conic"],
+      "core": "先猜后证：用特殊位置找定点定值，再用韦达定理写出一般表达式消参。",
+      "examNote": "北京卷第 19 题常以“求证 |OM|·|ON| 为定值”等形式出现（如 2025 年），是冲 130+ 的关键。"
+    },
+    {
+      "id": "kp-conic-range", "name": "圆锥曲线中的范围与最值问题", "grade": "高二", "term": "下学期", "module": "圆锥曲线的方程",
+      "textbook": "选择性必修第一册 第三章", "difficulty": 4, "weight": 4, "prereq": ["kp-conic-line"], "slots": ["conic", "fill-hard"],
+      "core": "把目标量表示为单变量函数，利用判别式、基本不等式、导数或几何意义求范围。",
+      "examNote": "常与定点定值交替出现，也是选填压轴的常见背景。"
+    },
+    {
+      "id": "kp-arith", "name": "等差数列", "grade": "高二", "term": "上学期", "module": "数列",
+      "textbook": "选择性必修第二册 第四章", "difficulty": 2, "weight": 4, "prereq": [], "slots": ["choice-basic", "fill-basic"],
+      "core": "基本量法：a1、d、n、an、Sn 知三求二；下标和性质与片段和性质可提速。",
+      "examNote": "常与等比数列综合出现在选填，或作为新定义压轴的背景结构。"
+    },
+    {
+      "id": "kp-geo", "name": "等比数列", "grade": "高二", "term": "上学期", "module": "数列",
+      "textbook": "选择性必修第二册 第四章", "difficulty": 2, "weight": 4, "prereq": ["kp-arith"], "slots": ["choice-basic", "fill-basic"],
+      "core": "基本量法与 q=1 的分类讨论，前 n 项和公式记准；注意奇数项/偶数项符号规律。",
+      "examNote": "2025 年新定义第 21 题以“a_n+a_{n+1}=m·a_{n+2}”为背景，本质是特征方程与等比数列构造。"
+    },
+    {
+      "id": "kp-seq-sum", "name": "数列通项与求和方法", "grade": "高二", "term": "上学期", "module": "数列",
+      "textbook": "选择性必修第二册 第四章", "difficulty": 3, "weight": 4, "prereq": ["kp-arith", "kp-geo"], "slots": ["choice-hard", "new-def"],
+      "core": "错位相减、裂项相消、分组求和、倒序相加；先仔细观察通项结构再选方法。",
+      "examNote": "可能在选填或第 21 题第(2)问考查，错位相减要算到最后一步并化简。"
+    },
+    {
+      "id": "kp-seq-recur", "name": "递推数列与数列不等式", "grade": "高二", "term": "下学期", "module": "数列",
+      "textbook": "选择性必修第二册 第四章", "difficulty": 4, "weight": 4, "prereq": ["kp-seq-sum"], "slots": ["new-def"],
+      "core": "构造等差/等比（待定系数、取倒数、取对数），数归证明；放缩时先保留规律项。",
+      "examNote": "北京卷压轴常用递推关系与有界性、单调性结合，如 2025 年第 21 题。"
+    },
+    {
+      "id": "kp-deriv-basic", "name": "导数的运算与几何意义", "grade": "高二", "term": "上学期", "module": "一元函数的导数及其应用",
+      "textbook": "选择性必修第二册 第五章", "difficulty": 2, "weight": 4, "prereq": [], "slots": ["deriv"],
+      "core": "基本初等函数导数表 + 四则运算与复合函数链式法则；切线 y-f(x0)=f'(x0)(x-x0)，区分“在某点”与“过某点”。",
+      "examNote": "第 20 题第(1)问通常求切线或讨论单调性，是必须拿下的起步分。"
+    },
+    {
+      "id": "kp-deriv-mono", "name": "导数与函数单调性、极值最值", "grade": "高二", "term": "下学期", "module": "一元函数的导数及其应用",
+      "textbook": "选择性必修第二册 第五章", "difficulty": 3, "weight": 5, "prereq": ["kp-deriv-basic"], "slots": ["deriv"],
+      "core": "求导 → 通分整理 → 判断导函数符号（必要时构造/二次求导）→ 列表得单调区间与极值。",
+      "examNote": "第 20 题(2)的核心，分类讨论时要找到分类标准并逐一写清。"
+    },
+    {
+      "id": "kp-deriv-zero", "name": "导数与函数零点、参数讨论", "grade": "高二", "term": "下学期", "module": "一元函数的导数及其应用",
+      "textbook": "选择性必修第二册 第五章", "difficulty": 4, "weight": 5, "prereq": ["kp-deriv-mono"], "slots": ["deriv"],
+      "core": "零点存在性用“单调性 + 异号端点”，参数讨论优先分离参数或放缩找“隐零点”。",
+      "examNote": "第 20 题压轴问的高频形式，背景常为 e^x、lnx 与多项式的混合。"
+    },
+    {
+      "id": "kp-deriv-proof", "name": "导数与不等式证明、构造技巧", "grade": "高二", "term": "下学期", "module": "一元函数的导数及其应用",
+      "textbook": "选择性必修第二册 第五章", "difficulty": 5, "weight": 4, "prereq": ["kp-deriv-zero"], "slots": ["deriv", "new-def"],
+      "core": "移项构造差函数、隔离指数与对数分别放缩（如 e^x≥x+1、lnx≤x-1）、多次求导。",
+      "examNote": "压轴问冲分必备，北京卷近年导数题也常见选条件后证明的开放形式。"
+    },
+    {
+      "id": "kp-counting", "name": "计数原理、排列组合与二项式定理", "grade": "高二", "term": "下学期", "module": "计数原理",
+      "textbook": "选择性必修第三册 第六章", "difficulty": 2, "weight": 4, "prereq": [], "slots": ["choice-basic", "choice-hard"],
+      "core": "分类加法、分步乘法；特殊元素/位置优先、相邻捆绑、不相邻插空、定序除法；二项式通项 T_{k+1}=C(n,k)a^{n-k}b^k。",
+      "examNote": "2025 年分别出现在选择第 8 题（排列）与 2026 年选择第 4 题（二项式系数），常放在中后段。"
+    },
+    {
+      "id": "kp-cond-prob", "name": "条件概率、全概率公式与独立性", "grade": "高二", "term": "下学期", "module": "随机变量及其分布",
+      "textbook": "选择性必修第三册 第七章", "difficulty": 2, "weight": 3, "prereq": ["kp-prob-basic"], "slots": ["prob-stat", "choice-basic"],
+      "core": "P(B|A)=P(AB)/P(A)；全概率按“原因”划分样本空间，贝叶斯反过来求原因概率。",
+      "examNote": "北京卷第 17 题常与前两问的概率计算融合，理解“在……条件下”是关键。"
+    },
+    {
+      "id": "kp-dist", "name": "离散型随机变量的分布列、均值与方差", "grade": "高二", "term": "下学期", "module": "随机变量及其分布",
+      "textbook": "选择性必修第三册 第七章", "difficulty": 3, "weight": 5, "prereq": ["kp-cond-prob", "kp-counting"], "slots": ["prob-stat"],
+      "core": "写全随机变量取值 → 逐项求概率（超几何/二项/独立事件）→ 列表 → 用 E(X)=Σxip_i、D(X)=Σ(xi-E(X))²pi。",
+      "examNote": "第 17 题第(2)问的核心，如 2025 年星等题求 X 的分布列与期望。"
+    },
+    {
+      "id": "kp-normal", "name": "正态分布与统计案例", "grade": "高二", "term": "下学期", "module": "成对数据的统计分析",
+      "textbook": "选择性必修第三册 第八章", "difficulty": 2, "weight": 3, "prereq": ["kp-stats-basic"], "slots": ["prob-stat", "choice-basic"],
+      "core": "正态曲线关于 x=μ 对称，3σ 原则；回归直线过样本中心，独立性检验看 χ² 与临界值。",
+      "examNote": "多在选择前中段或概率统计题中作为判断型设问出现，重概念理解而非复杂计算。"
+    },
+    {
+      "id": "kp-new-def-seq", "name": "数列新定义与性质探究", "grade": "高三", "term": "一轮复习", "module": "新定义与创新压轴",
+      "textbook": "综合拓展", "difficulty": 5, "weight": 5, "prereq": ["kp-seq-recur", "kp-geo"], "slots": ["new-def"],
+      "core": "逐条翻译定义条件（有界、正项、递推）→ 用特征方程/构造辅助数列验证 → 归纳与反证。",
+      "examNote": "北京卷第 21 题最常见形态（如 2025 年性质 P(m) 数列），第(1)问看懂定义即可得分。"
+    },
+    {
+      "id": "kp-new-def-set", "name": "集合、函数与曲线新定义问题", "grade": "高三", "term": "一轮复习", "module": "新定义与创新压轴",
+      "textbook": "综合拓展", "difficulty": 5, "weight": 4, "prereq": ["kp-func-props", "kp-ineq"], "slots": ["choice-hard", "fill-hard", "new-def"],
+      "core": "把新符号/新性质翻译成不等式或集合关系，先代入特例判断，再构造反例排除。",
+      "examNote": "选择第 10 题、填空第 15 题常客（如 2025 年第 10 题 Δ(X)、第 15 题直系祖先），重逻辑与举反例。"
+    },
+    {
+      "id": "kp-innovation", "name": "创新压轴题：构造、估计与证明", "grade": "高三", "term": "二轮冲刺", "module": "新定义与创新压轴",
+      "textbook": "综合拓展", "difficulty": 5, "weight": 4, "prereq": ["kp-new-def-seq"], "slots": ["new-def"],
+      "core": "从特殊到一般：先算 n=1,2,3 找规律，再猜想并证明；构造题常用极端情形与抽屉原理。",
+      "examNote": "第 21 题第(2)(3)问的冲刺目标，也是清北强基/竞赛思维的衔接点。"
+    },
+    {
+      "id": "kp-app-model", "name": "数学建模与跨学科应用", "grade": "高三", "term": "一轮复习", "module": "数学建模与学科融合",
+      "textbook": "综合拓展", "difficulty": 3, "weight": 3, "prereq": ["kp-func-props", "kp-prob-basic"], "slots": ["choice-hard", "prob-stat"],
+      "core": "读题抓变量与关系 → 设量建式 → 注意实际意义与定义域 → 回到情境作答。",
+      "examNote": "北京卷强调真实情境：捕食者模型（2025 第 9 题）、天体星等（第 17 题）、保险理赔（2024 第 18 题）。"
+    },
+    {
+      "id": "kp-math-culture", "name": "数学文化与古籍中的数学", "grade": "高三", "term": "一轮复习", "module": "数学建模与学科融合",
+      "textbook": "综合拓展", "difficulty": 2, "weight": 2, "prereq": ["kp-solid-basic"], "slots": ["choice-basic", "choice-hard"],
+      "core": "把古文/史料翻译成几何或代数模型（刘徽割补、祖暅原理、阳马鳖臑等），再套用常规公式。",
+      "examNote": "北京卷特色题型，如 2025 年第 6 题以刘徽《九章算术注》鳖臑为背景考体积与表面积。"
+    },
+    {
+      "id": "kp-methods", "name": "四大思想方法：数形结合、分类讨论、化归转化、函数方程", "grade": "高三", "term": "一轮复习", "module": "综合复习",
+      "textbook": "综合拓展", "difficulty": 3, "weight": 4, "prereq": ["kp-func-props", "kp-conic-line", "kp-deriv-mono"], "slots": ["choice-hard", "fill-hard", "new-def"],
+      "core": "遇到陌生问题问三句：能不能画图？要不要分类？能不能化为熟悉模型？",
+      "examNote": "不直接命题，但贯穿整张北京卷，是二轮复习的方法论主线。"
+    },
+    {
+      "id": "kp-exam-strategy", "name": "北京卷应试策略与时间分配", "grade": "高三", "term": "二轮冲刺", "module": "综合复习",
+      "textbook": "综合拓展", "difficulty": 2, "weight": 3, "prereq": ["kp-methods"], "slots": [],
+      "core": "选填控制在 40–45 分钟，16–18 题稳准，19–21 题分问拿分；先易后难、遇阻跳过、留 10 分钟检查。",
+      "examNote": "通过“真题实战”限时训练落实，不单独以题目计分。"
+    },
+    {
+      "id": "kp-choice-hard", "name": "选填压轴综合（小题压轴）", "grade": "高三", "term": "二轮冲刺", "module": "综合复习",
+      "textbook": "综合拓展", "difficulty": 4, "weight": 5, "prereq": ["kp-func-zero", "kp-counting", "kp-seq-sum", "kp-new-def-set"], "slots": ["choice-hard", "fill-hard"],
+      "core": "特值排除、数形结合、构造反例、先猜后证；多空题采取“先拿第一空”策略。",
+      "examNote": "北京卷选填后段近年必有一道新定义或应用题，一道导数/函数图像题，一道计数或数列题。"
+    },
+    {
+      "id": "kp-solution-standard", "name": "解答题规范与分步得分", "grade": "高三", "term": "二轮冲刺", "module": "综合复习",
+      "textbook": "综合拓展", "difficulty": 2, "weight": 3, "prereq": ["kp-methods"], "slots": [],
+      "core": "证明写全定理条件，建系先证垂直，分类讨论写“当……时”，求出结果要作答并检验取舍。",
+      "examNote": "北京卷解答题分步给分，规范书写可多拿 3–5 分，是 120+ 的隐形门槛。"
+    }
+  ],
+  "regionMeta": {
+    "beijing": { "label": "北京卷", "full": "北京卷（自主命题）", "totalScore": 150, "structure": "10 单选×4 + 5 填空×5 + 6 解答（共 85 分）" },
+    "guizhou": { "label": "贵州卷", "full": "贵州卷（新课标Ⅱ卷）", "totalScore": 150, "structure": "8 单选×5 + 3 多选×6 + 3 填空×5 + 5 解答（共 77 分）" },
+    "xkb1": { "label": "新课标Ⅰ卷", "full": "新课标Ⅰ卷（全国一卷）", "totalScore": 150, "structure": "8 单选×5 + 3 多选×6 + 3 填空×5 + 5 解答（共 77 分）" },
+    "tianjin": { "label": "天津卷", "full": "天津卷（自主命题）", "totalScore": 150, "structure": "9 单选×5 + 6 填空×5 + 5 解答（14/15/15/15/16，共 75 分）" },
+    "shanghai": { "label": "上海卷", "full": "上海卷（自主命题）", "totalScore": 150, "structure": "12 填空（54 分）+ 4 单选（18 分）+ 5 解答（78 分）" }
+  },
+  "guizhouSlots": [
+    {
+      "id": "gz-single-basic", "name": "单选·基础", "short": "第1–6题", "score": 30, "count": 6,
+      "tier": "foundation", "coreKps": ["kp-set", "kp-complex", "kp-vector", "kp-exp-log", "kp-trig-def"],
+      "desc": "集合、复数、向量、不等式、指对与函数基础，新课标Ⅱ卷第1–6题，目标是 30 分全拿"
+    },
+    {
+      "id": "gz-single-hard", "name": "单选·压轴", "short": "第7–8题", "score": 10, "count": 2,
+      "tier": "advanced", "coreKps": ["kp-func-zero", "kp-conic-line", "kp-deriv-mono", "kp-solid-perp", "kp-choice-hard"],
+      "desc": "第7–8题常考立体几何、函数与导数、圆锥曲线综合，是单选的分水岭"
+    },
+    {
+      "id": "gz-multi", "name": "多项选择", "short": "第9–11题", "score": 18, "count": 3,
+      "tier": "advanced", "coreKps": ["kp-func-props", "kp-ineq", "kp-prob-basic", "kp-arith", "kp-geo", "kp-dist", "kp-space-vec"],
+      "desc": "每题 6 分，全部选对得 6 分、部分选对得部分分、有错选得 0 分；考函数性质、不等式、数列、概率与立体几何"
+    },
+    {
+      "id": "gz-fill-basic", "name": "填空·基础", "short": "第12–13题", "score": 10, "count": 2,
+      "tier": "foundation", "coreKps": ["kp-triangle", "kp-circle", "kp-parabola", "kp-counting", "kp-ineq"],
+      "desc": "解三角形、圆锥曲线、计数原理、圆等基础填空，每题 5 分"
+    },
+    {
+      "id": "gz-fill-hard", "name": "填空·压轴", "short": "第14题", "score": 5, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-choice-hard", "kp-conic-range", "kp-new-def-set"],
+      "desc": "第14题常为函数、圆锥曲线或立体几何的压轴填空，先拿第一空"
+    },
+    {
+      "id": "gz-sol-15", "name": "解答·第15题", "short": "第15题", "score": 13, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-trig-graph", "kp-triangle", "kp-prob-basic"],
+      "desc": "第15题常考解三角形或概率统计，属于必拿分题（13 分）"
+    },
+    {
+      "id": "gz-sol-16", "name": "解答·第16题", "short": "第16题", "score": 15, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-space-vec", "kp-solid-perp", "kp-solid-par", "kp-deriv-basic"],
+      "desc": "第16题常考立体几何或导数第(1)问，证明与计算并重（15 分）"
+    },
+    {
+      "id": "gz-sol-17", "name": "解答·第17题", "short": "第17题", "score": 15, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-ellipse", "kp-conic-line", "kp-deriv-mono", "kp-dist"],
+      "desc": "第17题常考圆锥曲线或概率分布列，是能否上 110 的关键（15 分）"
+    },
+    {
+      "id": "gz-sol-18", "name": "解答·第18题", "short": "第18题", "score": 17, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-deriv-basic", "kp-deriv-mono", "kp-deriv-zero", "kp-conic-fixed"],
+      "desc": "第18题常考导数综合或解析几何定点定值，第(1)问必须稳拿（17 分）"
+    },
+    {
+      "id": "gz-sol-19", "name": "解答·第19题", "short": "第19题", "score": 17, "count": 1,
+      "tier": "sprint", "coreKps": ["kp-new-def-seq", "kp-new-def-set", "kp-innovation", "kp-deriv-proof", "kp-conic-fixed", "kp-seq-recur"],
+      "desc": "第19题是新定义/创新压轴，第(1)问读懂定义即可拿分，冲刺 130+ 必攻（17 分）"
+    }
+  ],
+  "xkb1Slots": [
+    {
+      "id": "x1-single-basic", "name": "单选·基础", "short": "第1–6题", "score": 30, "count": 6,
+      "tier": "foundation", "coreKps": ["kp-set", "kp-complex", "kp-vector", "kp-exp-log", "kp-trig-def"],
+      "desc": "集合、复数、向量、不等式、指对与函数基础，新课标Ⅰ卷第1–6题，目标是 30 分全拿"
+    },
+    {
+      "id": "x1-single-hard", "name": "单选·压轴", "short": "第7–8题", "score": 10, "count": 2,
+      "tier": "advanced", "coreKps": ["kp-func-zero", "kp-conic-line", "kp-deriv-mono", "kp-solid-perp", "kp-choice-hard"],
+      "desc": "第7–8题常考立体几何、函数与导数、圆锥曲线综合，是单选的分水岭"
+    },
+    {
+      "id": "x1-multi", "name": "多项选择", "short": "第9–11题", "score": 18, "count": 3,
+      "tier": "advanced", "coreKps": ["kp-func-props", "kp-ineq", "kp-prob-basic", "kp-arith", "kp-geo", "kp-dist", "kp-space-vec"],
+      "desc": "每题 6 分，全部选对得 6 分、部分选对得部分分、有错选得 0 分；考函数性质、不等式、数列、概率与立体几何"
+    },
+    {
+      "id": "x1-fill-basic", "name": "填空·基础", "short": "第12–13题", "score": 10, "count": 2,
+      "tier": "foundation", "coreKps": ["kp-triangle", "kp-circle", "kp-parabola", "kp-counting", "kp-ineq"],
+      "desc": "解三角形、圆锥曲线、计数原理、圆等基础填空，每题 5 分"
+    },
+    {
+      "id": "x1-fill-hard", "name": "填空·压轴", "short": "第14题", "score": 5, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-choice-hard", "kp-conic-range", "kp-new-def-set"],
+      "desc": "第14题常为函数、圆锥曲线或立体几何的压轴填空，先拿第一空"
+    },
+    {
+      "id": "x1-sol-15", "name": "解答·第15题", "short": "第15题", "score": 13, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-trig-graph", "kp-triangle", "kp-prob-basic"],
+      "desc": "第15题常考解三角形或概率统计，属于必拿分题（13 分）"
+    },
+    {
+      "id": "x1-sol-16", "name": "解答·第16题", "short": "第16题", "score": 15, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-space-vec", "kp-solid-perp", "kp-solid-par", "kp-deriv-basic"],
+      "desc": "第16题常考圆锥曲线或立体几何，证明与计算并重（15 分）"
+    },
+    {
+      "id": "x1-sol-17", "name": "解答·第17题", "short": "第17题", "score": 15, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-ellipse", "kp-conic-line", "kp-deriv-mono", "kp-dist"],
+      "desc": "第17题常考立体几何或概率分布列，是能否上 110 的关键（15 分）"
+    },
+    {
+      "id": "x1-sol-18", "name": "解答·第18题", "short": "第18题", "score": 17, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-deriv-basic", "kp-deriv-mono", "kp-deriv-zero", "kp-conic-fixed"],
+      "desc": "第18题常考导数综合或解析几何定点定值，第(1)问必须稳拿（17 分）"
+    },
+    {
+      "id": "x1-sol-19", "name": "解答·第19题", "short": "第19题", "score": 17, "count": 1,
+      "tier": "sprint", "coreKps": ["kp-new-def-seq", "kp-new-def-set", "kp-innovation", "kp-deriv-proof", "kp-conic-fixed", "kp-seq-recur"],
+      "desc": "第19题是新定义/创新压轴，第(1)问读懂定义即可拿分，冲刺 130+ 必攻（17 分）"
+    }
+  ],
+  "tianjinSlots": [
+    {
+      "id": "tj-choice-basic", "name": "单选·基础", "short": "第1–6题", "score": 30, "count": 6,
+      "tier": "foundation", "coreKps": ["kp-set", "kp-complex", "kp-logic", "kp-ineq", "kp-exp-log", "kp-func-props"],
+      "desc": "天津卷第1–6题单选，每题 5 分，考集合、复数、逻辑、不等式、指对与函数基础，目标 30 分全拿"
+    },
+    {
+      "id": "tj-choice-hard", "name": "单选·压轴", "short": "第7–9题", "score": 15, "count": 3,
+      "tier": "advanced", "coreKps": ["kp-solid-perp", "kp-solid-basic", "kp-func-zero", "kp-conic-line", "kp-deriv-mono", "kp-choice-hard"],
+      "desc": "天津卷第7–9题单选，每题 5 分，常考立体几何、函数图象、圆锥曲线与导数综合"
+    },
+    {
+      "id": "tj-fill-basic", "name": "填空·基础", "short": "第10–12题", "score": 15, "count": 3,
+      "tier": "foundation", "coreKps": ["kp-vector", "kp-trig-def", "kp-circle", "kp-counting", "kp-prob-basic"],
+      "desc": "天津卷第10–12题填空，每题 5 分，考复数、二项式、圆与抛物线、概率等，多个空按空给分"
+    },
+    {
+      "id": "tj-fill-hard", "name": "填空·压轴", "short": "第13–15题", "score": 15, "count": 3,
+      "tier": "advanced", "coreKps": ["kp-vector", "kp-parabola", "kp-cond-prob", "kp-func-zero", "kp-choice-hard"],
+      "desc": "天津卷第13–15题填空，每题 5 分，常考向量、条件概率、函数零点与参数，两空题先拿容易的一空"
+    },
+    {
+      "id": "tj-sol-16", "name": "解答·第16题", "short": "第16题", "score": 14, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-triangle", "kp-trig-graph"],
+      "desc": "天津卷第16题（14 分），解三角形或三角函数，属于必拿分题"
+    },
+    {
+      "id": "tj-sol-17", "name": "解答·第17题", "short": "第17题", "score": 15, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-space-vec", "kp-solid-perp", "kp-solid-par"],
+      "desc": "天津卷第17题（15 分），立体几何证明与空间向量计算，建系要稳"
+    },
+    {
+      "id": "tj-sol-18", "name": "解答·第18题", "short": "第18题", "score": 15, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-ellipse", "kp-conic-line", "kp-conic-fixed"],
+      "desc": "天津卷第18题（15 分），椭圆与直线综合，第(1)问求方程必须拿满"
+    },
+    {
+      "id": "tj-sol-19", "name": "解答·第19题", "short": "第19题", "score": 15, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-arith", "kp-geo", "kp-seq-sum", "kp-seq-recur"],
+      "desc": "天津卷第19题（15 分），数列综合，常考等比/等差与分段数列求和"
+    },
+    {
+      "id": "tj-sol-20", "name": "解答·第20题", "short": "第20题", "score": 16, "count": 1,
+      "tier": "sprint", "coreKps": ["kp-deriv-basic", "kp-deriv-mono", "kp-deriv-zero", "kp-deriv-proof"],
+      "desc": "天津卷第20题（16 分），导数压轴，第(1)问切线/单调性稳拿，第(2)(3)问分步抢分"
+    }
+  ],
+  "shanghaiSlots": [
+    {
+      "id": "sh-fill-easy", "name": "填空·基础", "short": "第1–6题", "score": 24, "count": 6,
+      "tier": "foundation", "coreKps": ["kp-set", "kp-ineq", "kp-exp-log", "kp-trig-def", "kp-counting", "kp-prob-basic"],
+      "desc": "上海卷第1–6题填空，每题 4 分，考集合、不等式、指对、三角、二项式与概率基础"
+    },
+    {
+      "id": "sh-fill-hard", "name": "填空·中档", "short": "第7–12题", "score": 30, "count": 6,
+      "tier": "advanced", "coreKps": ["kp-func-props", "kp-func-zero", "kp-vector", "kp-parabola", "kp-dist", "kp-circle", "kp-app-model"],
+      "desc": "上海卷第7–12题填空，每题 5 分，常考函数性质、向量、抛物线、分布与圆，部分题有两空"
+    },
+    {
+      "id": "sh-choice-easy", "name": "选择·基础", "short": "第13–14题", "score": 8, "count": 2,
+      "tier": "foundation", "coreKps": ["kp-stats-basic", "kp-trig-graph", "kp-func-props", "kp-prob-basic"],
+      "desc": "上海卷第13–14题单选，每题 4 分，考统计、三角与函数基础"
+    },
+    {
+      "id": "sh-choice-hard", "name": "选择·压轴", "short": "第15–16题", "score": 10, "count": 2,
+      "tier": "advanced", "coreKps": ["kp-new-def-set", "kp-innovation", "kp-func-zero", "kp-choice-hard"],
+      "desc": "上海卷第15–16题单选，每题 5 分，常考空间想象、新定义与函数综合"
+    },
+    {
+      "id": "sh-sol-17", "name": "解答·第17题", "short": "第17题", "score": 14, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-stats-basic", "kp-prob-basic", "kp-app-model"],
+      "desc": "上海卷第17题（14 分），概率统计或应用题，读题列出数据就能拿分"
+    },
+    {
+      "id": "sh-sol-18", "name": "解答·第18题", "short": "第18题", "score": 14, "count": 1,
+      "tier": "foundation", "coreKps": ["kp-space-vec", "kp-solid-perp", "kp-solid-par"],
+      "desc": "上海卷第18题（14 分），立体几何证明与计算，空间向量建系是保底路线"
+    },
+    {
+      "id": "sh-sol-19", "name": "解答·第19题", "short": "第19题", "score": 14, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-deriv-basic", "kp-deriv-mono", "kp-func-props"],
+      "desc": "上海卷第19题（14 分），函数与导数综合，先求定义域与单调性"
+    },
+    {
+      "id": "sh-sol-20", "name": "解答·第20题", "short": "第20题", "score": 18, "count": 1,
+      "tier": "advanced", "coreKps": ["kp-ellipse", "kp-hyperbola", "kp-conic-line", "kp-conic-fixed"],
+      "desc": "上海卷第20题（18 分），圆锥曲线综合，第(1)问求方程/离心率必须拿满"
+    },
+    {
+      "id": "sh-sol-21", "name": "解答·第21题", "short": "第21题", "score": 18, "count": 1,
+      "tier": "sprint", "coreKps": ["kp-new-def-seq", "kp-new-def-set", "kp-innovation", "kp-deriv-proof"],
+      "desc": "上海卷第21题（18 分），新定义/数列压轴，第(1)问读懂定义即可拿分"
+    }
+  ]
+}

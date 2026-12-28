@@ -1,0 +1,369 @@
+{
+  "region": "xkb1",
+  "year": 2024,
+  "paper": "2024年普通高等学校招生全国统一考试（新课标Ⅰ卷）数学",
+  "sourceUrls": [
+    "https://app.gaokaozhitongche.com/newsexam/h/PMEZlGnw"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "新课标Ⅰ卷（全国一卷）2024 年，新结构首年：8 单选×5 + 3 多选×6 + 3 填空×5 + 5 解答（13/15/15/17/17）。原卷附参考答案与解析，slot 按新课标Ⅰ卷得分位映射。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 19,
+    "got": 19
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-set"
+      ],
+      "slot": "x1-single-basic",
+      "stem": "已知集合 $A=\\{x\\mid -5<x^3<5\\}$，$B=\\{-3,-1,0,2,3\\}$，则 $A\\cap B=$",
+      "options": [
+        "$\\{-1,0\\}$",
+        "$\\{2,3\\}$",
+        "$\\{-3,-1,0\\}$",
+        "$\\{-1,0,2\\}$"
+      ],
+      "answer": "A",
+      "explanation": "由 $-5<x^3<5$ 得 $-\\sqrt[3]{5}<x<\\sqrt[3]{5}$，而 $1<\\sqrt[3]{5}<2$，故 $A=(-\\sqrt[3]{5},\\sqrt[3]{5})$。逐项检验 $B$ 中元素：$-3<-\\sqrt[3]{5}$ 不在 $A$ 中；$-1,0$ 在 $A$ 中；$2,3>\\sqrt[3]{5}$ 不在 $A$ 中。所以 $A\\cap B=\\{-1,0\\}$，选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "x1-single-basic",
+      "stem": "若 $\\dfrac{z}{z-1}=1+\\mathrm{i}$，则 $z=$",
+      "options": [
+        "$-1-\\mathrm{i}$",
+        "$-1+\\mathrm{i}$",
+        "$1-\\mathrm{i}$",
+        "$1+\\mathrm{i}$"
+      ],
+      "answer": "C",
+      "explanation": "由 $\\dfrac{z}{z-1}=1+\\mathrm{i}$ 得 $z=(1+\\mathrm{i})(z-1)$，即 $z=(1+\\mathrm{i})z-(1+\\mathrm{i})$，整理得 $\\mathrm{i}z=1+\\mathrm{i}$，故 $z=\\dfrac{1+\\mathrm{i}}{\\mathrm{i}}=\\dfrac{(1+\\mathrm{i})(-\\mathrm{i})}{1}=1-\\mathrm{i}$。选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-vector"
+      ],
+      "slot": "x1-single-basic",
+      "stem": "已知向量 $\\boldsymbol{a}=(0,1)$，$\\boldsymbol{b}=(2,x)$，若 $\\boldsymbol{b}\\perp(\\boldsymbol{b}-4\\boldsymbol{a})$，则 $x=$",
+      "options": [
+        "$-2$",
+        "$-1$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": "D",
+      "explanation": "$\\boldsymbol{b}-4\\boldsymbol{a}=(2,x)-(0,4)=(2,x-4)$。由垂直得 $\\boldsymbol{b}\\cdot(\\boldsymbol{b}-4\\boldsymbol{a})=2\\times2+x(x-4)=0$，即 $x^2-4x+4=0$，$(x-2)^2=0$，解得 $x=2$。选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "x1-single-basic",
+      "stem": "已知 $\\cos(\\alpha+\\beta)=m$，$\\tan\\alpha\\tan\\beta=2$，则 $\\cos(\\alpha-\\beta)=$",
+      "options": [
+        "$-3m$",
+        "$-\\dfrac{m}{3}$",
+        "$\\dfrac{m}{3}$",
+        "$3m$"
+      ],
+      "answer": "A",
+      "explanation": "$\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta=m$，$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$。由 $\\tan\\alpha\\tan\\beta=2$ 得 $\\sin\\alpha\\sin\\beta=2\\cos\\alpha\\cos\\beta$，代入得 $\\cos\\alpha\\cos\\beta-2\\cos\\alpha\\cos\\beta=-\\cos\\alpha\\cos\\beta=m$，故 $\\cos\\alpha\\cos\\beta=-m$，$\\sin\\alpha\\sin\\beta=-2m$。所以 $\\cos(\\alpha-\\beta)=-m+(-2m)=-3m$。选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-solid-basic"
+      ],
+      "slot": "x1-single-basic",
+      "stem": "已知圆柱和圆锥的底面半径相等，侧面积相等，且它们的高均为 $\\sqrt{3}$，则圆锥的体积为",
+      "options": [
+        "$2\\sqrt{3}\\pi$",
+        "$3\\sqrt{3}\\pi$",
+        "$6\\sqrt{3}\\pi$",
+        "$9\\sqrt{3}\\pi$"
+      ],
+      "answer": "B",
+      "explanation": "设底面半径为 $r$。圆柱侧面积 $2\\pi r\\cdot\\sqrt{3}$；圆锥母线 $l=\\sqrt{r^2+3}$，侧面积 $\\pi r\\sqrt{r^2+3}$。由侧面积相等得 $2\\sqrt{3}=\\sqrt{r^2+3}$，即 $r^2+3=12$，$r=3$。圆锥体积 $V=\\dfrac13\\pi r^2 h=\\dfrac13\\pi\\cdot9\\cdot\\sqrt{3}=3\\sqrt{3}\\pi$。选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-func-props"
+      ],
+      "slot": "x1-single-basic",
+      "stem": "已知函数 $f(x)=\\begin{cases}-x^2-2ax-a, & x<0,\\\\ \\mathrm{e}^x+\\ln(x+1), & x\\ge 0\\end{cases}$ 在 $\\mathbb{R}$ 上单调递增，则 $a$ 的取值范围是",
+      "options": [
+        "$(-\\infty,0]$",
+        "$[-1,0]$",
+        "$[-1,1]$",
+        "$[0,+\\infty)$"
+      ],
+      "answer": "B",
+      "explanation": "当 $x\\ge0$ 时，$f(x)=\\mathrm{e}^x+\\ln(x+1)$ 单调递增，且 $f(0)=1$。当 $x<0$ 时，$f(x)=-x^2-2ax-a$ 的对称轴为 $x=-a$，开口向下，要在 $(-\\infty,0)$ 上单调递增，需 $-a\\ge0$，即 $a\\le0$。又需在 $x=0$ 处衔接：$\\lim\\limits_{x\\to0^-}f(x)=-a\\le f(0)=1$，即 $a\\ge-1$。综上 $-1\\le a\\le0$。选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-trig-graph",
+        "kp-func-zero"
+      ],
+      "slot": "x1-single-hard",
+      "stem": "当 $x\\in[0,2\\pi]$ 时，曲线 $y=\\sin x$ 与 $y=2\\sin\\left(3x-\\dfrac{\\pi}{6}\\right)$ 的交点个数为",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$8$"
+      ],
+      "answer": "C",
+      "explanation": "令 $g(x)=2\\sin\\left(3x-\\dfrac{\\pi}{6}\\right)-\\sin x$。$g(x)$ 的周期为 $2\\pi$，在 $[0,2\\pi]$ 上考察。$g(0)=-1<0$，$g\\left(\\dfrac{\\pi}{6}\\right)=2\\sin\\dfrac{\\pi}{3}-\\dfrac12=\\sqrt3-\\dfrac12>0$，$g\\left(\\dfrac{\\pi}{2}\\right)=2\\sin\\dfrac{4\\pi}{3}-1=-\\sqrt3-1<0$，$g\\left(\\dfrac{5\\pi}{6}\\right)=2\\sin\\dfrac{7\\pi}{3}-\\dfrac12=\\sqrt3-\\dfrac12>0$，$g(\\pi)=2\\sin\\dfrac{17\\pi}{6}-0=1>0$，$g\\left(\\dfrac{7\\pi}{6}\\right)=2\\sin\\dfrac{10\\pi}{3}+\\dfrac12=\\sqrt3+\\dfrac12>0$，$g\\left(\\dfrac{3\\pi}{2}\\right)=2\\sin\\dfrac{13\\pi}{3}+1=\\sqrt3+1>0$，$g\\left(\\dfrac{11\\pi}{6}\\right)=2\\sin\\dfrac{16\\pi}{3}+\\dfrac12=-\\sqrt3+\\dfrac12<0$，$g(2\\pi)=2\\sin\\dfrac{23\\pi}{6}-0=-1<0$。结合各区间内 $g$ 的单调性（$g'(x)=6\\cos\\left(3x-\\dfrac{\\pi}{6}\\right)-\\cos x$，在每个长度为 $\\dfrac{\\pi}{3}$ 的区间上至多一个零点），可得 $g$ 在 $[0,2\\pi]$ 上共有 $6$ 个零点，即两曲线有 $6$ 个交点。选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-func-props",
+        "kp-innovation"
+      ],
+      "slot": "x1-single-hard",
+      "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，$f(x)>f(x-1)+f(x-2)$，且当 $x<3$ 时 $f(x)=x$，则下列结论中一定正确的是",
+      "options": [
+        "$f(10)>100$",
+        "$f(20)>1000$",
+        "$f(10)<1000$",
+        "$f(20)<10000$"
+      ],
+      "answer": "B",
+      "explanation": "由 $f(x)>f(x-1)+f(x-2)$ 得 $f(x)$ 增长快于斐波那契数列。当 $x<3$ 时 $f(x)=x$，故 $f(1)=1$，$f(2)=2$。\n\n依次递推：$f(3)>f(2)+f(1)=3$，$f(4)>f(3)+f(2)>5$，$f(5)>f(4)+f(3)>8$，$f(6)>13$，$f(7)>21$，$f(8)>34$，$f(9)>55$，$f(10)>89$，$f(11)>144$，$f(12)>233$，$f(13)>377$，$f(14)>610$，$f(15)>987$，$f(16)>1597$，$f(17)>2584$，$f(18)>4181$，$f(19)>6765$，$f(20)>10946>1000$。\n\n故 $f(20)>1000$ 一定成立，选 B。而 $f(10)>89$ 不能确定与 $100$、$1000$ 的大小关系，$f(20)<10000$ 与 $f(20)>10946$ 矛盾，故 A、C、D 不一定正确。",
+      "figureNote": ""
+    },
+    {
+      "no": 9,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-normal",
+        "kp-stats-basic"
+      ],
+      "slot": "x1-multi",
+      "stem": "随着“一带一路”国际合作的深入，某茶叶种植区多措并举推动茶叶出口。为了解推动出口后的亩收入（单位：万元）情况，从该种植区抽取样本，得到推动出口后亩收入的样本均值 $\\bar{x}=2.1$，样本方差 $s^2=0.01$。已知该种植区以往的亩收入 $X$ 服从正态分布 $N(1.8,0.1^2)$，假设推动出口后的亩收入 $Y$ 服从正态分布 $N(\\bar{x},s^2)$，则（若随机变量 $Z$ 服从正态分布 $N(\\mu,\\sigma^2)$，则 $P(Z<\\mu+\\sigma)\\approx 0.8413$）",
+      "options": [
+        "$P(X>2)>0.2$",
+        "$P(X>2)<0.5$",
+        "$P(Y>2)>0.5$",
+        "$P(Y>2)<0.8$"
+      ],
+      "answer": "BC",
+      "explanation": "对 $X\\sim N(1.8,0.1^2)$：$\\mu+\\sigma=1.9$，$\\mu+2\\sigma=2.0$，故 $P(X>2)=P(X>\\mu+2\\sigma)=\\frac{1-P(\\mu-2\\sigma<X<\\mu+2\\sigma)}{2}\\approx\\frac{1-0.9545}{2}\\approx0.0228$。\n\n所以 $P(X>2)\\approx0.0228<0.2$，A 错；$P(X>2)<0.5$，B 对。\n\n对 $Y\\sim N(2.1,0.1^2)$：$\\mu-\\sigma=2.0$，故 $P(Y>2)=P(Y>\\mu-\\sigma)=1-P(Y<\\mu-\\sigma)=P(Y<\\mu+\\sigma)\\approx0.8413$。\n\n所以 $P(Y>2)\\approx0.8413>0.5$，C 对；$P(Y>2)\\approx0.8413>0.8$，D 错。\n\n故选 BC。",
+      "figureNote": ""
+    },
+    {
+      "no": 10,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-deriv-mono",
+        "kp-func-zero"
+      ],
+      "slot": "x1-multi",
+      "stem": "设函数 $f(x)=(x-1)^2(x-4)$，则",
+      "options": [
+        "$x=3$ 是 $f(x)$ 的极小值点",
+        "当 $0<x<1$ 时，$f(x)<f(x^2)$",
+        "当 $1<x<2$ 时，$-4<f(2x-1)<0$",
+        "当 $0<x<1$ 时，$f(2-x)>f(x)$"
+      ],
+      "answer": "ACD",
+      "explanation": "$f(x)=(x-1)^2(x-4)$，$f'(x)=2(x-1)(x-4)+(x-1)^2=(x-1)(3x-9)=3(x-1)(x-3)$。\n\n令 $f'(x)=0$ 得 $x=1$ 或 $x=3$。当 $x<1$ 时 $f'>0$，$1<x<3$ 时 $f'<0$，$x>3$ 时 $f'>0$，故 $x=3$ 为极小值点，A 对。\n\nB：当 $0<x<1$ 时，$0<x^2<x<1$，而 $f$ 在 $(-\\infty,1)$ 上单调递增，故 $f(x^2)<f(x)$，B 错。\n\nC：当 $1<x<2$ 时，$1<2x-1<3$，$f$ 在 $(1,3)$ 上单调递减，故 $f(3)<f(2x-1)<f(1)$，即 $-4<f(2x-1)<0$，C 对。\n\nD：当 $0<x<1$ 时，$1<2-x<2$，$f(2-x)=(1-x)^2(2-x-4)=-(1-x)^2(x+2)$，而 $f(x)=(x-1)^2(x-4)$，故 $f(2-x)-f(x)=(1-x)^2[-(x+2)-(x-4)]=(1-x)^2(2-2x)>0$，即 $f(2-x)>f(x)$，D 对。\n\n故选 ACD。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-new-def-set",
+        "kp-conic-fixed"
+      ],
+      "slot": "x1-multi",
+      "stem": "设计一条美丽的丝带，其造型可以看作图中的曲线 $C$ 的一部分。已知 $C$ 过坐标原点 $O$，且 $C$ 上的点满足：横坐标大于 $-2$；到点 $F(2,0)$ 的距离与到定直线 $x=a$（$a<0$）的距离之积为 $4$。则",
+      "options": [
+        "$a=-2$",
+        "点 $(2\\sqrt{2},0)$ 在 $C$ 上",
+        "$C$ 在第一象限的点的纵坐标的最大值为 $1$",
+        "当点 $(x_0,y_0)$ 在 $C$ 上时，$y_0\\le\\dfrac{4}{x_0+2}$"
+      ],
+      "answer": "ABD",
+      "explanation": "设 $C$ 上点 $P(x,y)$，则 $\\sqrt{(x-2)^2+y^2}\\cdot|x-a|=4$，且 $x>-2$。\n\nA：$O(0,0)$ 在 $C$ 上，故 $\\sqrt{4}\\cdot|0-a|=4$，得 $|a|=2$，又 $a<0$，故 $a=-2$，A 对。\n\nB：点 $(2\\sqrt{2},0)$ 满足 $x>-2$，且 $\\sqrt{(2\\sqrt{2}-2)^2}\\cdot|2\\sqrt{2}+2|=(2\\sqrt{2}-2)(2\\sqrt{2}+2)=8-4=4$，故该点在 $C$ 上，B 对。\n\nC：第一象限内 $x>-2$，$x+2>0$，由 $\\sqrt{(x-2)^2+y^2}(x+2)=4$ 得 $\\sqrt{(x-2)^2+y^2}=\\dfrac{4}{x+2}$，故 $y^2=\\dfrac{16}{(x+2)^2}-(x-2)^2$。取 $x=1$ 得 $y^2=\\dfrac{16}{9}-1=\\dfrac{7}{9}$，$y=\\dfrac{\\sqrt{7}}{3}\\approx0.88<1$；取 $x=\\dfrac{3}{2}$ 得 $y^2=\\dfrac{16}{\\frac{49}{4}}-\\dfrac{1}{4}=\\dfrac{64}{49}-\\dfrac{1}{4}=\\dfrac{207}{196}$，$y=\\dfrac{\\sqrt{207}}{14}\\approx1.03>1$，故纵坐标最大值大于 $1$，C 错。\n\nD：由 $\\sqrt{(x_0-2)^2+y_0^2}(x_0+2)=4$ 得 $\\sqrt{(x_0-2)^2+y_0^2}=\\dfrac{4}{x_0+2}$，而 $|y_0|\\le\\sqrt{(x_0-2)^2+y_0^2}=\\dfrac{4}{x_0+2}$，故 $y_0\\le\\dfrac{4}{x_0+2}$，D 对。\n\n故选 ABD。",
+      "figureNote": "图中为一条过原点、位于直线 $x=-2$ 右侧的封闭曲线（丝带造型），关于 $x$ 轴对称，右端在 $x$ 轴正半轴上。"
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-hyperbola"
+      ],
+      "slot": "x1-fill-basic",
+      "stem": "设双曲线 $C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$（$a>0,b>0$）的左、右焦点分别为 $F_1,F_2$。过 $F_2$ 作平行于 $y$ 轴的直线交 $C$ 于 $A,B$ 两点。若 $|F_1A|=13$，$|AB|=10$，则 $C$ 的离心率为______。",
+      "options": [],
+      "answer": "$\\dfrac{3}{2}$",
+      "explanation": "由对称性，$F_2$ 为 $AB$ 中点，$|AF_2|=\\dfrac{|AB|}{2}=5$。\n\n在 $\\mathrm{Rt}\\triangle AF_1F_2$ 中，$|F_1F_2|=2c$，$|F_1A|=13$，$|AF_2|=5$，故 $2c=\\sqrt{13^2-5^2}=12$，$c=6$。\n\n又 $A$ 在双曲线上，$|AF_1|-|AF_2|=2a$，即 $2a=13-5=8$，$a=4$。\n\n所以离心率 $e=\\dfrac{c}{a}=\\dfrac{6}{4}=\\dfrac{3}{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 13,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-deriv-basic"
+      ],
+      "slot": "x1-fill-basic",
+      "stem": "若曲线 $y=e^x+x$ 在点 $(0,1)$ 处的切线也是曲线 $y=\\ln(x+1)+a$ 的切线，则 $a=$______。",
+      "options": [],
+      "answer": "$\\ln 2$",
+      "explanation": "设 $f(x)=e^x+x$，则 $f'(x)=e^x+1$，$f'(0)=2$，故曲线 $y=e^x+x$ 在 $(0,1)$ 处的切线为 $y=2x+1$。\n\n设该切线切曲线 $y=\\ln(x+1)+a$ 于点 $(x_0,\\ln(x_0+1)+a)$，则 $\\dfrac{1}{x_0+1}=2$，得 $x_0=-\\dfrac{1}{2}$。\n\n切线方程 $y=2x+1$ 过该切点，故 $\\ln\\dfrac{1}{2}+a=2\\times\\left(-\\dfrac{1}{2}\\right)+1=0$，解得 $a=\\ln 2$。",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-prob-basic",
+        "kp-counting"
+      ],
+      "slot": "x1-fill-hard",
+      "stem": "甲、乙两人各有四张卡片，每张卡片上标有一个数字，甲的卡片上分别标有数字 $1,3,5,7$，乙的卡片上分别标有数字 $2,4,6,8$。两人进行四轮比赛，在每轮比赛中，两人各自从自己持有的卡片中随机选一张，并比较所选卡片上数字的大小，数字大的人得 $1$ 分，数字小的人得 $0$ 分，然后各自弃置此轮所选的卡片（弃置的卡片在此后的轮次中不能使用）。则四轮比赛后，甲的总得分不小于 $2$ 的概率为 ______。",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}$",
+      "explanation": "甲、乙出牌顺序的配对方式共有 $4!=24$ 种等可能情形（固定甲的顺序，乙的 $4!$ 种排列）。甲得分不小于 $2$ 即甲至少赢两轮。\n\n甲的四张牌 $1,3,5,7$ 与乙的 $2,4,6,8$ 相比，甲能赢的配对为：$3>2$，$5>2,4$，$7>2,4,6$。\n\n逐一计数乙的排列中甲赢不少于 $2$ 轮的情形：\n\n- 甲赢 $4$ 轮：不可能（$1$ 无法赢任何乙牌）。\n- 甲赢 $3$ 轮：需 $3,5,7$ 分别赢，$1$ 输。$3$ 只能对 $2$；$5$ 对 $4$；$7$ 对 $6$；$1$ 对 $8$，共 $1$ 种。\n- 甲赢 $2$ 轮：分类计数可得 $11$ 种。\n\n故甲得分不小于 $2$ 的情形共 $1+11=12$ 种，概率为 $\\dfrac{12}{24}=\\dfrac{1}{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 15,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-triangle"
+      ],
+      "slot": "x1-sol-15",
+      "stem": "记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$。已知 $\\sin C=\\sqrt{2}\\cos B$，$a^2+b^2-c^2=\\sqrt{2}ab$。\n\n(1) 求 $B$；\n\n(2) 若 $\\triangle ABC$ 的面积为 $3+\\sqrt{3}$，求 $c$。",
+      "options": [],
+      "answer": "(1) $B=\\dfrac{\\pi}{3}$；(2) $c=2\\sqrt{2}$",
+      "explanation": "(1) 由余弦定理，$\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=\\dfrac{\\sqrt{2}ab}{2ab}=\\dfrac{\\sqrt{2}}{2}$。又 $0<C<\\pi$，故 $C=\\dfrac{\\pi}{4}$。\n\n由 $\\sin C=\\sqrt{2}\\cos B$ 得 $\\cos B=\\dfrac{\\sin C}{\\sqrt{2}}=\\dfrac{\\frac{\\sqrt{2}}{2}}{\\sqrt{2}}=\\dfrac{1}{2}$，又 $0<B<\\pi$，故 $B=\\dfrac{\\pi}{3}$。\n\n(2) $A=\\pi-B-C=\\pi-\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}=\\dfrac{5\\pi}{12}$，\n$\\sin A=\\sin\\left(\\dfrac{\\pi}{4}+\\dfrac{\\pi}{3}\\right)=\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{1}{2}+\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{\\sqrt{3}}{2}=\\dfrac{\\sqrt{2}+\\sqrt{6}}{4}$。\n\n由正弦定理 $\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}$ 得 $b=\\dfrac{\\sin B}{\\sin C}c=\\dfrac{\\frac{\\sqrt{3}}{2}}{\\frac{\\sqrt{2}}{2}}c=\\dfrac{\\sqrt{6}}{2}c$。\n\n面积 $S=\\dfrac{1}{2}bc\\sin A=\\dfrac{1}{2}\\cdot\\dfrac{\\sqrt{6}}{2}c\\cdot c\\cdot\\dfrac{\\sqrt{2}+\\sqrt{6}}{4}=\\dfrac{3+\\sqrt{3}}{8}c^2$。\n\n由 $\\dfrac{3+\\sqrt{3}}{8}c^2=3+\\sqrt{3}$ 得 $c^2=8$，故 $c=2\\sqrt{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-ellipse",
+        "kp-conic-line"
+      ],
+      "slot": "x1-sol-16",
+      "stem": "已知 $A(0,3)$ 和 $P\\left(3,\\dfrac{3}{2}\\right)$ 为椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$ 上两点。\n\n(1) 求 $C$ 的离心率；\n\n(2) 若过 $P$ 的直线 $l$ 交 $C$ 于另一点 $B$，且 $\\triangle ABP$ 的面积为 $9$，求 $l$ 的方程。",
+      "options": [],
+      "answer": "(1) $e=\\dfrac{1}{2}$；(2) $l:y=\\dfrac{1}{2}x$ 或 $l:y=\\dfrac{3}{2}x-3$",
+      "explanation": "(1) 将 $A(0,3)$ 代入得 $\\dfrac{9}{b^2}=1$，故 $b^2=9$。将 $P\\left(3,\\dfrac{3}{2}\\right)$ 代入得 $\\dfrac{9}{a^2}+\\dfrac{9/4}{9}=1$，即 $\\dfrac{9}{a^2}=\\dfrac{3}{4}$，故 $a^2=12$。\n\n于是 $c^2=a^2-b^2=3$，离心率 $e=\\dfrac{c}{a}=\\dfrac{\\sqrt{3}}{2\\sqrt{3}}=\\dfrac{1}{2}$。\n\n(2) 椭圆方程为 $\\dfrac{x^2}{12}+\\dfrac{y^2}{9}=1$。\n\n当 $l$ 垂直于 $x$ 轴时，$B\\left(3,-\\dfrac{3}{2}\\right)$，$|PB|=3$，$A$ 到 $l$ 的距离为 $3$，$S_{\\triangle ABP}=\\dfrac{9}{2}\\ne 9$，不合题意。\n\n设 $l:y-\\dfrac{3}{2}=k(x-3)$，即 $y=kx+\\dfrac{3}{2}-3k$。代入椭圆方程整理得\n$(3+4k^2)x^2+8k\\left(\\dfrac{3}{2}-3k\\right)x+4\\left(\\dfrac{3}{2}-3k\\right)^2-36=0$。\n\n由韦达定理，$x_P+x_B=-\\dfrac{8k\\left(\\frac{3}{2}-3k\\right)}{3+4k^2}$，又 $x_P=3$，得\n$x_B=\\dfrac{12k^2-12k-9}{3+4k^2}$，故 $|x_B-3|=\\dfrac{|12k+18|}{3+4k^2}$。\n\n$|PB|=\\sqrt{1+k^2}\\cdot\\dfrac{|12k+18|}{3+4k^2}$，$A$ 到 $l$ 的距离 $d=\\dfrac{\\left|3k+\\frac{3}{2}\\right|}{\\sqrt{1+k^2}}$。\n\n$S_{\\triangle ABP}=\\dfrac{1}{2}|PB|\\cdot d=\\dfrac{9|4k^2+8k+3|}{6+8k^2}$。\n\n令 $\\dfrac{9|4k^2+8k+3|}{6+8k^2}=9$，得 $|4k^2+8k+3|=6+8k^2$。\n\n若 $4k^2+8k+3=6+8k^2$，即 $4k^2-8k+3=0$，解得 $k=\\dfrac{1}{2}$ 或 $k=\\dfrac{3}{2}$；\n若 $4k^2+8k+3=-(6+8k^2)$，即 $12k^2+8k+9=0$，判别式 $64-432<0$，无解。\n\n故 $k=\\dfrac{1}{2}$ 时 $l:y=\\dfrac{1}{2}x$；$k=\\dfrac{3}{2}$ 时 $l:y=\\dfrac{3}{2}x-3$。",
+      "figureNote": ""
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-solid-perp",
+        "kp-space-vec"
+      ],
+      "slot": "x1-sol-17",
+      "stem": "如图，四棱锥 $P-ABCD$ 中，$PA\\perp$ 底面 $ABCD$，$PA=AC=2$，$BC=1$，$AB=\\sqrt{3}$。\n\n(1) 若 $AD\\perp PB$，证明：$AD\\parallel$ 平面 $PBC$；\n\n(2) 若 $AD\\perp DC$，且二面角 $A-CP-D$ 的正弦值为 $\\dfrac{\\sqrt{42}}{7}$，求 $AD$。",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) $AD=\\sqrt{3}$",
+      "explanation": "(1) 因为 $PA\\perp$ 底面 $ABCD$，所以 $PA\\perp AD$。又 $AD\\perp PB$，$PA\\cap PB=P$，故 $AD\\perp$ 平面 $PAB$，从而 $AD\\perp AB$。\n\n在 $\\triangle ABC$ 中，$AC=2$，$BC=1$，$AB=\\sqrt{3}$，满足 $AB^2+BC^2=AC^2$，故 $BC\\perp AB$。\n\n于是 $AD\\parallel BC$。又 $AD\\not\\subset$ 平面 $PBC$，$BC\\subset$ 平面 $PBC$，所以 $AD\\parallel$ 平面 $PBC$。\n\n(2) 以 $A$ 为原点，$AC$ 方向为 $y$ 轴正方向，$AP$ 方向为 $z$ 轴正方向，在底面内过 $A$ 垂直于 $AC$ 的方向为 $x$ 轴建立空间直角坐标系。则 $A(0,0,0)$，$C(0,2,0)$，$P(0,0,2)$。\n\n设 $D(s,t,0)$（由图形位置知 $s<0$）。$\\overrightarrow{PC}=(0,2,-2)$，$\\overrightarrow{CD}=(s,t-2,0)$，$\\overrightarrow{AD}=(s,t,0)$。\n\n由 $AD\\perp DC$ 得 $\\overrightarrow{AD}\\cdot\\overrightarrow{CD}=s^2+t(t-2)=0$，即 $s^2=t(2-t)$，故 $0<t<2$。\n\n平面 $PAC$ 的法向量可取 $\\boldsymbol m=(1,0,0)$。设平面 $PCD$ 的法向量 $\\boldsymbol n=(x,y,z)$，由\n$\\boldsymbol n\\cdot\\overrightarrow{PC}=2y-2z=0$，$\\boldsymbol n\\cdot\\overrightarrow{CD}=sx+(t-2)y=0$，\n可取 $\\boldsymbol n=(2-t,s,s)$。\n\n设二面角 $A-CP-D$ 为 $\\theta$，则 $\\sin\\theta=\\dfrac{\\sqrt{42}}{7}$，$\\cos^2\\theta=1-\\dfrac{42}{49}=\\dfrac{1}{7}$。\n\n$\\cos^2\\theta=\\dfrac{(\\boldsymbol m\\cdot\\boldsymbol n)^2}{|\\boldsymbol m|^2|\\boldsymbol n|^2}=\\dfrac{(2-t)^2}{(2-t)^2+2s^2}$。\n\n代入 $s^2=t(2-t)$ 得 $\\dfrac{(2-t)^2}{(2-t)^2+2t(2-t)}=\\dfrac{2-t}{2+t}=\\dfrac{1}{7}$，解得 $t=\\dfrac{3}{2}$。\n\n于是 $s^2=t(2-t)=\\dfrac{3}{2}\\cdot\\dfrac{1}{2}=\\dfrac{3}{4}$，$AD=\\sqrt{s^2+t^2}=\\sqrt{\\dfrac{3}{4}+\\dfrac{9}{4}}=\\sqrt{3}$。",
+      "figureNote": "四棱锥 P-ABCD，PA 垂直于底面 ABCD，底面为四边形 ABCD，图中 A 在底面左后方，C 在右前方，D 在底面另一侧。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 17,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-deriv-mono",
+        "kp-deriv-proof"
+      ],
+      "slot": "x1-sol-18",
+      "stem": "已知函数 $f(x)=\\ln\\dfrac{x}{2-x}+ax+b(x-1)^3$。\n\n(1) 若 $b=0$，且 $f'(x)\\ge 0$，求 $a$ 的最小值；\n\n(2) 证明：曲线 $y=f(x)$ 是中心对称图形；\n\n(3) 若 $f(x)>-2$ 当且仅当 $1<x<2$，求 $b$ 的取值范围。",
+      "options": [],
+      "answer": "(1) $a$ 的最小值为 $-2$；(2) 对称中心为 $(1,a)$；(3) $b\\in\\left[-\\dfrac{2}{3},+\\infty\\right)$",
+      "explanation": "$f(x)$ 的定义域为 $(0,2)$。\n\n(1) 当 $b=0$ 时，$f'(x)=\\dfrac{2}{x(2-x)}+a$。因为 $0<x(2-x)\\le 1$（等号当且仅当 $x=1$），所以 $\\dfrac{2}{x(2-x)}\\ge 2$。\n\n由 $f'(x)\\ge 0$ 得 $a\\ge -\\dfrac{2}{x(2-x)}$ 对 $x\\in(0,2)$ 恒成立，故 $a\\ge -2$，且 $a=-2$ 时 $f'(x)\\ge 0$ 成立。所以 $a$ 的最小值为 $-2$。\n\n(2) 定义域 $(0,2)$ 关于 $x=1$ 对称，且\n$f(x)+f(2-x)=\\ln\\dfrac{x}{2-x}+ax+b(x-1)^3+\\ln\\dfrac{2-x}{x}+a(2-x)+b(1-x)^3=2a$。\n\n故曲线 $y=f(x)$ 关于点 $(1,a)$ 中心对称，是中心对称图形。\n\n(3) 令 $g(x)=f(x)+2$，依题意 $g(x)>0$ 当且仅当 $1<x<2$，从而 $g(1)\\le 0$。\n\n若 $g(1)<0$，因 $g\\left(\\dfrac{3}{2}\\right)>0$，由连续性存在 $x_0\\in\\left(1,\\dfrac{3}{2}\\right)$ 使 $g(x_0)=0$，与“当且仅当 $1<x<2$ 时 $g(x)>0$”矛盾。故 $g(1)=0$，即 $a=-2$。\n\n此时 $f'(x)=\\dfrac{2}{x(2-x)}+3b(x-1)^2=(x-1)^2\\left[\\dfrac{2}{x(2-x)}+3b\\right]$。\n\n若 $b<-\\dfrac{2}{3}$，则当 $x$ 充分接近 $1$ 且 $x>1$ 时，$\\dfrac{2}{x(2-x)}+3b<0$，从而 $f'(x)<0$，$f(x)$ 在 $(1,1+\\varepsilon)$ 上单调递减，与 $f(x)>-2$ 在 $(1,2)$ 上成立矛盾。\n\n若 $b\\ge -\\dfrac{2}{3}$，则对 $x\\in(0,2)$ 有 $\\dfrac{2}{x(2-x)}+3b\\ge 0$，故 $f'(x)\\ge 0$（等号仅当 $x=1$），$f(x)$ 在 $(0,2)$ 上单调递增。又 $f(1)=-2$，故 $f(x)>-2$ 当且仅当 $1<x<2$，符合题意。\n\n综上，$b$ 的取值范围是 $\\left[-\\dfrac{2}{3},+\\infty\\right)$。",
+      "figureNote": ""
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 17,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-new-def-seq",
+        "kp-innovation"
+      ],
+      "slot": "x1-sol-19",
+      "stem": "设 $m$ 为正整数，数列 $a_1,a_2,\\cdots,a_{4m+2}$ 是公差不为 $0$ 的等差数列，若从中删去两项 $a_i$ 和 $a_j\\ (i<j)$ 后剩余的 $4m$ 项可被平均分为 $m$ 组，且每组的 $4$ 个数都能构成等差数列，则称数列 $a_1,a_2,\\cdots,a_{4m+2}$ 是 $(i,j)$-可分数列。\n\n(1) 写出所有的 $(i,j)$，$1\\le i<j\\le 6$，使得数列 $a_1,a_2,\\cdots,a_6$ 是 $(i,j)$-可分数列；\n\n(2) 当 $m\\ge 3$ 时，证明：数列 $a_1,a_2,\\cdots,a_{4m+2}$ 是 $(2,13)$-可分数列；\n\n(3) 从 $1,2,\\cdots,4m+2$ 中一次任取两个数 $i$ 和 $j\\ (i<j)$，记数列 $a_1,a_2,\\cdots,a_{4m+2}$ 是 $(i,j)$-可分数列的概率为 $P_m$，证明：$P_m>\\dfrac{1}{8}$。",
+      "options": [],
+      "answer": "(1) $(1,2),(1,6),(5,6)$；(2)(3) 证明见解析",
+      "explanation": "(1) $m=1$ 时共 $6$ 项，删去两项后剩 $4$ 项须构成等差数列。\n\n删去 $(1,2)$：剩 $a_3,a_4,a_5,a_6$，成等差数列；\n删去 $(1,6)$：剩 $a_2,a_3,a_4,a_5$，成等差数列；\n删去 $(5,6)$：剩 $a_1,a_2,a_3,a_4$，成等差数列。\n\n其余情形（如删去 $(1,3)$ 剩 $a_2,a_4,a_5,a_6$ 等）均不能构成等差数列。故所有 $(i,j)$ 为 $(1,2),(1,6),(5,6)$。\n\n(2) 前 $14$ 项 $a_1,a_2,\\cdots,a_{14}$ 中删去 $a_2$ 和 $a_{13}$ 后，剩余 $12$ 项可分为 $3$ 组：\n$\\{a_1,a_4,a_7,a_{10}\\}$，$\\{a_3,a_6,a_9,a_{12}\\}$，$\\{a_5,a_8,a_{11},a_{14}\\}$，\n每组下标成等差数列，故每组 $4$ 个数构成等差数列。\n\n当 $m\\ge 4$ 时，从第 $15$ 项起每连续 $4$ 项分为一组，共得 $m-3$ 组，每组 $4$ 个数构成等差数列。\n\n故当 $m\\ge 3$ 时，数列 $a_1,\\cdots,a_{4m+2}$ 是 $(2,13)$-可分数列。\n\n(3) 由于 $a_n$ 是公差不为 $0$ 的等差数列，$a_s,a_t,a_u,a_v$ 成等差数列等价于 $s,t,u,v$ 成等差数列。故只需研究数列 $1,2,\\cdots,4m+2$。\n\n记 $K_m=\\{(i,j)\\mid 1,2,\\cdots,4m+2\\text{ 是 }(i,j)\\text{-可分数列}\\}$，则 $P_m=\\dfrac{|K_m|}{\\mathrm{C}_{4m+2}^{2}}$。\n\n由 (1) 知 $|K_1|=3$。由 (2) 知 $(2,13)\\in K_3$。\n\n若 $(2,4m+1)\\in K_m$，则 $4m+1,4m+3,4m+5,4m+7$ 与 $4m+4,4m+6,4m+8,4m+10$ 均为等差数列，可得 $(2,4m+9)\\in K_{m+2}$。结合 $(2,9)\\in K_2$（因 $1,3,5,7$ 与 $4,6,8,10$ 成等差数列），归纳得对 $m\\ge 2$ 均有 $(2,4m+1)\\in K_m$。\n\n连续 $4$ 个整数构成等差数列，故 $(4i+1,4m+6)\\in K_{m+1}$，$i=0,1,\\cdots,m+1$，且 $K_m\\subseteq K_{m+1}$；若 $(u,v)\\in K_m$，则 $(u+4,v+4)\\in K_{m+1}$。\n\n由 $(2,4(m-i+2)+1)\\in K_{m-i+2}$ 可得 $(4i-2,4m+5)\\in K_{m+1}$，$i=1,2,\\cdots,m$。\n\n故 $|K_{m+1}|-|K_m|\\ge 2m+2$。由 $|K_1|=3$ 累加得\n$|K_m|\\ge 3+\\sum_{k=1}^{m-1}(2k+2)=3+(m-1)m+2(m-1)=m^2+m+1$。\n\n于是 $P_m\\ge\\dfrac{m^2+m+1}{\\mathrm{C}_{4m+2}^{2}}=\\dfrac{m^2+m+1}{(4m+2)(4m+1)/2}=\\dfrac{2(m^2+m+1)}{16m^2+12m+2}=\\dfrac{m^2+m+1}{8m^2+6m+1}>\\dfrac{1}{8}$。\n\n（因 $8(m^2+m+1)=8m^2+8m+8>8m^2+6m+1$。）故 $P_m>\\dfrac{1}{8}$。",
+      "figureNote": ""
+    }
+  ]
+}

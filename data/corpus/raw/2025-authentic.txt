@@ -1,0 +1,553 @@
+## （网络收集）2025年北京数学卷高考真题带答案带解析带分值文字版
+
+## 一、 选择题。
+
+1. （☆☆）集合 $ M=\{x\mid2x-1>5\} $ ， $ N=\{1,2,3\} $ ，则 $ M\cap N=(\quad) $ 
+
+A. $ \{1,2,3\} $ 
+
+B. $ \{2,3\} $ 
+
+C. $ \{3\} $ 
+
+D. $ \varnothing $ 
+
+【答案】D
+
+【解析】本题主要考查交集的运算
+
+ $ \because M=\{x\mid2x-1>5\}=\{x\mid x>3\}=\{1,2,3\},\therefore M\cap N=\varnothing $ 
+
+故选：D
+
+【分值】4
+
+2.（☆☆）已知复数 z 满足  $ i \cdot z + 2 = 2i $ ，则  $ |z| = (\ ) $ 
+
+A. $ \sqrt{2} $ 
+
+B. $ 2\sqrt{2} $ 
+
+C. 4
+
+D. 8
+
+【答案】B
+
+【答案】B
+
+【解析】本题考查复数的运算和复数的模
+
+ $ \because iz+2=2i, $ 
+
+ $ \therefore z=\frac{2i-2}{i}=\frac{(2i-2)i}{i\cdot i}=2+2i $ 
+
+ $ \therefore |z| = \sqrt{2^{2} + 2^{2}} = 2\sqrt{2} $ 
+
+【分值】4
+
+3.（☆☆）双曲线 $ x^{2}-4y^{2}=4 $ 的离心率为（）
+
+A. $ \frac{\sqrt{3}}{2} $ 
+
+B. $ \frac{\sqrt{5}}{2} $ 
+
+C. $ \frac{5}{4} $ 
+
+D. $ \sqrt{5} $ 
+
+【答案】B
+
+【解析】本题考查双曲线的离心率
+
+ $ \because x^{2}-4y^{2}=4 $ 
+
+ $ \therefore \frac{x^{2}}{4}-y^{2}=1 $ 
+
+ $ \therefore a^{2}=4, b^{2}=1, c^{2}=a^{2}+b^{2}=5 $ 
+
+ $ \therefore a=2, c=\sqrt{5} $ 
+
+ $ \therefore e=\frac{c}{a}=\frac{\sqrt{5}}{2} $ 
+
+【分值】4
+
+4.（☆☆）为得到函数 $ y=9^{x} $ 的图象，只需把函数 $ y=3^{x} $ 的图象上的所有点（）
+
+A. 横坐标变成原来的 $ \frac{1}{2} $ 倍，纵坐标不变
+
+B. 横坐标变成原来的 2 倍，纵坐标不变
+
+C. 纵坐标变成原来的  $ \frac{1}{3} $  倍，横坐标不变
+
+D. 纵坐标变成原来的 3 倍，横坐标不变
+
+【答案】A
+
+ $ y = 3^{x} $  的图像，纵坐标不变，横坐标变为原来的  $ \frac{1}{2} $ ，得到  $ y = 3^{2x} = 9^{x} $  的图像，故选 A
+
+5.（☆☆）已知 $ \{a_{n}\} $ 是公差不为0的等差数列， $ a_{1}=-2 $ ，若 $ a_{3} $ ， $ a_{4} $ ， $ a_{6} $ 成等比数列，则 $ a_{10}= $ （）
+
+A. -20  
+
+B. -18  
+
+C. 16  
+
+D. 18
+
+【答案】C
+
+【解析】本题考查等差数列的通项公式、等比中项的应用
+
+设 $ \{a_{n}\} $ 的公差为d， $ \therefore d\neq0 $ 
+
+ $ \because a_{4}^{2}=a_{3}\cdot a_{6},\therefore(-2+3d)^{2}=(-2+2d)(-2+5d) $ 
+
+ $ \therefore d^{2}-2d=0,\ \because d\neq0,\ \therefore d=2 $ 
+
+ $ \therefore a_{10}=a_{1}+9d=-2+9\times2=16 $ 
+
+故选 C
+
+【分值】4
+
+6.（☆☆）已知 a > 0，b > 0，则（）
+
+A. $ a^{2}+b^{2}>2ab $ 
+
+B. $ \frac{1}{a}+\frac{1}{b}\geq\frac{1}{ab} $ 
+
+C. $ a+b>\sqrt{ab} $ 
+
+D. $ \frac{1}{a}+\frac{1}{b}\leq\frac{2}{\sqrt{ab}} $ 
+
+【答案】C
+
+【解析】本题考查不等式比较大小
+
+A 选项：当 a = b 时， $ a^{2} + b^{2} = 2ab $ ，故 A 错误
+
+B选项：取 $ a=b=\frac{1}{3},\frac{1}{a}+\frac{1}{b}=6,\frac{1}{ab}=9 $ ，故B错误
+
+C选项： $ \because a>0, b>0,\ a+b\geq2\sqrt{ab}>\sqrt{ab} $ ，故C正确
+
+D 选项： $ \because \frac{1}{a} > 0, \frac{1}{b} > 0, \therefore \frac{1}{a} + \frac{1}{b} \geq 2\sqrt{\frac{1}{ab}} = \frac{2}{\sqrt{ab}} $ ，故 D 错误
+
+故选 C
+
+## 【分值】4
+
+7.（☆☆）已知函数  $ f(x) $  的定义域为 D，则 “函数  $ f(x) $  的值域为 R” 是 “对任意  $ M \in R $ ，存在  $ x_{0} \in D $ ，使得  $ |f(x_{0})| > M $ ” 的（）
+
+A. 充分不必要条件  
+
+B. 必要不充分条件  
+
+C. 充分必要条件  
+
+D. 既不充分也不必要条件
+
+【答案】A
+
+【解析】
+
+本题考查充分必要条件的判断
+
+解析： $ \because f(x) $  的定义域为 D
+
+若 $ f(x) $ 的值域为R，则对 $ \forall m\inR $ ，存在 $ x_{0}\in D $ ，使得 $ |f(x_{0})|\geq m $ ，所以充分性成立；
+
+反之，若  $ \forall m \in R, \exists x_{0} \in D $  ，使  $ \left|f(x_{0})\right| > m, f(x) $  的值域不一定为 R，比如  $ f(x) $  的值域为  $ [0, +\infty) $ ，∴ 必要性不成立
+
+故选 A
+
+【分值】4
+
+8.（☆☆）设函数 $ f(x)=\sin(\omega x)+\cos(\omega x)(\omega>0) $ ，若 $ f(x+\pi)=f(x) $ 恒成立，且 $ f(x) $ 在 $ \left[0,\frac{\pi}{4}\right] $ 上存在零点，则 $ \omega $ 的最小值为（）
+
+A. 8
+
+B. 6
+
+C. 4
+
+D. 3
+
+【答案】C
+
+【解析】本题考查三角恒等变换和三角函数的性质
+
+解析： $ f(x)=\sin(\omega x)+\cos(\omega x) $ 
+
+ $ \sqrt{2}\sin(\omega x+\frac{\pi}{4}) $ 
+
+当  $ x\in[0,\frac{\pi}{4}] $  时， $ \omega x+\frac{\pi}{4}\in[\frac{\pi}{4},\frac{\pi}{4}\omega+\frac{\pi}{4}] $ 
+
+ $ \because f(x) $  在  $ [0,\frac{\pi}{4}] $  上存在零点， $ \therefore\frac{\pi}{4}\omega+\frac{\pi}{4}\geq\pi,\therefore\omega\geq3. $ 
+
+又  $ \because f(x+\pi)=f(x) $ ，可知  $ \pi $  为  $ f(x) $  周期的整数倍
+
+即  $ \pi=kT,k\inZ,\because T=\frac{2\pi}{\omega},\therefore\pi=k\cdot\frac{2\pi}{\omega},k\inZ,\therefore2k=\omega,k\inZ, $ 
+
+ $ \therefore\omega $  的最小值为 4
+
+故选：C
+
+## 【分值】4
+
+9.（☆☆）在一定条件下，某人工智能大语言模型训练N个单位的数据量所需要时间 $ T=k\log_{2}N $ （单位：小时），其中k为常数，在此条件下，已知训练数据量N从 $ 10^{6} $ 个单位增加到 $ 1.024\times10^{9} $ 个单位时，训练时间增加20小时；当训练数据量N从 $ 1.024\times10^{9} $ 个单位增加到 $ 4.096\times10^{9} $ 个单位时，训练时间增加（单位：小时）（）
+
+A. 2
+
+B. 4
+
+C. 20
+
+D. 40
+
+【答案】B
+
+【解析】本题考查对数的运算在实际问题中的应用
+
+由题意可得  $ k \log_{2} \frac{1.024 \times 10^{9}}{10^{6}} - k \log_{2} 1 = 20 $ 
+
+ $ \therefore k \log_{2} \frac{1.024 \times 10^{9}}{10^{6}} = 20,\ \therefore k \log_{2} 1024 = 20,\ \because 1024 = 2^{10}, $ 
+
+∴  $ 10k = 20, $ 
+
+ $ \therefore k=2,\ \because T=2\log_{2}N, $ 
+
+ $ \therefore 2\log_{2}\frac{4.096\times10^{9}}{10^{6}}-2\log_{2}\frac{1.024\times10^{9}}{10^{6}}=2\log_{2}4=4 $ 
+
+故选：B
+
+【分值】4
+
+10.（☆☆）已知平面直角坐标系 xOy 中， $ |\overrightarrow{OA}|=|\overrightarrow{OB}|=\sqrt{2} $ ， $ |\overrightarrow{AB}|=2 $ ，设 C(3,4)，则  $ |2\overrightarrow{CA}+\overrightarrow{AB}| $  的取值范围是（）
+
+A. $ [6,14] $ 
+
+B. $ [6,12] $ 
+
+C. $ [8,14] $ 
+
+D. $ [8,12] $ 
+
+【答案】D
+
+【解析】本题考查平面向量的运算，向量的模的取值范围。
+
+![](https://aka.doubaocdn.com/s/40Ua6sP99R) $ \because |\overrightarrow{OA}| = |\overrightarrow{OB}| = \sqrt{2} $ ，可知 $ \overrightarrow{OA} \perp \overrightarrow{OB} $ 
+
+A、B两点在以O为圆心，2为半径的圆上，
+
+取AB的中点H，可知 $ |OH|=1,\therefore H $ 点在以O为圆心，1为半径的圆上。
+
+ $$ \begin{aligned}|\overrightarrow{2CA}+\overrightarrow{AB}|^{2}&=\overrightarrow{4CA}^{2}+\overrightarrow{4CA}\cdot\overrightarrow{AB}+\overrightarrow{AB}^{2}\\&=\overrightarrow{4CA}\cdot(\overrightarrow{CA}+\overrightarrow{AB})+4\\&=\overrightarrow{4CA}\cdot\overrightarrow{CB}+4\\&=4(\overrightarrow{CH}+\overrightarrow{HA})(\overrightarrow{CH}+\overrightarrow{HB})+\\&=4(\overrightarrow{CH}^{2}-\overrightarrow{HA}^{2})+4\\&=4(\overrightarrow{CH}^{2}-1)+4\\&=\overrightarrow{4CH}^{2}\end{aligned} $$ 
+
+ $$ \therefore |2CA + AB| = 2|CH| $$ 
+
+ $$ \because||\overrightarrow{CO}|-1|\leq|\overrightarrow{CH}|\leq|\overrightarrow{CO}|+1 $$ 
+
+ $ \overrightarrow{CO}=\sqrt{3^{2}+4^{2}}=5 $ ，则  $ 4\leq\overrightarrow{CH}\leq6 $ 
+
+ $$ \therefore8\leq2|\overrightarrow{CH}|\leq12 $$ 
+
+故选：D.
+
+【分值】4
+
+二、填空题。
+
+11.（☆）已知抛物线 $ y^{2}=2px(p>0) $ 的顶点到焦点的距离为3，则p=
+
+【答案】6
+
+【解析】本题考查抛物线的焦点坐标和几何性质
+
+抛物线 $ y^{2}=2px(p>0) $ 的顶点为 $ (0,0) $ 
+
+焦点为 $ \left(\frac{p}{2},0\right) $ ， $ \therefore\frac{p}{2}=3 $ ， $ \therefore p=6 $ 
+
+【分值】4
+
+12.（☆☆）已知 $ (1-2x)^{4}=a_{0}-2a_{1}x+4a_{2}x^{2}-8a_{3}x^{3}+16a_{4}x^{4} $ ，则 $ a_{0}= $ ;
+
+ $ a_{1}+a_{2}+a_{3}+a_{4}= $ 
+
+【答案】①1
+
+②15
+
+【解析】本题考查赋值法求二项展开式的系数.
+
+解: 令x=0，得 $ a_{0}=1 $ ，
+
+令  $ x = -\frac{1}{2} $ ，得  $ 16 = a_{0} + a_{1} + a_{2} + a_{3} + a_{4} $ 
+
+把 $ a_{0}=1 $ 代入，得 $ a_{1}+a_{2}+a_{3}+a_{4}=15 $ 
+
+故答案为:①1②15
+
+【分值】4
+
+13.（☆☆）已知 $ \alpha,\beta\in[0,2\pi] $ ，且 $ \sin(\alpha+\beta)=\sin(\alpha-\beta) $ ，
+
+ $ \cos(\alpha+\beta)\neq\cos(\alpha-\beta) $ ，写出满足条件的一组 $ (\alpha,\beta)= $ 
+
+【答案】 $ \left(\frac{\pi}{2}, \frac{\pi}{3}\right) $ ，答案不唯一。
+
+【解析】本题考查了两角和与差的正、余弦公式
+
+ $ \because \sin(\alpha + \beta) = \sin(\alpha - \beta) $ 
+
+ $ \therefore \sin \alpha \cos \beta + \cos \alpha \sin \beta = \sin \alpha \cos \beta - \cos \alpha \sin \beta $ 
+
+ $ \therefore \cos \alpha \sin \beta = 0 $ 
+
+ $ \because \cos(\alpha + \beta) \neq \cos(\alpha - \beta) $ 
+
+ $ \therefore \cos \alpha \cos \beta - \sin \alpha \sin \beta \neq \cos \alpha \cos \beta + \sin \alpha \sin \beta $ 
+
+ $ \therefore \sin \alpha \sin \beta \neq 0 $ 
+
+由①，②可知 $ \cos\alpha=0,\sin\beta\neq0 $ 
+
+可取 $ \alpha=\frac{\pi}{2},\beta=\frac{\pi}{3}, $ 
+
+故答案为 $ \left(\frac{\pi}{2},\frac{\pi}{3}\right) $ （答案不唯一）
+
+【分值】4
+
+14.（☆☆）某科技兴趣小组使用3D打印机制作的一个零件可以抽象为如图所示的多面体，其中ABCDEF是一个平行多边形，平面AFR⊥平面ABC，平面CDT⊥平面ABC, $ AB\perp BC $ , $ AB\parallel EF\parallel RS\parallel CD $ , $ BC\parallel DE\parallel ST\parallel AF $ ,若AB=BC=8,AF=CD=4,RA=RF=TC=TD= $ \frac{5}{2} $ ，则该多面体的体积为___.
+
+![](https://aka.doubaocdn.com/s/VjRG20H2pH)【答案】60
+
+【解析】本题考查了求多面体的体积，考查了利用切割法求体积，以及柱体与锥体的体积公式
+
+![](https://aka.doubaocdn.com/s/bBnmvNItrf)由题意可知， $ V_{多面体}=2V_{CDEBST} $ 
+
+延长 AB 交 ED 于点 M，连 SM，
+
+过 B 作  $ BK \parallel CT $  交 TS 于点 K.
+
+连 KM，过 R 作  $ RP \perp AF $ ;
+
+ $ \because RA = RF \therefore P $  为 AF 的中点
+
+过P作 $ PO \parallel AB $ ，交BE于点O，连SO
+
+∴ Q 为 CD 中点.
+
+ $ \because O $ 为BF的中点；Q为CD中点.
+
+ $$ \because CB=8\therefore DE=DM+ME=8+4 $$ 
+
+=12.
+
+故 $ Q_{D} $ 为梯形CBED的中位线
+
+ $$ \therefore QO=10\therefore SK=TS-TK $$ 
+
+ $$ \therefore SK=QD-TK $$ 
+
+ $$ =10-8=2 $$ 
+
+∵面 $ RAT \perp $ 面ABC，且交线为AT
+
+ $$ \therefore RP\perp 面 ABCRP\parallel SO\parallel TQ $$ 
+
+ $$ \therefore RP=SO=TQ=\sqrt{TD^{2}-QD^{2}}=\frac{3}{2} $$ 
+
+ $$ \therefore V_{CTD-BKM}=S_{\triangle CTD}\cdot BC=\frac{1}{2}\times4\times\frac{3}{2}\times8=24 $$ 
+
+ $$ V_{S-BKM}=\frac{1}{3}S_{\triangle BKM}\cdot SK=\frac{1}{3}\times\frac{1}{2}\times4\times\frac{3}{2}\times2=2 $$ 
+
+ $$ V_{S-BME}=\frac{1}{3}S_{\triangle BEM}\cdot SO=\frac{1}{3}\times\frac{1}{2}\times4\times4\times\frac{3}{2}=4 $$ 
+
+ $$ \therefore V_{ 多面体 }=2V_{CDEBST}=2(24+2+4)=60 $$ 
+
+## 【分值】4
+
+15.（☆☆）关于定义域为 R 的函数  $ f(x) $ ，以下说法正确的有.
+
+①存在在 R 上单调递增的函数  $ f(x) $  使得  $ f(x) + f(2x) = -x $  恒成立；
+
+②存在在 R 上单调递减的函数  $ f(x) $  使得  $ f(x) + f(2x) = -x $  恒成立；
+
+③使得  $  f(x) + f(-x) = \cos x  $  恒成立的函数  $  f(x)  $  存在且有无穷多个；
+
+④使得  $  f(x) - f(-x) = \cos x  $  恒成立的函数  $  f(x)  $  存在且有无穷多个.
+
+【答案】②③
+
+【解析】本题考查函数的性质、抽象函数，以及与量词有关的知识，在判定命题是否正确时，需要根据函数性质作出合理的推断。
+
+① $ y=f(x) $ 为R上的单调增函数， $ f'(x)\geqslant0 $ 在 $ x\in R $ 上恒成立，而 $ y=f(2x) $ 
+
+ $ f'(2x)=2f'(x)\geq0 $  在  $ x\in R $  上恒成立，
+
+ $ \therefore \left[f(x)+f(2x)\right]'=f'(x)+2f'(x)\geq0 $  在  $ x\in R $  上恒成立，
+
+ $ \therefore y = f(x) + f(2x) $  为单调增函数。而 y = -x 为单调减函数，
+
+ $ \therefore f(x)+f(2x)=-x $  不恒成立，
+
+故 $ ① $ 错误。
+
+②令 $ f(x)=-\frac{x}{3} $ ,
+
+ $$ \therefore f(2x)=-\frac{2x}{3}, $$ 
+
+ $$ \therefore f(x)+f(2x)=-\frac{x}{3}-\frac{2x}{3}=-x, $$ 
+
+∴存在在R上单调递减的函数 $ f(x) $ 使得 $ f(x)+f(2x)=-x $ 恒成立，
+
+故 $ ^{②} $ 正确。
+
+③设 $ f(x)=kx+\frac{1}{2}\cos x(k\neq0), $ 
+
+ $ f(-x) = -kx + \frac{1}{2}\cos(-x) = -kx + \frac{1}{2}\cos x, $ 
+
+ $ \therefore f(x) + f(-x) = (kx + \frac{1}{2}\cos x) + (-kx + \frac{1}{2}\cos x) = \cos x, $ 
+
+③正确。
+
+ $$ F(x)=f(x)-f(-x),\ x\in R,\ F(-x)=f(-x)-f(x), $$ 
+
+ $$ \because F(-x)=-F(x), $$ 
+
+∴  $ F(x) $  为奇函数。令  $ g(x) = \cos x, \quad x \in R, \quad g(-x) = \cos(-x) = \cos x = g(x), $ 
+
+∴  $ g(x) $  为偶函数，
+
+ $ \because f(x)-f(-x)=\cos x $  恒成立的函数  $ f(x) $  存在且有无穷多个是不成立的。
+
+∴故答案为②③。
+
+【分值】4
+
+## 三、 解答题。
+
+16. 在 $ \triangle ABC $ 中， $ \cos A=-\frac{1}{3} $ ， $ a\sin C=4\sqrt{2} $ .
+
+(1) 求 c;
+
+(2)在以下三个条件中选择一个作为已知，使得 $ \triangle ABC $ 存在，求BC的高.
+
+①a=6，② $ b\sin C=\frac{10\sqrt{2}}{3} $ ，③△ABC面积为 $ 10\sqrt{2} $ 
+
+【答案】(1)c=6
+
+(2)选②,BC边上的高为 $ \frac{10\sqrt{2}}{3} $ ; 选③,BC边上的高为 $ \frac{20\sqrt{2}}{9} $ .
+
+【解析】本题考查了正、余弦定理和三角形的面积公式
+
+(1) $ \cos A=-\frac{1}{3} $ 
+
+ $ \therefore \sin A = \sqrt{1 - \cos^{2}A} = \frac{2\sqrt{2}}{3} $ 
+
+又  $ \because \frac{a}{\sin A} = \frac{c}{\sin C} $ 
+
+ $ \therefore C = \frac{a \sin C}{\sin A} = \frac{4\sqrt{2}}{\frac{2\sqrt{2}}{3}} = 6 $ 
+
+(2) 若选①
+
+a = 6，由(1)知 c = 6，
+
+ $ \therefore a = c, \therefore A = C $ 
+
+ $ \therefore A $  为钝角，则 C 为钝角
+
+这样的三角形不存在。
+
+若选②
+
+ $ \because \frac{b}{\sin B} = \frac{c}{\sin C} $ 
+
+ $ \therefore b \sin C = c \sin B $ 
+
+ $ \therefore \sin B = \frac{b \sin C}{c} = \frac{\frac{10\sqrt{2}}{3}}{6} = \frac{5\sqrt{2}}{9} $ 
+
+这样的三角形是存在的。
+
+设 BC 边上的高为 h，则  $ h = b \sin C = \frac{10\sqrt{2}}{3} $ 
+
+若选③
+
+ $ S_{\triangle ABC} = 10\sqrt{2} $ 
+
+则  $ \frac{1}{2} ab \sin C = 10\sqrt{2}, \therefore \frac{1}{2} \times b \times 4\sqrt{2} = 10\sqrt{2} $ 
+
+ $ \therefore \frac{1}{2} \times b \times 6 \times \frac{2\sqrt{2}}{3} = 10\sqrt{2} $ 
+
+ $ \therefore b = 5 $ 
+
+ $ \because a^{2} = b^{2} + c^{2} - 2bc \cos A $ 
+
+ $ = 5^{2} + 6^{2} - 2 \times 5 \times 6 \times \left(-\frac{1}{3}\right) $ 
+
+= 81
+
+ $ \therefore a = 9 $ 
+
+ $ \because \frac{1}{2} \cdot BC \cdot h = 10\sqrt{2} $ 
+
+ $ \therefore \frac{1}{2} \times 9 \cdot h = 10\sqrt{2} $ 
+
+ $ \therefore h=\frac{20\sqrt{2}}{9} $ 
+
+【分值】12
+
+17. 四棱锥 P-ABCD 中， $ \triangle ACD $  与  $ \triangle ABC $  为等腰直角三角形， $ \angle ADC = 90^{\circ} $ ， $ \angle BAC = 90^{\circ} $ ，E 为 BC 的中点.
+
+![](https://aka.doubaocdn.com/s/5mSUYkexI3)(1) F 为 PD 的中点，G 为 PE 的中点，证明:  $ FG \parallel $  面 PAB；
+
+(2) 若 PA ⊥ 面 ABCD，PA = PC，求 AB 与面 PCD 所成角的正弦值.
+
+【答案】（1）见解析
+
+（2）见解析
+
+【解析】（1）证明：取 PA 的中点 N，PB 的中点 M，连接 FN、MN
+
+∵△ACD 与△ABC 为等腰直角三角形  $ \angle ADC=90^{\circ} $ ，  $ \angle BAC=90^{\circ} $ 
+
+不妨设 AD=CD=2，∴AC=AB= $ 2\sqrt{2} $ 
+
+ $ \therefore BC=4,\ \because E、F $  分别为 BC、PD 的中点. $ \therefore FN=\frac{1}{2}AD=1,\ BE=2, $ 
+
+ $ \therefore GM=1 $ 
+
+ $ \because \angle DAC=45^{\circ}, \angle ACB=45^{\circ} $ 
+
+∴AD∥BC,
+
+ $ \therefore FN \parallel GM $ 
+
+∴四边形 FGMN 为平行四边形
+
+ $ \therefore $  FG // MN
+
+∵FG⊄面 PAB，MN⊂面 PAB，∴FG∥面 PAB
+
+（2）∵PA⊥面ABCD，∴以A为原点，AC、AB、AP所在直线分别为x、y、z轴建立如图所示的空间直角坐标系，
+
+![](https://aka.doubaocdn.com/s/OLzPwx1bUE)设 AD=CD=2，则 A(0,0,0)，B(0, $ 2\sqrt{2} $ ,0)，C( $ 2\sqrt{2} $ ,0,0)D( $ \sqrt{2} $ ，- $ \sqrt{2} $ ，0)，P(0,0, $ 2\sqrt{2} $ )
+
+ $$ \therefore\overrightarrow{AB}=(0,2\sqrt{2},0),\quad\overrightarrow{DC}=(\sqrt{2},\sqrt{2},0),\quad\overrightarrow{CP}=(-2\sqrt{2},0,2\sqrt{2}) $$ 
+
+设面 PCD 的一个法向量为  $ \vec{n}=(x,y,z) $ 
+
+ $$ \therefore\left\{\begin{aligned}\overrightarrow{DC}\cdot\overrightarrow{n}=0\\ \overrightarrow{CP}\cdot\overrightarrow{n}=0\end{aligned}\right.,\therefore\left\{\begin{aligned}\sqrt{2}x+\sqrt{2}y=0\\ -2\sqrt{2}x+2\sqrt{2}z=0\end{aligned}\right. $$ 
+
+ $$ x=1,\therefore y=-1,z=1,\therefore\vec{n}=(1,-1,1) $$ 
+
+设 AB 与面 PCD 成的角为  $ \theta $ 
+
+即 AB 与平面 PCD 成角的正弦值为  $ \frac{\sqrt{3}}{3} $ 
+
+【分值】16
+
+18. 有一道选择题考查了一个知识点，

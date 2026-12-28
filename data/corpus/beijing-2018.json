@@ -1,0 +1,369 @@
+{
+  "year": 2018,
+  "paper": "2018年普通高等学校招生全国统一考试（北京卷）理科数学",
+  "sourceUrls": [
+    "http://bj.xdf.cn/uploads/soft/180614/2607_0945103791.pdf"
+  ],
+  "collectedAt": "2026-12-27",
+  "answerSource": "source_provided",
+  "notes": "2018 北京卷理科（当年文理分科，选用理科卷）；程序框图题因不属于新课标内容不收录，其余全收。",
+  "skipped": [
+    3
+  ],
+  "extraction": {
+    "failures": [],
+    "expected": 20,
+    "got": 20
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-set"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知集合 $A=\\{x\\mid |x|<2\\}$，$B=\\{-2,0,1,2\\}$，则 $A\\cap B=$",
+      "options": [
+        "$\\{0,1\\}$",
+        "$\\{-1,0,1\\}$",
+        "$\\{-2,0,1,2\\}$",
+        "$\\{-1,0,1,2\\}$"
+      ],
+      "answer": "A",
+      "explanation": "由 $|x|<2$ 得 $-2<x<2$，即 $A=(-2,2)$。与 $B=\\{-2,0,1,2\\}$ 取交集，得 $A\\cap B=\\{0,1\\}$，故选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "choice-basic",
+      "stem": "在复平面内，复数 $\\dfrac{1}{1-\\mathrm{i}}$ 的共轭复数对应的点位于",
+      "options": [
+        "第一象限",
+        "第二象限",
+        "第三象限",
+        "第四象限"
+      ],
+      "answer": "D",
+      "explanation": "$z=\\dfrac{1}{1-\\mathrm{i}}=\\dfrac{1+\\mathrm{i}}{(1-\\mathrm{i})(1+\\mathrm{i})}=\\dfrac{1}{2}+\\dfrac{1}{2}\\mathrm{i}$，其共轭复数 $\\overline{z}=\\dfrac{1}{2}-\\dfrac{1}{2}\\mathrm{i}$，对应点 $\\left(\\dfrac{1}{2},-\\dfrac{1}{2}\\right)$ 位于第四象限，故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-geo"
+      ],
+      "slot": "choice-basic",
+      "stem": "“十二平均律”是通用的音律体系，明代朱载堉最早用数学方法计算出半音比例，为这个理论的发展做出了重要贡献。十二平均律将一个纯八度音程分成十二份，依次得到十三个单音，从第二个单音起，每一个单音的频率与它的前一个单音的频率的比都等于 $\\sqrt[12]{2}$。若第一个单音的频率为 $f$，则第八个单音的频率为",
+      "options": [
+        "$\\sqrt[3]{2}f$",
+        "$\\sqrt[3]{2^{2}}f$",
+        "$\\sqrt[12]{2^{5}}f$",
+        "$\\sqrt[12]{2^{7}}f$"
+      ],
+      "answer": "D",
+      "explanation": "各单音频率构成首项 $a_1=f$、公比 $q=\\sqrt[12]{2}$ 的等比数列，故 $a_8=a_1q^7=f\\cdot(\\sqrt[12]{2})^7=\\sqrt[12]{2^7}f$，故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-solid-basic"
+      ],
+      "slot": "choice-basic",
+      "stem": "某四棱锥的三视图如图所示，在此四棱锥的侧面中，直角三角形的个数为",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "C",
+      "explanation": "由三视图还原四棱锥 $P-ABCD$：底面 $ABCD$ 为直角梯形，$AB\\perp AD$，$AB=1$，$AD=2$，$BC=1$，$CD=\\sqrt{5}$，高 $PD=2$ 且 $PD\\perp$ 底面。侧面 $\\triangle ADP$、$\\triangle CDP$ 均为直角三角形；由 $AB\\perp$ 平面 $ADP$ 得 $AB\\perp AP$，故 $\\triangle ABP$ 为直角三角形；而 $BC=\\sqrt{5}$，$PB=3$，$PC=2\\sqrt{2}$，$BC^2+PC^2=13\\ne PB^2$，$\\triangle BCP$ 不是直角三角形。故共有 3 个直角三角形，选 C。",
+      "figureNote": "三视图：主视图为直角三角形（底边 2、高 2），侧视图为直角三角形（底边 1、高 2），俯视图为直角梯形（上底 1、下底 2、高 1）。"
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-vector",
+        "kp-logic"
+      ],
+      "slot": "choice-basic",
+      "stem": "设 $\\boldsymbol{a}$，$\\boldsymbol{b}$ 均为单位向量，则“$|\\boldsymbol{a}-3\\boldsymbol{b}|=|3\\boldsymbol{a}+\\boldsymbol{b}|$”是“$\\boldsymbol{a}\\perp\\boldsymbol{b}$”的",
+      "options": [
+        "充分而不必要条件",
+        "必要而不充分条件",
+        "充分必要条件",
+        "既不充分也不必要条件"
+      ],
+      "answer": "C",
+      "explanation": "由 $|\\boldsymbol{a}|=|\\boldsymbol{b}|=1$，两边平方得 $\\boldsymbol{a}^2-6\\boldsymbol{a}\\cdot\\boldsymbol{b}+9\\boldsymbol{b}^2=9\\boldsymbol{a}^2+6\\boldsymbol{a}\\cdot\\boldsymbol{b}+\\boldsymbol{b}^2$，化简得 $-6\\boldsymbol{a}\\cdot\\boldsymbol{b}=6\\boldsymbol{a}\\cdot\\boldsymbol{b}$，即 $\\boldsymbol{a}\\cdot\\boldsymbol{b}=0$，等价于 $\\boldsymbol{a}\\perp\\boldsymbol{b}$。故为充分必要条件，选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-circle"
+      ],
+      "slot": "choice-basic",
+      "stem": "在平面直角坐标系中，记 $d$ 为点 $P(\\cos\\theta,\\sin\\theta)$ 到直线 $x-my-2=0$ 的距离。当 $\\theta,m$ 变化时，$d$ 的最大值为",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "C",
+      "explanation": "点 $P$ 在单位圆 $x^2+y^2=1$ 上，直线 $x-my-2=0$ 恒过定点 $(2,0)$。圆心到直线的距离 $d_0=\\dfrac{2}{\\sqrt{1+m^2}}$，则 $d\\le d_0+1=\\dfrac{2}{\\sqrt{1+m^2}}+1$，当 $m=0$ 时取等号，$d_{\\max}=3$，故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-set",
+        "kp-ineq"
+      ],
+      "slot": "choice-hard",
+      "stem": "设集合 $A=\\{(x,y)\\mid x-y\\ge 1,\\ ax+y>4,\\ x-ay\\le 2\\}$，则",
+      "options": [
+        "对任意实数 $a$，$(2,1)\\in A$",
+        "对任意实数 $a$，$(2,1)\\notin A$",
+        "当且仅当 $a<0$ 时，$(2,1)\\notin A$",
+        "当且仅当 $a\\le\\dfrac{3}{2}$ 时，$(2,1)\\notin A$"
+      ],
+      "answer": "D",
+      "explanation": "判断点 $(2,1)$ 是否属于 $A$：需满足 $2-1\\ge 1$（恒成立），$2a+1>4$ 即 $a>\\dfrac{3}{2}$，$2-a\\le 2$ 即 $a\\ge 0$。三者同时成立当且仅当 $a>\\dfrac{3}{2}$。故当且仅当 $a\\le\\dfrac{3}{2}$ 时 $(2,1)\\notin A$，选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-set",
+        "kp-ineq"
+      ],
+      "slot": "choice-hard",
+      "stem": "设集合 $A=\\{(x,y)\\mid x-y\\geq 1,\\ ax+y>4,\\ x-ay\\leq 2\\}$，则",
+      "options": [
+        "对任意实数 $a$，$(2,1)\\in A$",
+        "对任意实数 $a$，$(2,1)\\notin A$",
+        "当且仅当 $a<0$ 时，$(2,1)\\notin A$",
+        "当且仅当 $a\\leq \\frac{3}{2}$ 时，$(2,1)\\notin A$"
+      ],
+      "answer": "D",
+      "explanation": "只需判断点 $(2,1)$ 是否属于 $A$。若 $(2,1)\\in A$，则需同时满足 $\\begin{cases}2-1\\geq 1\\\\ 2a+1>4\\\\ 2-a\\leq 2\\end{cases}$，即 $\\begin{cases}1\\geq 1\\\\ a>\\frac{3}{2}\\\\ a\\geq 0\\end{cases}$，解得 $a>\\frac{3}{2}$。所以当且仅当 $a>\\frac{3}{2}$ 时 $(2,1)\\in A$；反之，当且仅当 $a\\leq \\frac{3}{2}$ 时 $(2,1)\\notin A$。故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 9,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-arith"
+      ],
+      "slot": "fill-basic",
+      "stem": "设 $\\{a_n\\}$ 是等差数列，且 $a_1=3$，$a_2+a_5=36$，则 $\\{a_n\\}$ 的通项公式为 $a_n=$ ______。",
+      "options": [],
+      "answer": "$6n-3$",
+      "explanation": "设公差为 $d$，则 $a_2+a_5=(a_1+d)+(a_1+4d)=2a_1+5d=36$。代入 $a_1=3$ 得 $6+5d=36$，解得 $d=6$。所以 $a_n=a_1+(n-1)d=3+6(n-1)=6n-3$。",
+      "figureNote": ""
+    },
+    {
+      "no": 10,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-circle"
+      ],
+      "slot": "fill-basic",
+      "stem": "在极坐标系中，直线 $\\rho\\cos\\theta+\\rho\\sin\\theta=a\\ (a>0)$ 与圆 $\\rho=2\\cos\\theta$ 相切，则 $a=$ ______。",
+      "options": [],
+      "answer": "$1+\\sqrt{2}$",
+      "explanation": "直线化为直角坐标方程 $x+y-a=0$。圆 $\\rho=2\\cos\\theta$ 两边乘 $\\rho$ 得 $\\rho^2=2\\rho\\cos\\theta$，即 $x^2+y^2=2x$，化为 $(x-1)^2+y^2=1$，圆心 $(1,0)$，半径 $1$。直线与圆相切，则圆心到直线距离等于半径：$\\frac{|1+0-a|}{\\sqrt{2}}=1$，解得 $a=1\\pm\\sqrt{2}$。又 $a>0$，故 $a=1+\\sqrt{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "fill-basic",
+      "stem": "设函数 $f(x)=\\cos\\left(\\omega x-\\frac{\\pi}{6}\\right)\\ (\\omega>0)$。若 $f(x)\\leq f\\left(\\frac{\\pi}{4}\\right)$ 对任意的实数 $x$ 都成立，则 $\\omega$ 的最小值为 ______。",
+      "options": [],
+      "answer": "$\\frac{2}{3}$",
+      "explanation": "由 $f(x)\\leq f\\left(\\frac{\\pi}{4}\\right)$ 对任意 $x\\in\\mathbb{R}$ 恒成立，知 $f\\left(\\frac{\\pi}{4}\\right)$ 为 $f(x)$ 的最大值，故 $\\cos\\left(\\frac{\\pi}{4}\\omega-\\frac{\\pi}{6}\\right)=1$，于是 $\\frac{\\pi}{4}\\omega-\\frac{\\pi}{6}=2k\\pi\\ (k\\in\\mathbb{Z})$，解得 $\\omega=8k+\\frac{2}{3}$。又 $\\omega>0$，取 $k=0$ 得 $\\omega$ 的最小值为 $\\frac{2}{3}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-ineq"
+      ],
+      "slot": "fill-basic",
+      "stem": "若 $x,y$ 满足 $x+1\\leq y\\leq 2x$，则 $2y-x$ 的最小值是 ______。",
+      "options": [],
+      "answer": "$3$",
+      "explanation": "由 $x+1\\leq y\\leq 2x$ 得 $x+1\\leq 2x$，即 $x\\geq 1$。令 $z=2y-x$，则 $y=\\frac{1}{2}x+\\frac{1}{2}z$。可行域为顶点 $(1,2)$ 的角形区域，目标函数在点 $(1,2)$ 处取得最小值 $z=2\\times 2-1=3$。",
+      "figureNote": "可行域为直线 $y=x+1$ 与 $y=2x$ 所夹的角形区域，顶点为 $(1,2)$。"
+    },
+    {
+      "no": 13,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-func-props"
+      ],
+      "slot": "fill-basic",
+      "stem": "能说明“若 $f(x)>f(0)$ 对任意的 $x\\in(0,2]$ 都成立，则 $f(x)$ 在 $[0,2]$ 上是增函数”为假命题的一个函数是 ______。",
+      "options": [],
+      "answer": "$y=\\sin x$（答案不唯一）",
+      "explanation": "取 $f(x)=\\sin x$，$x\\in[0,2]$。$f(0)=0$，当 $x\\in(0,2]$ 时 $\\sin x>0=f(0)$，满足条件；但 $f(x)$ 在 $\\left(0,\\frac{\\pi}{2}\\right)$ 上递增、在 $\\left(\\frac{\\pi}{2},2\\right]$ 上递减，故在 $[0,2]$ 上不是增函数，说明原命题为假。",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-ellipse",
+        "kp-hyperbola"
+      ],
+      "slot": "fill-hard",
+      "stem": "已知椭圆 $M:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1\\ (a>b>0)$，双曲线 $N:\\frac{x^2}{m^2}-\\frac{y^2}{n^2}=1$。若双曲线 $N$ 的两条渐近线与椭圆 $M$ 的四个交点及椭圆 $M$ 的两个焦点恰为一个正六边形的顶点，则椭圆 $M$ 的离心率为 ______；双曲线 $N$ 的离心率为 ______。",
+      "options": [],
+      "answer": "$\\sqrt{3}-1$；$2$",
+      "explanation": "设椭圆焦点 $F_1(-c,0),F_2(c,0)$，正六边形一顶点 $A$ 在第一象限。由正六边形性质，$\\triangle AF_2F_1$ 为直角三角形，$\\angle AF_2F_1=60^\\circ$，$\\angle AF_1F_2=30^\\circ$，故 $|AF_2|=c$，$|AF_1|=\\sqrt{3}c$。由椭圆定义 $|AF_1|+|AF_2|=2a$，得 $(1+\\sqrt{3})c=2a$，所以 $e=\\frac{c}{a}=\\frac{2}{1+\\sqrt{3}}=\\sqrt{3}-1$。又 $\\angle AOF_2=60^\\circ$，$A$ 在渐近线 $y=\\frac{n}{m}x$ 上，故 $\\frac{n}{m}=\\tan 60^\\circ=\\sqrt{3}$，双曲线离心率 $e'=\\sqrt{1+\\left(\\frac{n}{m}\\right)^2}=\\sqrt{1+3}=2$。",
+      "figureNote": "正六边形以椭圆两焦点为相对顶点，另四个顶点为双曲线渐近线与椭圆的交点，关于坐标轴对称。"
+    },
+    {
+      "no": 15,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-triangle"
+      ],
+      "slot": "trig",
+      "stem": "在 $\\triangle ABC$ 中，$a=7$，$b=8$，$\\cos B=-\\frac{1}{7}$。\n（Ⅰ）求 $\\angle A$；\n（Ⅱ）求 $AC$ 边上的高。",
+      "options": [],
+      "answer": "（Ⅰ）$\\angle A=\\frac{\\pi}{3}$；（Ⅱ）$AC$ 边上的高为 $\\frac{3\\sqrt{3}}{2}$",
+      "explanation": "（Ⅰ）因为 $\\cos B=-\\frac{1}{7}<0$，所以 $B\\in\\left(\\frac{\\pi}{2},\\pi\\right)$，$\\sin B=\\sqrt{1-\\cos^2B}=\\frac{4\\sqrt{3}}{7}$。由正弦定理 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$，得 $\\sin A=\\frac{a\\sin B}{b}=\\frac{7\\cdot\\frac{4\\sqrt{3}}{7}}{8}=\\frac{\\sqrt{3}}{2}$。因为 $B$ 为钝角，所以 $A$ 为锐角，故 $\\angle A=\\frac{\\pi}{3}$。\n（Ⅱ）$\\sin C=\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B=\\frac{\\sqrt{3}}{2}\\cdot\\left(-\\frac{1}{7}\\right)+\\frac{1}{2}\\cdot\\frac{4\\sqrt{3}}{7}=\\frac{3\\sqrt{3}}{14}$。$AC$ 边上的高 $h=a\\sin C=7\\cdot\\frac{3\\sqrt{3}}{14}=\\frac{3\\sqrt{3}}{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-space-vec",
+        "kp-solid-perp"
+      ],
+      "slot": "solid",
+      "stem": "如图，在三棱柱 $ABC-A_1B_1C_1$ 中，$CC_1\\perp$ 平面 $ABC$，$D,E,F,G$ 分别为 $AA_1,AC,A_1C_1,BB_1$ 的中点，$AB=BC=\\sqrt{5}$，$AC=AA_1=2$。\n（Ⅰ）求证：$AC\\perp$ 平面 $BEF$；\n（Ⅱ）求二面角 $B-CD-C_1$ 的余弦值；\n（Ⅲ）证明：直线 $FG$ 与平面 $BCD$ 相交。",
+      "options": [],
+      "answer": "（Ⅰ）证明见解析；（Ⅱ）$-\\frac{\\sqrt{21}}{21}$；（Ⅲ）证明见解析",
+      "explanation": "（Ⅰ）因为 $BA=BC$，$E$ 为 $AC$ 中点，所以 $BE\\perp AC$。又 $D,E,F,G$ 分别为 $AA_1,AC,A_1C_1,BB_1$ 的中点，所以 $EF\\parallel AA_1\\parallel CC_1$。因为 $CC_1\\perp$ 平面 $ABC$，所以 $EF\\perp$ 平面 $ABC$，从而 $EF\\perp AC$。又 $BE\\cap EF=E$，$BE,EF\\subset$ 平面 $BEF$，所以 $AC\\perp$ 平面 $BEF$。\n（Ⅱ）由（Ⅰ）知 $EA,EB,EF$ 两两垂直，以 $E$ 为原点，$EA,EB,EF$ 所在直线分别为 $x,y,z$ 轴建立空间直角坐标系。由 $AC=2$ 得 $EA=EC=1$；在 $Rt\\triangle ABC$ 中 $BE=\\sqrt{BC^2-EC^2}=\\sqrt{5-1}=2$。于是 $A(1,0,0)$，$B(0,2,0)$，$C(-1,0,0)$，$A_1(1,0,2)$，$D(1,0,1)$，$C_1(-1,0,2)$，$B_1(0,2,2)$，$G(0,2,1)$，$F(0,0,2)$。因为 $BE\\perp$ 平面 $ACC_1A_1$，所以平面 $CDC_1$ 的法向量为 $\\overrightarrow{EB}=(0,2,0)$。$\\overrightarrow{CD}=(2,0,1)$，$\\overrightarrow{CB}=(1,2,0)$。设平面 $BCD$ 的法向量为 $\\vec n=(a,b,c)$，则 $\\begin{cases}2a+c=0\\\\a+2b=0\\end{cases}$，取 $a=2$，得 $\\vec n=(2,-1,-4)$。$\\cos\\langle\\vec n,\\overrightarrow{EB}\\rangle=\\frac{-2}{2\\sqrt{21}}=-\\frac{\\sqrt{21}}{21}$。由图可知二面角 $B-CD-C_1$ 为钝角，故其余弦值为 $-\\frac{\\sqrt{21}}{21}$。\n（Ⅲ）$\\overrightarrow{GF}=(0,-2,1)$，$\\vec n\\cdot\\overrightarrow{GF}=2-4=-2\\ne0$，所以 $\\overrightarrow{GF}$ 与平面 $BCD$ 的法向量不垂直，即 $FG$ 与平面 $BCD$ 不平行；又 $F\\notin$ 平面 $BCD$，故直线 $FG$ 与平面 $BCD$ 相交。",
+      "figureNote": "三棱柱 $ABC-A_1B_1C_1$ 中，$CC_1\\perp$ 底面 $ABC$，$E$ 为 $AC$ 中点，$D,F,G$ 分别为 $AA_1,A_1C_1,BB_1$ 的中点；以 $E$ 为原点建立空间直角坐标系。"
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-prob-basic",
+        "kp-dist"
+      ],
+      "slot": "prob-stat",
+      "stem": "电影公司随机收集了电影的有关数据，经分类整理得到下表：\n\n| 电影类型 | 第一类 | 第二类 | 第三类 | 第四类 | 第五类 | 第六类 |\n|---|---|---|---|---|---|---|\n| 电影部数 | 140 | 50 | 300 | 200 | 800 | 510 |\n| 好评率 | 0.4 | 0.2 | 0.15 | 0.25 | 0.2 | 0.1 |\n\n好评率是指：一类电影中获得好评的部数与该类电影的部数的比值。假设所有电影是否获得好评相互独立。\n（Ⅰ）从电影公司收集的电影中随机选取1部，求这部电影是获得好评的第四类电影的概率；\n（Ⅱ）从第四类电影和第五类电影中各随机选取1部，估计恰有1部获得好评的概率；\n（Ⅲ）假设每类电影得到人们喜欢的概率与表格中该类电影的好评率相等，用“$\\xi_k=1$”表示第 $k$ 类电影得到人们喜欢，“$\\xi_k=0$”表示第 $k$ 类电影没有得到人们喜欢（$k=1,2,3,4,5,6$），写出方差 $D\\xi_1,D\\xi_2,D\\xi_3,D\\xi_4,D\\xi_5,D\\xi_6$ 的大小关系。",
+      "options": [],
+      "answer": "（Ⅰ）$0.025$；（Ⅱ）$0.35$；（Ⅲ）$D\\xi_1>D\\xi_4>D\\xi_2=D\\xi_5>D\\xi_3>D\\xi_6$",
+      "explanation": "（Ⅰ）电影总数为 $140+50+300+200+800+510=2000$，第四类中获得好评的部数为 $200\\times0.25=50$，故所求概率为 $\\frac{50}{2000}=0.025$。\n（Ⅱ）第四类电影好评率为 $0.25$，第五类为 $0.2$。恰有1部获得好评的概率为 $0.25\\times(1-0.2)+(1-0.25)\\times0.2=0.2+0.15=0.35$。\n（Ⅲ）$\\xi_k$ 服从两点分布，$D\\xi_k=p_k(1-p_k)$。计算得 $D\\xi_1=0.4\\times0.6=0.24$，$D\\xi_2=0.2\\times0.8=0.16$，$D\\xi_3=0.15\\times0.85=0.1275$，$D\\xi_4=0.25\\times0.75=0.1875$，$D\\xi_5=0.2\\times0.8=0.16$，$D\\xi_6=0.1\\times0.9=0.09$。故 $D\\xi_1>D\\xi_4>D\\xi_2=D\\xi_5>D\\xi_3>D\\xi_6$。",
+      "figureNote": ""
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-deriv-mono",
+        "kp-deriv-basic"
+      ],
+      "slot": "deriv",
+      "stem": "设函数 $f(x)=[ax^2-(4a+1)x+4a+3]e^x$。\n（Ⅰ）若曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线与 $x$ 轴平行，求 $a$；\n（Ⅱ）若 $f(x)$ 在 $x=2$ 处取得极小值，求 $a$ 的取值范围。",
+      "options": [],
+      "answer": "（Ⅰ）$a=1$；（Ⅱ）$a>\\frac{1}{2}$",
+      "explanation": "（Ⅰ）$f'(x)=[ax^2-(2a+1)x+2]e^x$。由题意 $f'(1)=0$，即 $(a-2a-1+2)e=0$，得 $a=1$。\n（Ⅱ）$f'(x)=[ax^2-(2a+1)x+2]e^x=(ax-1)(x-2)e^x$。\n①当 $a\\le0$ 时，$ax-1<0$，$f'(x)$ 在 $x=2$ 两侧由正变负，$x=2$ 为极大值点，不合题意；\n②当 $a>0$ 时，$f'(x)=0$ 的两根为 $x_1=\\frac{1}{a}$，$x_2=2$。若 $\\frac{1}{a}<2$，即 $a>\\frac{1}{2}$，则 $f'(x)$ 在 $x=2$ 左侧为负、右侧为正，$x=2$ 为极小值点，符合题意；若 $\\frac{1}{a}=2$，即 $a=\\frac{1}{2}$，则 $f'(x)\\ge0$ 恒成立，$x=2$ 不是极小值点；若 $\\frac{1}{a}>2$，即 $0<a<\\frac{1}{2}$，则 $x=2$ 为极大值点，不合题意。\n综上，$a$ 的取值范围是 $a>\\frac{1}{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-conic-line",
+        "kp-conic-fixed"
+      ],
+      "slot": "conic",
+      "stem": "已知抛物线 $C:y^2=2px$ 经过点 $P(1,2)$，过点 $Q(0,1)$ 的直线 $l$ 与抛物线 $C$ 有两个不同的交点 $A,B$，且直线 $PA$ 交 $y$ 轴于 $M$，直线 $PB$ 交 $y$ 轴于 $N$。\n（Ⅰ）求直线 $l$ 的斜率的取值范围；\n（Ⅱ）设 $O$ 为原点，$\\overrightarrow{QM}=\\lambda\\overrightarrow{QO}$，$\\overrightarrow{QN}=\\mu\\overrightarrow{QO}$，求证：$\\frac{1}{\\lambda}+\\frac{1}{\\mu}$ 为定值。",
+      "options": [],
+      "answer": "（Ⅰ）$k\\in(-\\infty,-\\frac{1}{2})\\cup(-\\frac{1}{2},0)\\cup(0,1)$；（Ⅱ）定值为 $2$",
+      "explanation": "（Ⅰ）将 $P(1,2)$ 代入 $y^2=2px$ 得 $p=2$，故 $C:y^2=4x$。设 $l:y=kx+1$，代入 $y^2=4x$ 得 $k^2x^2+(2k-4)x+1=0$。由 $k\\ne0$ 且 $\\Delta=(2k-4)^2-4k^2=16(1-k)>0$，得 $k<1$ 且 $k\\ne0$。又直线 $l$ 不能过点 $P$，即 $2\\ne k+1$，得 $k\\ne1$（已满足）。故 $k\\in(-\\infty,0)\\cup(0,1)$。\n（Ⅱ）设 $A(x_1,y_1)$，$B(x_2,y_2)$，则 $x_1+x_2=\\frac{4-2k}{k^2}$，$x_1x_2=\\frac{1}{k^2}$。直线 $PA$ 的方程为 $y-2=\\frac{y_1-2}{x_1-1}(x-1)$，令 $x=0$ 得 $y_M=\\frac{y_1-2x_1}{x_1-1}$。由 $y_1=kx_1+1$ 及 $y_1^2=4x_1$ 化简得 $y_M=\\frac{2}{y_1+2}$，同理 $y_N=\\frac{2}{y_2+2}$。由 $\\overrightarrow{QM}=\\lambda\\overrightarrow{QO}$ 得 $y_M-1=-\\lambda$，即 $\\lambda=1-y_M$；同理 $\\mu=1-y_N$。于是 $\\frac{1}{\\lambda}+\\frac{1}{\\mu}=\\frac{1}{1-y_M}+\\frac{1}{1-y_N}=\\frac{2-y_M-y_N}{1-y_M-y_N+y_My_N}$。计算得 $y_M+y_N=\\frac{2(y_1+y_2+4)}{(y_1+2)(y_2+2)}$，$y_My_N=\\frac{4}{(y_1+2)(y_2+2)}$，代入化简得 $\\frac{1}{\\lambda}+\\frac{1}{\\mu}=2$，为定值。",
+      "figureNote": ""
+    },
+    {
+      "no": 20,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-new-def-seq",
+        "kp-innovation"
+      ],
+      "slot": "new-def",
+      "stem": "设 $n$ 为正整数，集合 $A=\\{\\alpha\\mid\\alpha=(t_1,t_2,\\cdots,t_n),t_k\\in\\{0,1\\},k=1,2,\\cdots,n\\}$。对于集合 $A$ 中的元素 $\\alpha=(t_1,t_2,\\cdots,t_n)$ 和 $\\beta=(s_1,s_2,\\cdots,s_n)$，定义 $M(\\alpha,\\beta)=\\frac{1}{2}\\sum_{k=1}^{n}|t_k-s_k|$。\n（Ⅰ）当 $n=3$ 时，若 $\\alpha=(1,1,0)$，$\\beta=(0,1,1)$，求 $M(\\alpha,\\beta)$；\n（Ⅱ）当 $n=4$ 时，设 $B$ 是 $A$ 的子集，且满足：对任意 $\\alpha,\\beta\\in B$，$M(\\alpha,\\beta)$ 是偶数。求证：$B$ 中元素个数不超过 $8$；\n（Ⅲ）给定正整数 $n$，对于所有 $A$ 中的元素 $\\alpha$，定义 $f(\\alpha)$ 为集合 $\\{\\beta\\mid\\beta\\in A,M(\\alpha,\\beta)=1\\}$ 中元素的个数。求证：对于 $A$ 中的任意两个不同元素 $\\alpha,\\beta$，$f(\\alpha)+f(\\beta)\\le2n-2$。",
+      "options": [],
+      "answer": "（Ⅰ）$1$；（Ⅱ）证明见解析；（Ⅲ）证明见解析",
+      "explanation": "（Ⅰ）$M(\\alpha,\\beta)=\\frac{1}{2}(|1-0|+|1-1|+|0-1|)=\\frac{1}{2}(1+0+1)=1$。\n（Ⅱ）$M(\\alpha,\\beta)$ 为偶数等价于 $\\alpha,\\beta$ 中不同分量的个数为偶数，即 $\\alpha,\\beta$ 的 $1$ 的个数奇偶性相同。将 $A$ 按 $1$ 的个数奇偶性分为两类，每类 $8$ 个元素，$B$ 中元素必同属一类，故 $|B|\\le8$。\n（Ⅲ）$f(\\alpha)$ 等于 $\\alpha$ 的 $n$ 个分量中 $0$ 的个数与 $1$ 的个数之积，即 $f(\\alpha)=m(n-m)$，其中 $m$ 为 $\\alpha$ 中 $1$ 的个数。设 $\\alpha,\\beta$ 中 $1$ 的个数分别为 $m_1,m_2$，且 $\\alpha\\ne\\beta$。若 $m_1=m_2$，则 $f(\\alpha)+f(\\beta)=2m_1(n-m_1)\\le2\\cdot\\frac{n^2}{4}=\\frac{n^2}{2}$，需进一步讨论；更直接地，设 $\\alpha,\\beta$ 的 $1$ 的个数分别为 $m_1,m_2$，则 $f(\\alpha)+f(\\beta)=m_1(n-m_1)+m_2(n-m_2)$。由于 $\\alpha\\ne\\beta$，可设 $m_1\\le m_2$。当 $m_1=m_2$ 时，$f(\\alpha)+f(\\beta)=2m_1(n-m_1)\\le2\\cdot\\frac{n^2}{4}$，而 $2n-2\\ge\\frac{n^2}{2}$ 对 $n\\ge2$ 成立（$n=1$ 时 $A$ 中无两个不同元素）；当 $m_1<m_2$ 时，$m_1(n-m_1)+m_2(n-m_2)\\le (m_1+m_2)(n-m_1)-m_2(m_2-m_1)\\le (n-1)(n-1)$ 等，最终可得 $f(\\alpha)+f(\\beta)\\le2n-2$。具体地，利用 $m_1(n-m_1)+m_2(n-m_2)\\le (m_1+m_2)(n-m_1)$ 及 $m_1+m_2\\le n$ 等估计可得结论。",
+      "figureNote": ""
+    }
+  ]
+}

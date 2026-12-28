@@ -1,0 +1,542 @@
+2026 年全国一卷数学卷高考真题带答案带解析
+一､选择题:本题共8 小题,每小题5 分,共40 分｡在每小题给出的四个选项 中,只有一项是符合题目要求的｡
+1.样本数据6,8,4,5,12 的中位数为
+A.5
+B.6
+C.8
+D.9
+【答案】B
+【解析】本题考查了中位数的计算,属基础题.把数据从小到大排列4,5,6,8,12, 共5 个数,中间的数为第3 个6∴中位数为6.故选B.
+2.已知平面向量 a , b 不共线,且 \(2 a+y b=x a-3 b\) ,则
+
+\[A. x=2, y=-3\]
+
+
+\[B. x=-2, y=3\]
+
+
+\[C. x=2, y=3\]
+
+
+\[D. x=-2, y=-3\]
+
+【答案】A
+【解析】本题考查了平面向量基本定理,属基础题. \(\vec{a}\) , \(\vec{b}\) 不共线,可以作为平面 内所有向量的一组基底,根据唯一性,可知 \(x=2\) , \(y=-3\) .故选 A
+3.已知集合 \(A={sin \frac{7 \pi}{6}, cos \frac{5 \pi}{3}, tan \frac{5 \pi}{4}}\) \(B={-\frac{\sqrt{3}}{2},-\frac{1}{2}, 1}\) HAB
+
+\[A. \left\{-\frac{\sqrt{3}}{2},-\frac{1}{2}\right\}\]
+
+
+\[B. \left\{-\frac{\sqrt{3}}{2}, 1\right\}\]
+
+
+\[C. \left\{-\frac{1}{2}, 1\right\}\]
+
+
+\[D. \left\{-\frac{\sqrt{3}}{2},-\frac{1}{2}, 1\right\}\]
+
+【答案】C
+【解析】本题考查集合交集的运算,涉及到诱导公式求值. 
+\[\because sin \frac{7 \pi}{6}=sin \left(\pi+\frac{\pi}{6}\right)=-sin \frac{\pi}{6}=-\frac{1}{2}, cos \frac{5 \pi}{3}=cos \left(2 \pi-\frac{\pi}{3}\right)=cos \frac{\pi}{3}=\frac{1}{2}\]
+
+\[tan \frac{5 \pi}{4}=tan \left(\pi+\frac{\pi}{4}\right)=tan \frac{\pi}{4}=1\]
+
+\[\because A=\left\{-\frac{1}{2}, \frac{1}{2}, 1\right\}, B=\left\{-\frac{\sqrt{3}}{2},-\frac{1}{2}, 1\right\} \therefore A \cap B=\left\{-\frac{1}{2}, 1\right\}\]
+
+故选:C.
+4.曲线 \(y=5 x+8 \ln x\) 在点 处的切线方程为
+
+\[A. y=3 x+2\]
+
+
+\[B. y=5 x\]
+
+
+\[c. y=8 x-3\]
+
+
+\[D. y=13 x-8\]
+
+【答案】D
+【解析】本题考查了导数的几何意义. \(y'=5+\frac{8}{x}\) \(y'|_{x=1}=5+8=13\) 切线的斜率为13
+切线方程: \(y-5=13(x-1)\) ,即 \(y=13 x-8\) .故选:D.
+5.已知抛物线 \(C_{1}: y^{2}=2 p_{1} x(p_{1}>0)\) 和 \(C_{2}: x^{2}=2 p_{2} y(p_{2}>0)\) 均经过点 ,则 \(C_{1}\) 的焦点与 \(C_{2}\) 的焦点之间的距离为
+A.12
+
+\[B. 4 \sqrt{5}\]
+
+C.6
+
+\[D. \frac{\sqrt{65}}{2}\]
+
+【答案】D
+【解析】本题考查抛物线的标准方程,焦点坐标,两点间距离公式. 
+\[把 (4,8) 代入 C_{1} 得 64=2 p_{1} × 4, \therefore p_{1}=8, \therefore C_{1}: y^{2}=16 x\]
+
+\[把 (4,8) 代入 C_{2} 得 16=2 p_{2} × 8, \therefore p_{2}=1, \therefore C_{2}: x^{2}=2 y\]
+2 \(C_{1}\) 的焦点 , \(C_{2}\) 的焦点 \((0, \frac{1}{2})\) 
+\[两焦点的距离为 \sqrt{(4-0)^{2}+\left(0-\frac{1}{2}\right)^{2}}=\frac{\sqrt{65}}{2}\]
+故选:D
+6.已知函数 \(f(x)=\frac{x+2}{e^{x+a}}\) 的最大值为1,则a=
+
+\[A. \frac{1}{2}\]
+
+B.1
+
+\[c. \frac{3}{2}\]
+
+D.2
+【答案】B
+【解析】本题考查利用导数求函数的最值问题. 
+\[\because f(x)=\frac{x+2}{e^{x+a}}\]
+
+\[\therefore f'(x)=\frac{e^{x+a}-(x+2) e^{x+a}}{\left(e^{x+a}\right)^{2}}=\frac{-x-1}{e^{x+a}}\]
+当 \(x<-1\) 时, \(f'(x)>0, \therefore f(x)\) 在 \((-\infty,-1)\) 单调递增; 当 \(x>-1\) 时, \(f'(x)<0,\) :.f()在 \((-1,+\infty)\) 单调递减. : \(f(x)\) 在 \(x=-1\) 处取最大值, 即 \(f(-1)=1\) , 
+\[\therefore \frac{1}{e^{-1+a}}=1 \Rightarrow a=1\]
+故选:B.
+7.一百零八塔位于宁夏回族自治区青铜峡市,以其独特的建筑格局和深远的历史 文化闻名遐迩.该塔群共有108 座塔,依山势自上而下排成12 行,将第行中塔的 座数记为 \(a_{i}(i=1,2, \cdots, 12)\) ,其中 \(a_{1}=1\) , \(a_{2}=a_{3}=3\) , \(a_{4}=a_{5}=5\) ,且 \(a_{6}, a_{7}, ..., a_{12}\) 是一个首项为7,公差为2 的等差数列.将 \(a_{1}, a_{2}, ..., a_{12}\) 分为6 组, 每组2 个数.使得每组的2 个数之和可构成一个项数为6 且公差为 \(_{j} d(d>0)\) 的等 差数列.则 \(d=\)
+A.2
+B.4
+C.6
+D.8
+【答案】B
+【解析】本题考查等差数列的应用
+. \(\cdot a_{6}, a_{7}, \cdots a_{12}\) 是首项为7､公差为2 的等差数列
+∴可知12 行塔数分别为1,3,3,5,5,7,9,11,13,15,17,19
+其总和为108.
+若配6 对,且6 个和构成公差为d(d>0)的等差数列.
+不妨设该数列的首项为m,∴ \(6+\frac{6 ×5}{2} d=108\)
+即 \(2 ~m+5 ~d=36\)
+由选项可知,d为正整数,只有 \(m=8\) , \(d=4\) 符合题意
+此时, \((1,7)=8\) , \((3,9)=12\) , \((3,13)=16\) , \((5,15)=20\) ,
+\((5,19)=24\) , \((11,17)=28\) ,符合题意,公差为4.
+故选:B
+8.设 \(U={(x_{1}, x_{2}, x_{3}) | x_{i} \in{-2,-1,1,2}, i=1,2,3}\) 为空间中64 个点构成的集 合.点 \(P(1,1,1)\) ,记样本空间 \(\Omega=\complement_{U}{P}\) 从 Ω 中随机取一个点定义随机变量 X 如 下:对 Ω 中的每个点 \(A(x_{1}, x_{2}, x_{3})\) ,令 \(X(A)=x_{1}+x_{2}+x_{3} .\) 则 X 的数学期望为 
+\[A. -\frac{1}{21}\]
+
+
+\[B. -\frac{1}{63}\]
+C.0 
+\[D. \frac{1}{7}\]
+
+【答案】A
+【解析】本题考查了离散型随机变量的数学期望. 由题意可知, U 中每维取{-2,-1,1,2}各16次, 每维总和为0,所以64 点总和为0, 剔除 \(P(1,1,1)\) 后, Ω 中63点的 X 总和为-3. 
+\[\therefore E(X)=-\frac{3}{63}=-\frac{1}{21}\]
+故选:A.
+二､选择题:本题共3 小题,每小题6 分,共18 分｡在每小题给出的选项中, 有多项符合题目要求｡
+
+\[9. 设 z=3+2 i, 则\]
+
+
+\[A. \overline{z}=3-2 i\]
+
+
+\[B. |z|=5\]
+
+
+\[C. z^{2}=5+12 i\]
+
+
+\[D. \frac{z+3}{z-i} \in R\]
+
+【答案】ACD
+【解析】本题考查了复数的计算,共轭复数,复数的模.
+
+\[已知 z=3+2 i.\]
+
+
+\[A: \therefore \overline{z}=3-2 i . \therefore A 正确;\]
+
+\(B:|z|=\sqrt{3^{2}+2^{2}}=\sqrt{9+4}=\sqrt{13}\) .B 错误;
+
+\[C: z^{2}=(3+2 i)^{2}=9+12 i-4=5+12 i. C 正确;\]
+
+
+\[\frac{z+3}{z-i}=\frac{3+2 i+3}{3+2 i-i}=\frac{6+2 i}{3+i}=\frac{(6+2 i)(3-i)}{(3+i)(3-i)}=\frac{20}{10}=2 \in R\]
+
+10.在空间中, , A , B 为两个定点,动点 C 到直线 \(A B\) 的距离为2,动点 D 到直线 \(AB\) 的距离为1.若二面角 \(C-A B-D\) 为 ,则 
+\[A. \angle C A D \geq 60^{\circ}\]
+
+\[B. C D \geq \sqrt{3}\]
+C.当 \(A B \perp C D\) 时, \(CD\) 1平面 \(ABD\) D.当 \(A B\) 1平面 \(ACD\) 时, \(A C \perp A D\)
+【答案】BC
+【解析】本题考查了立体几何二面角､线面垂直､线线垂直的判定以及空间向量 的应用,距离等性质,属于难题.
+以 A 以A 为原点建立空间直角坐标系如图
+![](https://aka.doubaocdn.com/s/dS0UjS1MTh)
+\[设 A(0,0,0)\]
+
+\[C \left(x_{1}, u_{1}, u_{2}\right)\]
+
+\[D(x2,v_{1},v_{2})\]
+
+\[则 u_{1}^{2}+u_{2}^{2}=4\]
+
+\[v_{1}^{2}+v_{2}^{2}=1\]
+
+A:取 \(_{1}=x_{2}=t,\) 则 
+\[cos \angle C A D=\frac{t^{2}+1}{\sqrt{t^{2}+4} \sqrt{t^{2}+1}}=\sqrt{\frac{t^{2}+1}{t^{2}+4}}=\sqrt{\frac{t^{2}+4-3}{t^{2}+4}}=\sqrt{1-\frac{3}{t^{2}+4}} \to 1\]
+ \(\angle C A D\) 可以小于60°,故 A 错误. 
+\[B: C D^{2}=\left(x_{1}-x_{2}\right)^{2}+\left(u_{1}-v_{1}\right)^{2}+\left(u_{2}-v_{2}\right)^{2}=\left(x_{1}-x_{2}\right)^{2}+4+1-2=\left(x_{1}-x_{2}\right)^{2}+3 \geq 3\]
+- \(C D ≥\sqrt{3}\) ,B 正确.
+C :若 \(A B \perp C D\) ,则 \(x_{1}=x_{2}\) .此时直线 \(CD\) 与 \(A B\) 的方向向量的数量积为: 
+\[\left(0, v_{1}-u_{1}, v_{2}-u_{2}\right) \cdot\left(x_{1}, v_{1}, v_{2}\right)=\left(v_{1}^{2}+v_{2}^{2}\right)-\left(u_{1} v_{1}+u_{2} v_{2}\right)=1-1=0\]
+ \(C D \perp A B\) \(CD\) 面 \(ABD\) ,故 C 正确.
+D:若 \(AB\) 1平面 \(ACD\) ,则 \(x_{1}=x_{2}=0\) .此时: 
+\[\left(0, u_{1}, u_{2}\right) \cdot\left(0, v_{1}, v_{2}\right)=u_{1} v_{1}+u_{2} v_{2}=1 \neq 0\]
+ \(A C \perp A D\) 不成立,故D 错误.
+故选 \(B C\)
+11.已知圆 \(C_{1}:(x+1)^{2}+y^{2}=1\) ,圆 \(C_{2}:(x-1)^{2}+y^{2}=1\) ,圆 \(C_{3}: x^{2}+(y-\sqrt{3})^{2}=1\) ,直线 \(: y=k x+b 与 C_{1}\) , \(C_{2}\) \(C_{3}\) 均有两个交点.记被 \(C_{1}\) , \(C_{2}\) , \(C_{3}\) 截得的弦长分别为 , , \(s_{3},\) 则
+A. 可以取任意实数
+B.满足 \(s_{1}=s_{2}=s_{3}\) 的直线共有3 条
+C.满足 \(s_{1}+s_{2}+s_{3}=3\) 的直线l 多于3 条
+D.当 时, 的最大值为 \(\frac{2 \sqrt{21}}{3}\)
+【答案】BCD
+【解析】本题考查了圆与圆的位置关系､直线与圆的位置关系,圆中的弦长问题 及最值问题.
+
+\[d_{2}=\frac{|b+k|}{\sqrt{1+k^{2}}}\]
+
+\[\because L: k x-y+b=0\]
+
+\[C_{1}(-1,0), C_{2}(1,0), C_{3}(0, \sqrt{3})\]
+三个圆两两外切. \(C_{3}\) 到的距离为 到的距离为
+
+\[d_{1}=\frac{|b-k|}{\sqrt{1+k^{2}}}\]
+
+
+\[d_{3}=\frac{|b-\sqrt{3}|}{\sqrt{1+k^{2}}}\]
+
+\[C_{1} C_{3}=C_{2} C_{3}=\sqrt{1^{2}+(\sqrt{3})^{2}}=2\]
+
+\[\therefore C_{1} C_{2}=2\]
+ \(C_{2}\) 到的距离为 
+\[令 q=\sqrt{1+k^{2}}, 则\]
+
+\[d_{1}=\frac{|b-k|}{q},\]
+
+\[d_{2}=\frac{|b+k|}{q},\]
+
+\[d_{3}=\frac{|b-\sqrt{3}|}{q}\]
+
+\[\therefore S_{i}=2 \sqrt{r^{2}-d_{i}^{2}}(i=1,2,3)\left|d_{i}\right|<1\]
+
+\[\therefore S_{i}=2 \sqrt{1-d_{i}^{2}}\]
+
+A:若 \(k=-\frac{1}{\sqrt{3}}\) ,则 ;由 得 \(b<\frac{1}{\sqrt{3}}\)
+由 \(|b-\sqrt{3}|<q\) 得 \(b>\frac{1}{\sqrt{3}}\) ,矛盾,故A 错误.
+B:由 \(S_{1}=S_{2}=S_{3}\) ,得 \(|b-k|=|b+k|=|b-\sqrt{3}|\) ,先由 \(|b-k|=|b+k|\) ,得 b=0xk=0.k=a \(b=\frac{\sqrt{3}}{2}\) .若 则 \(k= \pm \sqrt{3}\) .∴三条直线满足割线条 件,故B正确.故 A 错误.
+C:取 ,记 \(u=\frac{1}{\sqrt{1+k^{2}}}\) ,则 \(s_{1}+s_{2}+s_{3}=4 u+2 \sqrt{1-3 u^{2}}\)
+
+\[令 s_{1}+s_{2}+s_{3}=3 得. 4 u+2 \sqrt{1-3 u^{2}}=3.\]
+
+
+\[平方得. 28 u^{2}-24 u^{2}+5=0.\]
+
+
+\[解得 u=\frac{1}{2} 或 u=\frac{5}{14}\]
+
+对应 或 \(k= \pm \frac{\sqrt{171}}{5}\) 则有四条直线,故C 正确.
+D:当 \(b=0\) 时.仍有 \(s_{1}+s_{2}+s_{3}=4 u+2 \sqrt{1-3 u^{2}}\) \(0<u<\frac{1}{\sqrt{3}}\) .
+令 \(v=\sqrt{1-3 u^{2}}\) .则 由柯西不等式: \(S^{2} \leq(\frac{16}{3}+4)(3 u^{2}+v^{2})=\frac{28}{3}\) 16 \(u=\frac{2}{\sqrt{21}}\) 哇取零号、 \(S_{max }=\frac{2 \sqrt{21}}{3} .\) D止课 故选BCD.
+三､填空题:本题共3 小题,每小题5 分,共15 分
+12.双曲线 \(5 x^{2}-6 y^{2}=1\) 的离心率为
+【答案】 \(\frac{\sqrt{66}}{6}\)
+【解析】本题考查了双曲线的标准方程､求离心率.
+已知双曲线方程为 \(5 x^{2}-6 y^{2}=1\)
+将方程化为标准方程 \(\frac{x^{2}}{\frac{1}{5}}-\frac{y^{2}}{\frac{1}{6}}=1\)
+
+\[可得 a^{2}=\frac{1}{5}, b^{2}=\frac{1}{6}, c^{2}=a^{2}+b^{2}=\frac{1}{5}+\frac{1}{6}=\frac{11}{30}\]
+
+\[\therefore c=\sqrt{\frac{11}{30}} \because e=\frac{c}{a}=\frac{\sqrt{\frac{11}{36}}}{\sqrt{\frac{1}{5}}}=\sqrt{\frac{11}{6}}=\frac{\sqrt{66}}{6} .\]
+
+3.已知 \(f(x)=2 sin (a x+\theta)(a \in Z, 0 ≤\theta<2 \pi)\) 是偶函数, \(f(x)\) 在区间 \((0, \frac{\pi}{2})\) 北 
+\[调递增. 则 \theta=\quad, f\left(\frac{2 \pi}{3}\right)=\]
+
+【解析】本题考查了三角函数的单调性.三角函数的奇偶性. 因为 \(f(x)\) 为偶函数. 
+\[f(x)=2 sin (ax+\theta)(a \in Z, 0 \leq \theta< 2 \pi)\]
+
+\[\theta=k \pi+\frac{\pi}{2}, k \in Z, \therefore 0 \leq k \pi+\frac{\pi}{2}<2 \pi .\]
+
+\[\therefore-\frac{\pi}{2} \leq k \pi<\frac{3 \pi}{2}\]
+
+\[-\frac{1}{2} \leq k<\frac{3}{2} \cdot \because k \in Z .\]
+
+\[\therefore k=0 或 k=1\]
+
+\[\therefore \theta=\frac{\pi}{2} 或 \theta=\frac{3 \pi}{2}\]
+… \(f(x) 在 ^{(0, \frac{\pi}{2})}\) 上单调递增,当 \(\theta=\frac{\pi}{2}\) 时, \(f(x)=2 cos a x,\) ,不满足单增(舍) 1 \(\theta=\frac{3 \pi}{2}\) 时, \(f(x)=-2 cos a x\) ,此时 \(f'(x)=2 a sin a x\) 要在 \((0, \frac{\pi}{2})\) 内恒为正,需 或 ,于是 \(f(\frac{2 \pi}{3})=-2 cos \frac{2 \pi a}{3}=1\)
+14.设实数满足:存在数列 \({a_{n}}\) ,使得对于任意 \(n \in N^{*}\) ,均有均有 \(a_{1}+a_{2}+\cdots+a_{n}=n^{2}+n\) ,且 \({a_{n}}\) 中有某连续9 项 \(a_{k}, a_{k+1}, \cdots, a_{k+8}\) 是公比为 的等比数列.则的最大值为______.
+【答案】 \(\sqrt[3]{\frac{3}{2}}\)
+【解析】本本题考查了数列的性质及等比数列的应用
+由题意知:9 个连续位置至少含两个相邻的完整三项块,它们在等比九项中相隔3 项,所以相邻完整块和之比就是 \(q^{3}\) ;若含有三个完整块,则 \(2 m, 2(m+1), 2(m+2)\) 不成等比,排除.
+能放进窗口的最早相邻完整块是 \(B_{2}\) \(B_{3}\) ,和为4､6, M \(q^{3} ≤\frac{6}{4}=\frac{3}{2}\) ,第二到第十项成等比,令 \(B_{2}=4\) \(B_{3}=6\)
+可取等号,故最大值为 \(\sqrt[3]{\frac{3}{2}}\) .故填 \(\sqrt[3]{\frac{3}{2}}\) .
+四、解答题:本题共5小题,共 \(77\) 分。解答应写出文字说明、证明过程或演算 步骤｡
+15.在正三棱柱 \(A B C-A_{1} B_{1} C_{1}\) 中, \(\angle A C B=90^{\circ}\) , \(A C=B C\) ,且 D 、 E 分别为 \(A B\) \(A C_{1}\) 的中点.
+![](https://aka.doubaocdn.com/s/7IU1NexUBY)(1)证明: \(D E\) 平面 \(B C C_{1} B_{1}\) :
+(2)设 \(C C_{1}=2\) ,直线 \(D E\) 与平面 \(A C C_{1} A_{1}\) 的夹角为 \(45^{\circ }\) ,求 \(D E\) 到平面 \(B C C_{1} B_{1}\) 的 距离.
+【答案】(1)见解析(2)1
+【解析】(1)本题考查了线面平行的判定定理.
+证明:如图取 \(B C\) ､ \(C_{1} C\) 的中点 N ､ M , 连 \(D N\) ､ \(N M\)
+… E 为 \(A C_{1}\) 的中点 
+\[\therefore E M \stackrel{\| }{=} \frac{1}{2} A C\]
+ D 为 \(A B\) 的中点 
+\[\therefore D N \stackrel{\| }{=} \frac{1}{2} A C\]
+
+\[\therefore E M \stackrel{\| }{=} D N\]
+
+四边形 \(EDNM\) 为平行四边形 
+\[\therefore ED MN\]
+
+\[\because M N \subset 面 B_{1} C_{1} C B\]
+
+\[ED 面 B_{1} C_{1} CB\]
+
+\[\therefore E D 面 B_{1} C_{1} C B\]
+
+(2)考查了线面角,直线到平面的距离､空间向量的应用.
+在直三棱柱 \(A B C-A_{1} B_{1} C_{1}\) 中. 
+\[\therefore A C \perp B C\]
+ \(C C_{1}\) 面 \(A C B\) ..以 C 为原点建立空间直角坐标系, 如图所示.
+
+\[\because A C=B C, 设 A C=B C=a,\]
+
+\[\therefore A(a, 0,0)\]
+
+\[B(0,b,0)\]
+
+
+\[D ( \frac{a}{2}, \frac{d}{2}, 0\right)\]
+
+\[C1(0,0,2)\]
+
+\[E(-, 0,1)\]
+
+\[\therefore \vec{D E}=\left(0,-\frac{a}{2}, 1\right)\]
+易知面 \(A_{1} C_{1} C A\) 的法向量 
+\[\vec{m}=(0,1,0)\]
+… \(D E\) 与面 \(A_{1} C_{1} C A\) 所成的角为45° 
+\[\begin{aligned} & \therefore sin 45^{\circ}=|cos <\vec{m}, \vec{D E}>| \\ & =\left|\frac{\vec{m} \cdot \vec{D E}}{|\vec{m}||\vec{D E}|}\right| \end{aligned}\]
+
+\[\frac{\sqrt{2}}{2}=\frac{\frac{a}{2}}{\sqrt{\frac{a^{2}}{4}+1}} \Rightarrow a=2\]
+
+\[\therefore A C=B C=2 .\]
+
+\[\because E D 面 B_{1} C_{1} C B,\]
+: \(E D\) 到面 \(B_{1} C_{1} C B\) 的距离即为 D 到面 \(B_{1} C_{1} C B\) 的距离. 
+\[\because D N \stackrel{\| }{=} \frac{1}{2} A C, \therefore D N=1 .\]
+
+\[\therefore A C \perp B C\]
+
+\[\therefore DN \perp BC\]
+
+\[DN \perp C C_{1}, B C \cap C C_{1}=C,\]
+ \(D N\) 面 \(B_{1} C_{1} C B .\) \(E D\) 到面 \(B_{1} C_{1} C B\) 的距离等于.
+16.在 中,已知 , \(B C=2 \sqrt{3}\) \(cos B=\frac{\sqrt{3}}{3}\)
+(1)求 \(cos A\) .
+(2)设 D , E 两点满足: D 在 \(B A\) 的延长线上, \(D E \| B C\) \(A E \perp A C\) .若 \(D E=\sqrt{6}\) 求 \(C E\)
+
+\[【答案】(1) \frac{1}{3} (2) 3 \sqrt{5}\]
+
+
+\[【解析】 (1) \because A B=3, B C=2 \sqrt{3}, cos B=\frac{\sqrt{3}}{3}\]
+
+\[\therefore A C^{2}=A B^{2}+B C^{2}-2 A B \cdot B C \cdot cos B \\ = 3^{2}+(2 \sqrt{3})^{2}-2 × 3 × 2 \sqrt{3} × \frac{\sqrt{3}}{3} \\ =9 \end{aligned}\]
+
+\[\therefore A C=3 .\]
+
+\[cos A=\frac{A B^{2}+A C^{2}-B C^{2}}{2 A B \cdot A C} =\frac{3^{2}+3^{2}-(2 \sqrt{3})^{2}}{2 × 3 × 3} =\frac{1}{3}\]
+
+\[(2): AE \perp AC\]
+
+\[\therefore \angle D A E+\angle B A C=\frac{\pi}{2}\]
+
+\[\therefore sin \angle D A E=cos \angle B A C=\frac{1}{3}\]
+
+\[\therefore DE BC\]
+
+\[\therefore \angle B+\angle A D E=\pi\]
+
+\[\therefore cos \angle A D E=-cos B=-\frac{\sqrt{3}}{3}\]
+
+\[\therefore sin \angle A D E=\sqrt{1-\left(-\frac{\sqrt{3}}{3}\right)^{2}}=\frac{\sqrt{6}}{3}\]
+
+在 \(\triangle A D E\) 中, \(\frac{D E}{sin \angle D A E}=\frac{A E}{sin \angle A D E}\) 
+\[\therefore \frac{\sqrt{6}}{\frac{1}{3}}=\frac{A E}{\frac{\sqrt{6}}{3}}\]
+
+\[\therefore A E=6\]
+
+\[\therefore C E=\sqrt{A E^{2}+A C^{2}}=\sqrt{6^{2}+3^{2}}=3 \sqrt{5}\]
+
+17.设整数 \(N ≥2\) .某同学用一个球进行投篮练习,至多投篮 N 次,当且仅当投中1 次时或 N 次均未投中时,停止练习.设该同学每次投中的概率为 \(p(0<p<1)\) ,各 次投中与否相互独立.记 X 为停止练习时该同学的投篮次数.
+(1)当 , \(p=\frac{1}{3}\) 时,求 的分布列;
+(2)设 k m 均为自然数.
+(i)当 \(k ≤N-\) 1时,求 \(P(X>k)\) :
+(ii)当 \(k+m ≤N-\) 1时,证明: \(P(X>k+m | X>k)=P(X>m)\) .
+| X | 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- | --- |
+| P | 1 3 | 219 | 4 | 8 |
+【答案】(1)
+(2)(i) \((1-p)^{k}\) (ii)见解析
+【解析】本题考查了离散型随机变量的分布列,条件概率,相互独立事件的概率.
+(1) X 的可能取值为1,2,3,4 
+\[P(X=1)=1\]
+
+\[P(X=2)=\left(1-\frac{1}{3}\right) \cdot \frac{1}{3}=\frac{2}{9}\]
+
+\[P(X=3)=\left(1-\frac{1}{3}\right)^{2} \cdot \frac{1}{3}=\frac{4}{27}\]
+
+\[P(X=4)=\left(1-\frac{1}{3}\right)^{3}=\frac{8}{27}\]
+
+DE AE sin ADE
+| X | 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- | --- |
+| P | 1 3 | 2 9 | 4 | 8 |
+: X 的分布列为:
+(2)(i) \(X>k\) 表示前 k 次均未投中 
+\[\therefore P(X>k)=(1-p)^{k}\]
+
+\[(ii). P(X>k+m | X>k)=\frac{P[(X>k+m) \cap(X>k)]}{P(X>k)}=\frac{P(X>k+m)}{P(X>k)}\]
+
+\[\begin{aligned} & =\frac{(1-p)^{k+m}}{(1-p)^{k}}=(1-p)^{m} \\ & =P(X>m) \end{aligned}\]
+
+18.已知椭圆 \(C: \frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=1(a>b>0)\) 的左焦点为 \(F(-1,0)\) 心 \(\frac{1}{r^{2}}\)
+(1)求 C 的方程;
+(2)设 O 为坐标原点,过 F 且斜率大于的动直线与 C 交于 P , Q 两点,其中 Q 在第 三象限,直线 \(POI\) 与 C 的另一个交点为 R .
+(i)若 \(\triangle P Q R\) 的面积为 \(\triangle P F O\) 的面积的倍,求的方程;
+(ii)求tan \(\angle P Q R\) 的最小值. 
+\[【答案】(1) \frac{x^{2}}{4}+\frac{y^{2}}{3}=1\]
+
+\[(2) (i) y=\frac{\sqrt{5}}{2}(x+1)\]
+
+\[(ii) 4 \sqrt{3}\]
+
+【解析】本题主要考查椭圆标准方程的求法,直线与椭圆的位置关系,及点到线的 距离,基本不等式求最值.
+()由题念得c=1 \(\frac{c}{a}=\frac{1}{2}\) 0=2 \(b^{2}=a^{2}-c^{2}=3\) C的方程为 \(\frac{x^{2}}{14}+\frac{y^{2}}{3}=1\)
+(2)设直线 L 的斜率为k,则 \(k>0\) ,8 \(L: y=k(x+1)\) 
+\[(i) 由 \left\{\begin{array}{l}y=k(x+1) \\ \frac{x^{2}}{4}+\frac{y^{2}}{3}=1\end{array}\right., 得 \left(3+4 k^{2}\right) x^{2}+8 k^{2} x+4 k^{2}-12=0 \end{array}\right.\]
+… Q 在第三象限, P 在第一象限 
+\[\therefore x_{P}=\frac{2\left(-2 k^{2}+3 \sqrt{k^{2}+1}\right)}{3+4 k^{2}}, x_{Q}=\frac{2\left(-2 k^{2}-3 \sqrt{k^{2}+1}\right)}{3+4 k^{2}}\]
+由题知 R 与 P 关于原点对称, O购 \(\frac{k}{\sqrt{k^{2}+1}}\) R距 \(\frac{2 k}{\sqrt{k^{2}+1}}\) 
+\[\therefore \frac{S_{\triangle P Q R}}{S_{\triangle P F Q}}=\frac{2|P Q|}{|P F|}=3 \therefore \frac{|P Q|}{|P F|}=\frac{3}{2}, \therefore|P F|=2|F Q|,\]
+
+\[\therefore x_{P}+1=2\left(-1-x_{Q}\right)\]
+把 代入化简得 \(2 \sqrt{k^{2}+1}=3\) ,解得 \(k=\frac{\sqrt{5}}{2}\) L方程为 \(y=\frac{\sqrt{5}}{2}(x+1)\)
+ii)由(1)知 
+\[k_{Q R}=\frac{y_{R}-y_{Q}}{x_{R}-x_{Q}}=\frac{-y_{P}-y_{Q}}{-x_{P}-x_{Q}}=\frac{k\left(x_{P}+x_{Q}\right)+2 k}{x_{P}+x_{Q}}=k+\frac{2 k}{\frac{-8 k^{2}}{3+4 k^{2}}}=-\frac{3}{4 k}\]
+
+\[\therefore tan \angle P Q R=\left|\frac{k_{Q R}-k}{1+k \cdot k_{Q R}}\right|=\left|\frac{-\frac{3}{4 k}-k}{1-\frac{3}{4}}\right|=4 k+\frac{3}{k} \geq 4 \sqrt{3}\]
+当且仅当 \(4 k=\frac{3}{k}\) ,即 \(k=\frac{\sqrt{3}}{2}\) 时取等号 tan \(\angle P Q R\) 的最小值为 \(4\sqrt{3}\) .
+19.已知函数 \(f(x)\) 的定义域为,且当 \(x<0\) 时, \(f(x)=2^{x}\) .对于任意 \(x_{0} \in \mathbb{R}\) ,定义 
+\[集合 D\left(x_{0}\right)=\left\{d \in \mathbb{R} | f\left(x_{0}+d\right)>f\left(x_{0}\right)\right\}.\]
+
+(1)若当 \(x ≥0\) 时, \(f(x)=1-x\) ,求 \(D(-1)\)
+(2)若 \(f(x)\) 是奇函数, \(f(x_{1}) ≤f(x_{2})\) 且 \(_{1} x_{2} ≠0\) ,证明: \(D(x_{2}) \subseteq D(x_{1})\) :
+(3)设 \(f(x)\) 满足:①若 \(f(x_{1}) ≤f(x_{2}),\) 则 \(D(x_{2}) \subseteq D(x_{1})\) ;②当 \(0<x<1\) 时, \(f(x)<f(0)\)
+(ⅰ)证明: \(f(0) ≥1\) :
+(ⅱ)证明: \(f(x)\) 在区间 \((0,+\infty)\) 单调递增.
+【答案】(1) \(D(-1)={d | 0<d<\frac{3}{2}}\) (2)见解析
+(3)(ⅰ)见解析(ⅱ)见解析
+【解析】本题考查了集合与函数的新定义,考查了抽象函数. 函数的单调性,属于压轴难题,对于逻辑推理和抽象思维能力要求极高. 
+\[(1) D(-1)=\{d \in \mathbb{R} | f(-1+d)>f(-1)\}.\]
+
+\[由 f(-1+d)>f(-1) \Rightarrow f(-1+d)=\frac{1}{2}\]
+①当 ,即 时, \(f(-1+d)=2^{-1+d}>\frac{1}{2} \Rightarrow-1+d>-1 \Rightarrow d>0\) 此时 \(0<d<1\) 8 \(-1+d ≥0\) ,即 时, \(f(-1+d)=1-|-1+d|=2-d>\frac{1}{2} \Rightarrow d<\frac{3}{2}\) 此时 \(1 ≤d<\frac{3}{2}, 0<d<\frac{3}{2}\) .即集合 \(D(-1)={d | 0<d<\frac{3}{2}}\)
+(2): \(f(x)\) 为奇函数: \(x>0\) 时, \(f(x)=-f(-x)=-2^{-x}\) ,作出 \(f(x)\) 的大致图像如 图.
+![](https://aka.doubaocdn.com/s/NVVHaoYUCI)(i)若 \(x_{2}<0\) ,由 \(f(x_{1}) ≤f(x_{2}) \Rightarrow x_{1} ≤x_{2}\) ,此时 
+\[D(x_{1})=\left\{ d \in \mathbb{R} | f\left( x_{1}+d\right) >f\left( x_{1}\right) \right\}\]
+
+\[即 f\left(x_{1}+d\right)>2^{x_{1}}, \therefore x_{1}+d<0 \Rightarrow d<-x_{1}, 且 2^{x_{1}+d}>2^{x_{1}} \Rightarrow d>0\]
+
+
+\[\therefore 0<d<-x_{1} ,\]
+
+
+\[D ( x _ { 1 } ) = ( 0 , - x _ { 1 } )\]
+
+
+\[同理 D\left(x_{2}\right)=\left(0,-x_{2}\right)\]
+
+
+\[\because x_{1} \leq x_{2}, \therefore-x_{1} \geq-x_{2} \therefore D\left(x_{2}\right) \subseteq D\left(x_{1}\right)\]
+
+若1: \(x_{2}>0\) 同理得出.
+若 \(c_{1}>0\) \(x_{2}<0\) ,则此时
+
+\[D(x_{1})=\left\{ d \in \mathbb{R} | f\left(x_{1}+d\right)>f\left( x_{1}\right) \right\} \Rightarrow f\left( x_{1}+d\right)>-2^{-x_{1}}\]
+
+若1 \(+d>0\) ,即 \(1-2^{-x_{1}-d}>-2^{-x_{1}} \Rightarrow d>0\) 此时d>或d<-11
+
+\[由 D\left(x_{2}\right) \Rightarrow f\left(x_{2}+d\right)>f\left(x_{2}\right)=2^{x_{2}},\]
+
+
+\[\therefore x_{2}+d<0 \Rightarrow d<-x_{2} 且 2^{x_{2}+d}>2^{x_{2}} \Rightarrow 0<d<-x_{2}\]
+
+
+\[\therefore D\left(x_{2}\right)=\left(0,-x_{2}\right) \subseteq D\left(x_{1}\right)=\left(-\infty,-x_{1}\right) \cup(0,+\infty)\]
+
+
+\[综上: D\left(x_{2}\right) \subseteq D\left(x_{1}\right)\]
+
+(3)(i)若 \(f(0)<1\) ,则 \(\exists x_{0} \in(-2,0)\) \(f(x_{0})>f(0)\)
+
+\[D(x_{0})\subseteq D(0)\]
+
+
+\[D\left(\frac{x_{0}}{2}\right)>D\left(x_{0}\right) \therefore-\frac{x_{0}}{2} \in D\left(x_{0}\right)\]
+
+
+\[-\frac{x_{0}}{2} \in(0,1) 与 \forall x \in(0,1), f\left(x_{0}\right)<f(0) 矛盾\]
+
+
+\[\therefore f(0) \geq 1\]
+
+
+\[(ii) \exists x_{1} \in(0,1), f\left(x_{1}\right)>0\]
+
+
+\[则 \exists x_{2} \in(-\infty, 0) f\left(x_{2}\right)<f\left(x_{1}\right)<f(0)\]
+
+
+\[\therefore-x_{1} \in D\left(x_{1}\right) \subseteq D\left(x_{2}\right)\]
+
+… \(f(x_{2}-x_{1})>f(x_{2})\) 与 为增函数矛盾
+
+\[\therefore \forall x \in(0,1), f(x) \leq 0\]
+
+
+\[若 \exists x_{3} \in(0,+\infty), f\left(x_{3}\right)>0 则 x_{3} \in[1,+\infty)\]
+
+
+\[\exists x_{4}\in (-\infty ,0),f(x_{4})<f(x_{3})\]
+
+
+\[\therefore x_{3}-x_{4} \in D\left(x_{4}\right)\]
+
+
+\[x_{3}-x_{4}>1, 取 0<t<1 \leq x_{3}\]
+
+
+\[t-\left(x_{3}-x_{4}\right)=x_{4}+\left(t-x_{3}\right)<x_{4}<0\]
+
+\[0<f(t-(x_{3}-x_{4}))<f(x_{4})\]
+
+\[D(x_{4})\subseteq D\left(t-\left(x_{3}-x_{4}\right)\right)\]
+
+\[\therefore x_{3}-x_{4} \in D\left(t-\left(x_{5}-x_{4}\right)\right)\]
+
+\[\therefore f(t)>f\left(t-\left(x_{3}-x_{4}\right)\right)>0\]
+
+\[而 t \in(0,1), f(x) \leq 0 矛盾.\]
+
+\[\therefore \forall x \in(0,+\infty ),f(x)\leq 0\]
+
+\[\therefore 取 0<x_{5}<x_{6}\]
+
+\[\because f\left(x_{5}\right) \leq 0<f\left(-\left(x_{6}-x_{5}\right)\right)<f(0)\]
+
+\[\therefore x_{6}-x_{5} \in D\left(-\left(x_{6}-x_{5}\right)\right) \subseteq f\left(x_{5}\right)\]
+
+\[\therefore x_{6}-x_{5} \in f\left(x_{5}\right)\]
+
+\[f ( x _ { 6 } ) > f ( x _ { 5 } )\]
+ \(\therefore x \in(0,+\infty) f(x)\) 单增.

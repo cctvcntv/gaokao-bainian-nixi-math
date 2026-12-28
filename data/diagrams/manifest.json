@@ -1,0 +1,296 @@
+{
+  "kp-set": {
+    "title": "集合的概念与运算",
+    "caption": "两个圈重叠的部分就是 A∩B，两个圈合起来就是 A∪B",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-set.svg"
+  },
+  "kp-logic": {
+    "title": "充分条件与必要条件",
+    "caption": "小圈 P 在大圈 Q 里面：P 能推出 Q，Q 推不出 P",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-logic.svg"
+  },
+  "kp-ineq": {
+    "title": "基本不等式",
+    "caption": "两个正数：算术平均 (a+b)/2 永远不小于几何平均 √(ab)",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-ineq.svg"
+  },
+  "kp-quad-ineq": {
+    "title": "一元二次不等式",
+    "caption": "开口向上的抛物线：大于 0 取两边，小于 0 取中间",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-quad-ineq.svg"
+  },
+  "kp-func-concept": {
+    "title": "函数的概念",
+    "caption": "函数就像一台机器：放进一个 x，按规则加工，只出来一个 y",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-func-concept.svg"
+  },
+  "kp-func-props": {
+    "title": "函数的单调性与奇偶性",
+    "caption": "上坡是增、下坡是减；偶函数左右照镜子，奇函数绕原点转半圈",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-func-props.svg"
+  },
+  "kp-power": {
+    "title": "幂函数与对勾函数",
+    "caption": "幂函数先看第一象限；对勾函数 y = x + a/x 在 √a 处降到最低",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-power.svg"
+  },
+  "kp-exp-log": {
+    "title": "指数与对数：互为镜子",
+    "caption": "y = 2ˣ 和 y = log₂x 的图像关于直线 y = x 对称，像照镜子",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-exp-log.svg"
+  },
+  "kp-func-zero": {
+    "title": "函数零点 = 图像交点",
+    "caption": "零点不是“点”，是让函数等于 0 的那个 x；水平线来回扫，数交点就知道有几个解",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-func-zero.svg"
+  },
+  "kp-vector": {
+    "title": "平面向量：箭头会相加",
+    "caption": "向量既有大小又有方向；首尾相接，从起点指向终点就是和",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-vector.svg"
+  },
+  "kp-complex": {
+    "title": "复数：平面上的点",
+    "caption": "复数 z = a + bi 就是平面上的点 (a, b)；共轭 z̄ 是它关于 x 轴的对称点",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-complex.svg"
+  },
+  "kp-trig-def": {
+    "title": "三角函数：单位圆上找坐标",
+    "caption": "在半径是 1 的圆上，角 α 对应点 P：横坐标是 cos α，纵坐标是 sin α",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-trig-def.svg"
+  },
+  "kp-trig-graph": {
+    "title": "三角函数的图像与性质",
+    "caption": "y = A sin(ωx + φ)：A 管高低，ω 管胖瘦，φ 管左右平移",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-trig-graph.svg"
+  },
+  "kp-triangle": {
+    "title": "解三角形：正弦定理与余弦定理",
+    "caption": "知两角一边用正弦；知两边夹角或三边用余弦；面积别忘了 1/2·ab·sinC",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-triangle.svg"
+  },
+  "kp-solid-basic": {
+    "title": "空间几何体：表面积与体积",
+    "caption": "柱体是“底面积 × 高”，锥体是它的 1/3，球是 4/3·πr³",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-solid-basic.svg"
+  },
+  "kp-solid-par": {
+    "title": "线面平行：线线平行推线面平行",
+    "caption": "平面外一条线，只要和平面内一条线平行，它就平行于这个平面",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-solid-par.svg"
+  },
+  "kp-solid-perp": {
+    "title": "线面垂直：一根柱子立稳了",
+    "caption": "一条直线垂直于平面内两条相交直线，它就垂直于整个平面，也就垂直于面内所有直线",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-solid-perp.svg"
+  },
+  "kp-stats-basic": {
+    "title": "平均数与方差：谁更稳？",
+    "caption": "两组数据平均数一样，柱子忽高忽低的那个波动大、方差大，也就更不稳定",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-stats-basic.svg"
+  },
+  "kp-prob-basic": {
+    "title": "古典概型：数一数就出来的概率",
+    "caption": "掷两枚骰子一共 36 种等可能结果，点数和为 7 的有 6 种，所以概率是 6/36 = 1/6",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-prob-basic.svg"
+  },
+  "kp-line": {
+    "title": "直线的斜率：走一步，升多少",
+    "caption": "斜率 k 就是“每向右走 1 格，向上走几格”；k = Δy / Δx = tan α",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-line.svg"
+  },
+  "kp-circle": {
+    "title": "圆与弦：垂径定理 + 勾股",
+    "caption": "从圆心向弦作垂线，一半弦、距离、半径构成直角三角形，用完勾股定理就出来了",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-circle.svg"
+  },
+  "kp-space-vec": {
+    "title": "空间向量：给立体几何装上坐标",
+    "caption": "找到两两垂直的三条棱建系，写出点坐标，夹角和距离就变成算公式",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-space-vec.svg"
+  },
+  "kp-ellipse": {
+    "title": "椭圆：到两个焦点的距离之和不变",
+    "caption": "把一根绳子两端固定在两个焦点上，用笔绷紧画一圈就是椭圆：到两焦点距离之和永远是 2a",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-ellipse.svg"
+  },
+  "kp-hyperbola": {
+    "title": "双曲线：到两个焦点的距离之差不变",
+    "caption": "两支曲线像两把张开的弓：到两焦点的距离之差的绝对值等于 2a，渐近线是它越走越近的方向",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-hyperbola.svg"
+  },
+  "kp-parabola": {
+    "title": "抛物线：到焦点和准线一样远",
+    "caption": "抛物线上任意一点 P：到焦点的距离 = 到准线的距离，这就是它最核心的定义",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-parabola.svg"
+  },
+  "kp-conic-line": {
+    "title": "直线与圆锥曲线：联立 → 韦达",
+    "caption": "把直线代进椭圆得到一个一元二次方程；两根之和、两根之积就是弦长与面积的钥匙",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-conic-line.svg"
+  },
+  "kp-conic-fixed": {
+    "title": "定点定值：先猜后证",
+    "caption": "不管直线怎么转，都经过同一个点（定点）；或者某个乘积、斜率和永远不变（定值）",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-conic-fixed.svg"
+  },
+  "kp-conic-range": {
+    "title": "范围与最值：把目标变成一个变量的函数",
+    "caption": "动点在曲线上跑，要求距离/面积的最大最小值：把它写成只含一个变量的式子，再看它的高低",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-conic-range.svg"
+  },
+  "kp-arith": {
+    "title": "等差数列：每步都跨同样大的一步",
+    "caption": "相邻两项的差固定不变（公差 d）：aₙ = a₁ + (n−1)d，知道三个就能求另外两个",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-arith.svg"
+  },
+  "kp-geo": {
+    "title": "等比数列：每一步都乘同一个倍数",
+    "caption": "后一项 ÷ 前一项 = q（公比，固定倍数）：1 → 2 → 4 → 8，越滚越大（或越缩越小）",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-geo.svg"
+  },
+  "kp-seq-sum": {
+    "title": "数列求和：错位相减与裂项相消",
+    "caption": "错位相减：乘一个 q 把队列错开一格，再相减，中间全抵消；裂项：一项拆成两项，前后相消",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-seq-sum.svg"
+  },
+  "kp-seq-recur": {
+    "title": "递推数列：多米诺骨牌",
+    "caption": "知道前一项，按固定规则推出后一项；遇到陌生递推，就构造一个熟悉的等差或等比数列",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-seq-recur.svg"
+  },
+  "kp-deriv-basic": {
+    "title": "导数的几何意义：切线的斜率",
+    "caption": "函数图像上某一点切线的斜率，就是这一点的导数 f′(x₀)；也等于这一瞬间的变化快慢",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-deriv-basic.svg"
+  },
+  "kp-deriv-mono": {
+    "title": "导数判断单调：上坡与下坡",
+    "caption": "导数大于 0 是上坡（增），小于 0 是下坡（减）；从增变减的地方是极大值，从减变增的地方是极小值",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-deriv-mono.svg"
+  },
+  "kp-deriv-zero": {
+    "title": "参数与零点：水平线上下移动",
+    "caption": "把参数 k 看成一条水平线的高度：它和曲线有几个交点，方程就有几个解",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-deriv-zero.svg"
+  },
+  "kp-deriv-proof": {
+    "title": "导数证明不等式：切线是最好的“替身”",
+    "caption": "很多复杂不等式，都来自一条熟悉的切线：eˣ 的图像永远在直线 y = x + 1 的上方（只在 x = 0 处碰到）",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-deriv-proof.svg"
+  },
+  "kp-counting": {
+    "title": "计数原理：分步用乘法，分类用加法",
+    "caption": "完成一件事要经过几个步骤，每步有若干种选择，总数就把每步的选择数乘起来",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-counting.svg"
+  },
+  "kp-cond-prob": {
+    "title": "条件概率：在“已经发生”的圈子里看",
+    "caption": "条件概率就是在 A 已经发生的前提下，B 发生的概率；画一棵概率树，把路径上的概率相乘",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-cond-prob.svg"
+  },
+  "kp-dist": {
+    "title": "分布列与数学期望：概率的“重心”",
+    "caption": "把每个可能取值和它的概率列成表，就是分布列；期望 E(X) 是按概率加权的平均，相当于重心",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-dist.svg"
+  },
+  "kp-normal": {
+    "title": "正态分布：中间高、两边低、左右对称",
+    "caption": "钟形曲线以 μ 为中心左右对称；约 68% 的数据落在 μ±σ 内，约 95% 落在 μ±2σ 内",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-normal.svg"
+  },
+  "kp-new-def-seq": {
+    "title": "数列新定义：把定义逐条翻译成式子",
+    "caption": "别被新符号吓到：逐条翻译定义，第(1)问代入验证就能拿分，第(2)问构造，第(3)问反证",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-new-def-seq.svg"
+  },
+  "kp-new-def-set": {
+    "title": "集合新定义：用一把尺子量集合的宽度",
+    "caption": "Δ(X) 就是集合里最大元素减最小元素；交集为空时没有最大最小，Delta 也就不存在",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-new-def-set.svg"
+  },
+  "kp-innovation": {
+    "title": "创新压轴：分问拿分，别交白卷",
+    "caption": "第(1)问看懂定义就能拿；第(2)问从特殊到一般找规律；第(3)问量力而行，写出构造和结论也有分",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-innovation.svg"
+  },
+  "kp-app-model": {
+    "title": "数学建模：把生活翻译成数学",
+    "caption": "读题圈出变量 → 设字母写关系 → 用工具求解 → 回到实际检查单位和范围",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-app-model.svg"
+  },
+  "kp-math-culture": {
+    "title": "数学文化：古人的几何智慧",
+    "caption": "刘徽说：一个正方体可以切成 3 个阳马、6 个鳖臑；读古文先翻译成图形，再套体积公式",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-math-culture.svg"
+  },
+  "kp-methods": {
+    "title": "四大思想方法：解题的四把钥匙",
+    "caption": "遇到陌生题先问三句：能画图吗？要分类吗？能化成熟悉的吗？",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-methods.svg"
+  },
+  "kp-exam-strategy": {
+    "title": "北京卷应试策略：120 分钟怎么花",
+    "caption": "选填 45 分钟、前三道解答 35 分钟、压轴 30 分钟、检查 10 分钟；先易后难，遇阻先跳",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-exam-strategy.svg"
+  },
+  "kp-choice-hard": {
+    "title": "选填压轴：四招搞定“看不懂”的题",
+    "caption": "特值排除、数形结合、构造反例、先猜后证；多空题先拿第一空，别和一道题死磕",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-choice-hard.svg"
+  },
+  "kp-solution-standard": {
+    "title": "解答题规范：会写 = 多拿 3–5 分",
+    "caption": "解答题按步骤给分：写清条件、过程不跳步、最后写结论；建系前先证明垂直",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-solution-standard.svg"
+  }
+}

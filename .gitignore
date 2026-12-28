@@ -1,0 +1,21 @@
+# 运行期数据（不提交数据库、上传文件、日志与更新备份）
+node_modules/
+data/app.db*
+data/uploads/*
+!data/uploads/.gitkeep
+data/server*.log
+data/update-backups/
+data/update-state.json
+data/updates/*.zip
+
+# 本地工具/临时文件（授权工具只由作者本地保管，不上传公开仓库）
+apikey授权管理/
+.screenshots/
+.trae-html-share-packages/
+desktop.ini
+安装包/backup/
+
+# 证书与私钥
+*.pfx
+*.p12
+*.key

@@ -1,0 +1,369 @@
+{
+  "region": "guizhou",
+  "year": 2026,
+  "paper": "2026年普通高等学校招生全国统一考试（新高考Ⅱ卷）数学（贵州新高考卷）",
+  "sourceUrls": [
+    "http://59.110.7.117/upload/file/20260608/1780889599078003768.pdf"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "贵州 2026 新高考新课标Ⅱ卷；含答案与逐题解析。slot 按贵州卷得分位映射。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 19,
+    "got": 19
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "$(1-3i)^2=$",
+      "options": [
+        "$-8+6i$",
+        "$-8-6i$",
+        "$8+6i$",
+        "$8-6i$"
+      ],
+      "answer": "B",
+      "explanation": "按完全平方展开，注意 $i^2=-1$：$(1-3i)^2=1-6i+9i^2=1-6i-9=-8-6i$。故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-set"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "若 $A=\\{0,1,3,6,9\\}$，$B=\\{x\\mid \\sqrt{x}=x\\}$，则 $A\\cap B=$",
+      "options": [
+        "$\\{0,1\\}$",
+        "$\\{3,6\\}$",
+        "$\\{0,1,9\\}$",
+        "$\\{0,3,9\\}$"
+      ],
+      "answer": "A",
+      "explanation": "由 $\\sqrt{x}=x$ 得定义域 $x\\ge 0$；两边平方得 $x=x^2$，即 $x(x-1)=0$，故 $x=0$ 或 $x=1$。回代检验均满足原式，所以 $B=\\{0,1\\}$。从而 $A\\cap B=\\{0,1\\}$。故选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-vector"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "若 $|\\vec{a}+\\vec{b}|=1$，$|\\vec{a}-\\vec{b}|=\\sqrt{3}$，则 $\\vec{a}\\cdot\\vec{b}=$",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{3}$",
+        "$-\\frac{1}{3}$",
+        "$-\\frac{1}{2}$"
+      ],
+      "answer": "D",
+      "explanation": "由 $|\\vec{a}+\\vec{b}|^2-|\\vec{a}-\\vec{b}|^2=4\\vec{a}\\cdot\\vec{b}$，得 $4\\vec{a}\\cdot\\vec{b}=1-3=-2$，故 $\\vec{a}\\cdot\\vec{b}=-\\frac{1}{2}$。故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-hyperbola"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 过点 $(1,0)$ 和 $\\left(\\frac{\\sqrt{7}}{2},-3\\right)$，则 $C$ 的渐近线方程为",
+      "options": [
+        "$y=\\pm 3\\sqrt{2}x$",
+        "$y=\\pm 2\\sqrt{3}x$",
+        "$y=\\pm\\frac{\\sqrt{6}}{3}x$",
+        "$y=\\pm\\frac{\\sqrt{2}}{6}x$"
+      ],
+      "answer": "B",
+      "explanation": "点 $(1,0)$ 是双曲线的右顶点，代入得 $\\frac{1}{a^2}=1$，即 $a^2=1$。再代入 $\\left(\\frac{\\sqrt{7}}{2},-3\\right)$：$\\frac{7/4}{1}-\\frac{9}{b^2}=1$，得 $\\frac{9}{b^2}=\\frac{3}{4}$，故 $b^2=12$。渐近线为 $y=\\pm\\frac{b}{a}x=\\pm\\sqrt{12}x=\\pm 2\\sqrt{3}x$。故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-solid-basic"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "棱台上、下底面均为有一个内角 $60^\\circ$ 的菱形，上、下底面边长分别为 $2,3$，棱台高为 $\\sqrt{3}$，体积为",
+      "options": [
+        "$\\frac{19}{12}$",
+        "$\\frac{19}{6}$",
+        "$\\frac{19}{4}$",
+        "$\\frac{19}{2}$"
+      ],
+      "answer": "D",
+      "explanation": "内角 $60^\\circ$、边长 $s$ 的菱形面积为 $s^2\\sin 60^\\circ$，故上、下底面积 $S_1=2^2\\sin 60^\\circ=2\\sqrt{3}$，$S_2=3^2\\sin 60^\\circ=\\frac{9\\sqrt{3}}{2}$。由台体体积公式 $V=\\frac{h}{3}(S_1+S_2+\\sqrt{S_1S_2})$，其中 $\\sqrt{S_1S_2}=\\sqrt{2\\sqrt{3}\\cdot\\frac{9\\sqrt{3}}{2}}=\\sqrt{27}=3\\sqrt{3}$，于是 $V=\\frac{\\sqrt{3}}{3}\\left(2\\sqrt{3}+\\frac{9\\sqrt{3}}{2}+3\\sqrt{3}\\right)=\\frac{\\sqrt{3}}{3}\\cdot\\frac{19\\sqrt{3}}{2}=\\frac{19}{2}$。故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-counting"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "甲、乙、丙、丁等 $8$ 人分为 $2$ 组，每组 $4$ 人，甲、乙必须在一组，丙、丁不能在一组，排法有几种",
+      "options": [
+        "$10$",
+        "$12$",
+        "$16$",
+        "$24$"
+      ],
+      "answer": "C",
+      "explanation": "两组有区别。先定甲、乙所在组：在两个有别的组中二选一，$2$ 种。该组还差 $2$ 人，而丙、丁须分开，故二人中恰有一人与甲乙同组：从丙、丁中选 $1$ 人入此组，$2$ 种；再从其余 $4$ 人中选 $1$ 人补满该组，$4$ 种；剩下的人自动归位。共 $2\\times 2\\times 4=16$（种）。故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-trig-def",
+        "kp-trig-graph"
+      ],
+      "slot": "gz-single-hard",
+      "stem": "若 $\\alpha$ 为第二象限角，且 $3\\sin 2\\alpha\\cos\\alpha=8\\sin\\alpha\\cos 2\\alpha$，则 $\\frac{1+\\sin\\alpha}{2-\\cos\\alpha}=$",
+      "options": [
+        "$\\frac{3}{4}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{5}{12}$"
+      ],
+      "answer": "C",
+      "explanation": "$\\alpha$ 为第二象限角，$\\sin\\alpha\\ne 0$。代入 $\\sin 2\\alpha=2\\sin\\alpha\\cos\\alpha$、$\\cos 2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha$ 并约去 $\\sin\\alpha$：$6\\sin\\alpha\\cos^2\\alpha=8\\sin\\alpha(\\cos^2\\alpha-\\sin^2\\alpha)$，得 $\\cos^2\\alpha=4\\sin^2\\alpha$。结合 $\\sin^2\\alpha+\\cos^2\\alpha=1$ 得 $\\sin^2\\alpha=\\frac{1}{5}$。第二象限取 $\\sin\\alpha=\\frac{1}{\\sqrt{5}}$，$\\cos\\alpha=-\\frac{2}{\\sqrt{5}}$，于是 $\\frac{1+\\sin\\alpha}{2-\\cos\\alpha}=\\frac{1+\\frac{1}{\\sqrt{5}}}{2+\\frac{2}{\\sqrt{5}}}=\\frac{1+\\frac{1}{\\sqrt{5}}}{2\\left(1+\\frac{1}{\\sqrt{5}}\\right)}=\\frac{1}{2}$。故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-func-props"
+      ],
+      "slot": "gz-single-hard",
+      "stem": "若 $f(x)$ 为偶函数，且 $f(x)+f(x-2)=0$，且当 $x\\in\\left[\\frac{3}{2},3\\right]$ 时 $f(x)=x^{2}+ax+b$，则",
+      "options": [
+        "$a=-2,\\ b=-3$",
+        "$a=-2,\\ b=3$",
+        "$a=-4,\\ b=-3$",
+        "$a=-4,\\ b=3$"
+      ],
+      "answer": "D",
+      "explanation": "由 $f(x)+f(x-2)=0$ 得 $f(x+2)=-f(x)$，故 $f(x+4)=f(x)$，周期为 $4$。又 $f$ 为偶函数，结合周期得 $f(4-x)=f(x-4)=f(x)$，即图象关于直线 $x=2$ 对称。当 $x\\in\\left[\\frac{3}{2},\\frac{5}{2}\\right]$ 时，$x$ 与 $4-x$ 均在 $\\left[\\frac{3}{2},3\\right]$ 内，故 $(4-x)^{2}+a(4-x)+b=x^{2}+ax+b$ 恒成立，整理得 $(a+4)(2-x)=0$，所以 $a=-4$。再取 $x=1$，由 $f(1)+f(-1)=0$ 及偶性 $f(-1)=f(1)$ 得 $f(1)=0$；取 $x=3$ 得 $f(3)+f(1)=0$，故 $f(3)=0$，即 $9+3a+b=0$，代入 $a=-4$ 得 $b=3$。故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 9,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-circle"
+      ],
+      "slot": "gz-multi",
+      "stem": "已知 $\\odot O:x^{2}+y^{2}=1$，$\\odot A:x^{2}+y^{2}-6x-8y+k=0$，则",
+      "options": [
+        "圆心 $A$ 坐标为 $(-3,-4)$",
+        "$k=9$ 时，$\\odot A$ 与 $x$ 轴相切",
+        "$k=-11$ 时，$\\odot A$ 与 $\\odot O$ 相切",
+        "若 $\\odot O$ 与 $\\odot A$ 相交，两交点所在直线方程为 $6x+8y-k-2=0$"
+      ],
+      "answer": "BC",
+      "explanation": "配方得 $\\odot A:(x-3)^{2}+(y-4)^{2}=25-k$，圆心 $A(3,4)$，半径 $r=\\sqrt{25-k}$。A：圆心应为 $(3,4)$，故 A 错。B：$k=9$ 时 $r=\\sqrt{16}=4$，圆心到 $x$ 轴距离为 $|4|=4=r$，相切，B 对。C：$k=-11$ 时 $r=\\sqrt{36}=6$，$OA=\\sqrt{3^{2}+4^{2}}=5$，而 $r-1=5=OA$，两圆内切，C 对。D：两圆相交时，两圆方程相减得公共弦所在直线 $(x^{2}+y^{2}-1)-(x^{2}+y^{2}-6x-8y+k)=0$，即 $6x+8y-k-1=0$，与选项的 $-k-2$ 不符，D 错。故选 BC。",
+      "figureNote": ""
+    },
+    {
+      "no": 10,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-geo",
+        "kp-seq-sum"
+      ],
+      "slot": "gz-multi",
+      "stem": "等比数列 $\\{a_{n}\\}$ 公比 $q\\neq1$，$a_{1}>0$，$2a_{3}=a_{1}+a_{2}$，记前 $n$ 项和为 $S_{n}$，则",
+      "options": [
+        "$q=-\\frac{1}{2}$",
+        "$S_{n}>\\frac{2}{3}a_{1}$",
+        "$2S_{n+2}=S_{n+1}+S_{n}$",
+        "$\\sum_{k=1}^{n}S_{k}>\\frac{2n}{3}a_{1}$"
+      ],
+      "answer": "ACD",
+      "explanation": "由 $2a_{1}q^{2}=a_{1}+a_{1}q$ 且 $a_{1}>0$ 得 $2q^{2}-q-1=0$，即 $(2q+1)(q-1)=0$，又 $q\\neq1$，故 $q=-\\frac{1}{2}$，A 对。于是 $S_{n}=\\frac{a_{1}(1-q^{n})}{1-q}=\\frac{2}{3}a_{1}\\left[1-\\left(-\\frac{1}{2}\\right)^{n}\\right]$。B：取 $n=2$，$S_{2}=a_{1}+a_{2}=a_{1}-\\frac{1}{2}a_{1}=\\frac{1}{2}a_{1}<\\frac{2}{3}a_{1}$，B 错。C：$2S_{n+2}-S_{n+1}-S_{n}=a_{n+1}+2a_{n+2}=a_{n+1}(1+2q)=0$，C 对。D：记 $T_{n}=\\sum_{k=1}^{n}S_{k}=\\frac{2}{3}a_{1}\\left(n-\\sum_{k=1}^{n}q^{k}\\right)$，而 $\\sum_{k=1}^{n}q^{k}=\\frac{q(1-q^{n})}{1-q}=-\\frac{1}{3}\\left[1-\\left(-\\frac{1}{2}\\right)^{n}\\right]<0$，故 $T_{n}>\\frac{2}{3}a_{1}\\cdot n=\\frac{2n}{3}a_{1}$，D 对。故选 ACD。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-parabola",
+        "kp-conic-line"
+      ],
+      "slot": "gz-multi",
+      "stem": "$E:y^{2}=8x$，斜率为 $k(k>0)$ 的直线 $l$ 过点 $(-1,0)$，$\\triangle ABC$ 为等边三角形，$A$ 在 $y^{2}=8x$ 上，$B,C$ 在 $l$ 上，则",
+      "options": [
+        "抛物线准线方程为 $x=-2$",
+        "$l$ 与 $y^{2}=8x$ 无交点时 $k>\\sqrt{2}$",
+        "$l$ 与 $E$ 相交于唯一点 $B$，则抛物线焦点在直线 $AB$ 上",
+        "$k=2$ 时，$\\triangle ABC$ 面积最小值为 $\\frac{\\sqrt{3}}{15}$"
+      ],
+      "answer": "ABD",
+      "explanation": "A：$y^{2}=8x=4px$ 中 $p=2$，准线 $x=-2$，对。B：$l:y=k(x+1)$，代入得 $k^{2}x^{2}+(2k^{2}-8)x+k^{2}=0$，$\\Delta=(2k^{2}-8)^{2}-4k^{4}=32(2-k^{2})$，无交点 $\\Rightarrow k^{2}>2\\Leftrightarrow k>\\sqrt{2}$，对。C：$\\Delta=0$ 时 $k=\\sqrt{2}$，切点 $B(1,2\\sqrt{2})$，焦点 $F(2,0)$，$BF$ 斜率 $=-2\\sqrt{2}$；等边三角形要求 $AB$ 与底边 $l$ 成 $60^{\\circ}$，而 $BF$ 与 $l$ 的夹角满足 $\\tan\\theta=\\left|\\frac{-2\\sqrt{2}-\\sqrt{2}}{1+(-2\\sqrt{2})\\sqrt{2}}\\right|=\\sqrt{2}\\neq\\sqrt{3}=\\tan60^{\\circ}$，故焦点不在 $AB$ 上，错。D：$k=2$ 时 $l:2x-y+2=0$，等边三角形以 $BC$（在 $l$ 上）为底，面积只由顶点 $A$ 到 $l$ 的距离 $d$ 决定：$S=\\frac{d^{2}}{\\sqrt{3}}$。设 $A\\left(\\frac{t^{2}}{8},t\\right)$，$d=\\frac{\\left|\\frac{t^{2}}{4}-t+2\\right|}{\\sqrt{5}}=\\frac{\\frac{1}{4}(t-2)^{2}+1}{\\sqrt{5}}\\geq\\frac{1}{\\sqrt{5}}$，故 $S_{\\min}=\\frac{(1/\\sqrt{5})^{2}}{\\sqrt{3}}=\\frac{1}{5\\sqrt{3}}=\\frac{\\sqrt{3}}{15}$，对。故选 ABD。",
+      "figureNote": "抛物线 $y^{2}=8x$ 开口向右，直线 $l$ 过 $(-1,0)$ 且斜率为正，等边三角形 $ABC$ 的顶点 $A$ 在抛物线上，底边 $BC$ 在直线 $l$ 上。"
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-arith"
+      ],
+      "slot": "gz-fill-basic",
+      "stem": "等差数列 $a_{1}=-1$，$a_{4}=5$，则 $S_{6}=$______。",
+      "options": [],
+      "answer": "24",
+      "explanation": "由 $a_{4}=a_{1}+3d$ 得 $5=-1+3d$，$d=2$。故 $a_{6}=a_{1}+5d=9$，$S_{6}=\\frac{6(a_{1}+a_{6})}{2}=3(-1+9)=24$。",
+      "figureNote": ""
+    },
+    {
+      "no": 13,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-exp-log",
+        "kp-func-zero"
+      ],
+      "slot": "gz-fill-basic",
+      "stem": "函数 $f(x)=2^{x}+2^{2-x}-m$ 有两个零点，则 $m$ 的取值范围为______。",
+      "options": [],
+      "answer": "$(4,+\\infty)$",
+      "explanation": "令 $t=2^{x}>0$，则 $2^{2-x}=\\frac{4}{t}$，原方程等价于 $t+\\frac{4}{t}=m$。因 $t=2^{x}$ 与 $x$ 一一对应，$f$ 有两个零点 $\\Leftrightarrow$ 该式有两个正根。当 $t>0$ 时由均值不等式 $t+\\frac{4}{t}\\geq2\\sqrt{4}=4$，当且仅当 $t=2$ 取等；对勾函数在 $t=2$ 两侧各取一值，故 $m>4$ 时恰有两个正根。所以 $m\\in(4,+\\infty)$。",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-solid-basic",
+        "kp-solid-perp"
+      ],
+      "slot": "gz-fill-hard",
+      "stem": "球 $O$ 的体积为 $4\\sqrt{3}\\pi$，$A,B,C,D$ 四点均在球面上，$\\triangle ABC$ 为等边三角形，$DA=DB=DC=\\sqrt{3}$，则 $\\triangle ABC$ 的面积为______。",
+      "options": [],
+      "answer": "$\\frac{27\\sqrt{3}}{16}$",
+      "explanation": "由 $\\frac{4}{3}\\pi R^{3}=4\\sqrt{3}\\pi$ 得 $R^{3}=3\\sqrt{3}$，故 $R=\\sqrt{3}$。因为 $OA=OB=OC=OD=\\sqrt{3}$ 且 $DA=DB=DC=\\sqrt{3}$，所以 $A,B,C$ 同时在以 $O$ 为心、以 $D$ 为心、半径均为 $\\sqrt{3}$ 的两球面上，即 $A,B,C$ 位于两球的交圆上。两球半径相等，交圆圆心为 $OD$ 的中点 $M$，交圆半径 $r=\\sqrt{R^{2}-\\left(\\frac{OD}{2}\\right)^{2}}=\\sqrt{3-\\frac{3}{4}}=\\frac{3}{2}$。$\\triangle ABC$ 为等边三角形，其外接圆即此交圆，外接圆半径 $r=\\frac{3}{2}$，边长 $a=\\sqrt{3}r=\\frac{3\\sqrt{3}}{2}$，故 $S_{\\triangle ABC}=\\frac{\\sqrt{3}}{4}a^{2}=\\frac{\\sqrt{3}}{4}\\cdot\\frac{27}{4}=\\frac{27\\sqrt{3}}{16}$。",
+      "figureNote": "球 $O$ 内接等边三角形 $ABC$，点 $D$ 在球面上，$O,D$ 与 $\\triangle ABC$ 的外心 $M$ 共线，$M$ 为 $OD$ 中点。"
+    },
+    {
+      "no": 15,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-stats-basic",
+        "kp-dist"
+      ],
+      "slot": "gz-sol-15",
+      "stem": "某工厂抽取一批电子元件检测，记录首次出现故障的时间（天），得频率分布直方图（组距 $10$），各组 $\\frac{\\text{频率}}{\\text{组距}}$ 依次为 $0.005,0.010,0.020,0.025,0.015,0.015,0.010$（区间 $345\\sim415$）。\n(1) 求第一四分位数和中位数；\n(2) 记 $\\hat{p}$ 为首次故障时间小于 $365$ 的概率估计值。\n(i) 求 $\\hat{p}$；\n(ii) 工厂售出 $100$ 件，$X$ 为其中首次故障小于 $365$ 天的件数，$X\\sim B(100,\\hat{p})$，求 $E(X)$，$D(X)$。",
+      "options": [],
+      "answer": "(1) 第一四分位数为 $370$，中位数为 $381$；(2)(i) $\\hat{p}=0.15$；(ii) $E(X)=15$，$D(X)=12.75$",
+      "explanation": "(1) 各组频率 $=\\frac{\\text{频率}}{\\text{组距}}\\times10$，依次为 $0.05,0.10,0.20,0.25,0.15,0.15,0.10$，累积频率依次为 $0.05,0.15,0.35,0.60,0.75,0.90,1$。\n$0.25$ 落在 $[365,375)$（累积频率由 $0.15$ 到 $0.35$），故 $Q_{1}=365+\\frac{0.25-0.15}{0.020}=365+5=370$。\n$0.50$ 落在 $[375,385)$（累积频率由 $0.35$ 到 $0.60$），故中位数 $M=375+\\frac{0.50-0.35}{0.025}=375+6=381$。\n(2)(i) 首次故障时间小于 $365$ 对应前两组，$\\hat{p}=0.05+0.10=0.15$。\n(ii) 由 $X\\sim B(100,0.15)$，得 $E(X)=100\\times0.15=15$，$D(X)=100\\times0.15\\times0.85=12.75$。",
+      "figureNote": "频率分布直方图：横轴为首次故障时间（天），组距 $10$，区间 $345\\sim415$；纵轴为频率/组距，各组高度依次为 $0.005,0.010,0.020,0.025,0.015,0.015,0.010$。"
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-solid-perp",
+        "kp-space-vec"
+      ],
+      "slot": "gz-sol-16",
+      "stem": "如图，三棱锥 $A-BCD$ 中，$E\\in BD$，$AE\\perp BC$，$AE\\perp CE$，$CD\\perp AD$。\n(1) 求证：$CD\\perp AB$；\n(2) 若 $DE=2$，$BE=1$，$AE=\\sqrt{2}$，$CD=2\\sqrt{3}$，求 $AD$ 与平面 $ABC$ 所成角的正弦值。",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) $\\frac{\\sqrt{6}}{3}$",
+      "explanation": "(1) 因为 $BC,CE\\subset$ 平面 $BCD$ 且 $BC\\cap CE=C$，又 $AE\\perp BC$，$AE\\perp CE$，所以 $AE\\perp$ 平面 $BCD$，从而 $AE\\perp CD$。又 $CD\\perp AD$，而 $AE,AD\\subset$ 平面 $ADE$ 且 $AE\\cap AD=A$，所以 $CD\\perp$ 平面 $ADE$。因 $E\\in BD$，故 $B$ 也在平面 $ADE$ 内，于是 $AB\\subset$ 平面 $ADE$，故 $CD\\perp AB$。\n(2) 由(1)知 $AE\\perp$ 平面 $BCD$，故 $AE\\perp DE$，$AE\\perp CE$。于是 $AD=\\sqrt{AE^{2}+DE^{2}}=\\sqrt{6}$，$AC=\\sqrt{AD^{2}+CD^{2}}=3\\sqrt{2}$，$CE=\\sqrt{AC^{2}-AE^{2}}=4$。又 $CE^{2}=DE^{2}+CD^{2}$（$16=4+12$），故 $DE\\perp CD$。\n以 $E$ 为原点，$ED$ 所在直线为 $x$ 轴、过 $D$ 平行于 $CD$ 的方向为 $y$ 轴、$EA$ 为 $z$ 轴建系，则 $E(0,0,0)$，$D(2,0,0)$，$B(-1,0,0)$，$A(0,0,\\sqrt{2})$，$C(2,2\\sqrt{3},0)$。$\\overrightarrow{AB}=(-1,0,-\\sqrt{2})$，$\\overrightarrow{AC}=(2,2\\sqrt{3},-\\sqrt{2})$，$\\overrightarrow{AD}=(2,0,-\\sqrt{2})$。设平面 $ABC$ 的法向量 $\\vec{n}=(x,y,z)$，由 $\\vec{n}\\cdot\\overrightarrow{AB}=0$，$\\vec{n}\\cdot\\overrightarrow{AC}=0$ 取 $\\vec{n}=(2\\sqrt{6},-3\\sqrt{2},-2\\sqrt{3})$。则 $|\\overrightarrow{AD}\\cdot\\vec{n}|=6\\sqrt{6}$，$|\\overrightarrow{AD}|=\\sqrt{6}$，$|\\vec{n}|=3\\sqrt{6}$，故 $\\sin\\varphi=\\frac{|\\overrightarrow{AD}\\cdot\\vec{n}|}{|\\overrightarrow{AD}||\\vec{n}|}=\\frac{6\\sqrt{6}}{\\sqrt{6}\\cdot3\\sqrt{6}}=\\frac{\\sqrt{6}}{3}$。",
+      "figureNote": "三棱锥 $A-BCD$，点 $E$ 在棱 $BD$ 上，$AE$ 垂直于底面 $BCD$，$CD\\perp AD$，$CD\\perp BD$。"
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-triangle",
+        "kp-trig-graph"
+      ],
+      "slot": "gz-sol-17",
+      "stem": "$\\triangle ABC$ 中，$\\cos B=\\frac{3}{4}$，$\\cos^{2}(A+C)+\\sin A\\sin C=1$。\n(1) 求证：$\\triangle ABC$ 为钝角三角形；\n(2) 若 $\\triangle ABC$ 面积为 $\\frac{\\sqrt{7}}{4}$，求 $\\triangle ABC$ 的周长。",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) $3+\\sqrt{2}$",
+      "explanation": "(1) 因 $A+C=\\pi-B$，故 $\\cos(A+C)=-\\cos B=-\\frac{3}{4}$，$\\cos^{2}(A+C)=\\frac{9}{16}$。由条件得 $\\sin A\\sin C=1-\\frac{9}{16}=\\frac{7}{16}$。又 $\\cos(A+C)=\\cos A\\cos C-\\sin A\\sin C=-\\frac{3}{4}$，所以 $\\cos A\\cos C=-\\frac{3}{4}+\\frac{7}{16}=-\\frac{5}{16}<0$。故 $\\cos A,\\cos C$ 异号，即 $A,C$ 中恰有一个为钝角，$\\triangle ABC$ 为钝角三角形。\n(2) $\\sin B=\\sqrt{1-\\frac{9}{16}}=\\frac{\\sqrt{7}}{4}$。由 $S=\\frac{1}{2}ac\\sin B=\\frac{\\sqrt{7}}{4}$ 得 $ac=2$。由(1) $\\sin A\\sin C=\\frac{7}{16}=\\sin^{2}B$，由正弦定理得 $ac=b^{2}$。代入余弦定理 $b^{2}=a^{2}+c^{2}-2ac\\cos B$，并用 $b^{2}=ac$，得 $ac=a^{2}+c^{2}-\\frac{3}{2}ac$，即 $2a^{2}-5ac+2c^{2}=0$，$(2a-c)(a-2c)=0$，故 $c=2a$ 或 $a=2c$。又 $ac=2$，得 $b^{2}=ac=2$，$b=\\sqrt{2}$；配合 $a=2c$（或 $c=2a$）解得 $\\{a,c\\}=\\{1,2\\}$，$a+c=3$。故周长为 $a+b+c=3+\\sqrt{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 17,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-ellipse",
+        "kp-conic-fixed"
+      ],
+      "slot": "gz-sol-18",
+      "stem": "已知椭圆 $E:\\frac{x^{2}}{a^{2}}+y^{2}=1(a>1)$，过椭圆焦点作垂直于 $x$ 轴的直线，截椭圆所得弦长为 $\\sqrt{2}$。\n(1) 求椭圆 $E$ 的离心率；\n(2) 设点 $A(x_{0},y_{0})$ 在 $E$ 上且 $y_{0}\\neq0$，过 $A$ 作 $y$ 轴的垂线，垂足为 $B$；点 $M(t,0)(t>0)$，连接 $BM$、$AO$ 交于点 $P$，$P$ 的轨迹记为 $M$。\n(i) 求轨迹 $M$ 的方程；\n(ii) 当 $t$ 取何值时，轨迹 $M$ 存在对称中心？将该曲线平移得 $M'$ 使原点 $O$ 为 $M'$ 的对称中心，判断 $M'$ 是什么曲线。",
+      "options": [],
+      "answer": "(1) $e=\\frac{\\sqrt{2}}{2}$；(2)(i) $\\frac{x^{2}}{2}+y^{2}=\\left(1-\\frac{x}{t}\\right)^{2}(y\\neq0)$；(ii) $t\\neq\\sqrt{2}$ 时存在对称中心；$0<t<\\sqrt{2}$ 时 $M'$ 为双曲线，$t>\\sqrt{2}$ 时 $M'$ 为椭圆",
+      "explanation": "(1) 此椭圆 $b=1$。过焦点垂直于 $x$ 轴的弦即通径，长 $\\frac{2b^{2}}{a}=\\frac{2}{a}=\\sqrt{2}$，得 $a=\\sqrt{2}$，$c=\\sqrt{a^{2}-1}=1$，故 $e=\\frac{c}{a}=\\frac{\\sqrt{2}}{2}$。\n(2)(i) 由(1) $E:\\frac{x^{2}}{2}+y^{2}=1$。$B(0,y_{0})$，直线 $BM$ 的截距式为 $\\frac{x}{t}+\\frac{y}{y_{0}}=1$；直线 $AO$ 上的点满足 $\\frac{x}{x_{0}}=\\frac{y}{y_{0}}$。设 $P(x,y)$，由 $P$ 在 $AO$ 上记 $\\lambda=\\frac{x}{x_{0}}=\\frac{y}{y_{0}}$，代入 $BM$ 截距式得 $\\lambda=1-\\frac{x}{t}$，于是 $x_{0}=\\frac{x}{\\lambda}$，$y_{0}=\\frac{y}{\\lambda}$，$\\lambda=1-\\frac{x}{t}$。将 $A(x_{0},y_{0})$ 代入 $\\frac{x_{0}^{2}}{2}+y_{0}^{2}=1$，即 $\\frac{x^{2}}{2}+y^{2}=\\lambda^{2}$，得轨迹方程 $\\frac{x^{2}}{2}+y^{2}=\\left(1-\\frac{x}{t}\\right)^{2}(y\\neq0)$。\n(ii) 展开得 $\\left(\\frac{1}{2}-\\frac{1}{t^{2}}\\right)x^{2}+y^{2}+\\frac{2x}{t}-1=0$。当 $t=\\sqrt{2}$ 时 $x^{2}$ 系数为 $0$，方程化为 $y^{2}+\\sqrt{2}x-1=0$，为抛物线，无对称中心。当 $t\\neq\\sqrt{2}$ 时，曲线有对称中心 $C\\left(\\frac{2t}{2-t^{2}},0\\right)$。令 $X=x-\\frac{2t}{2-t^{2}}$，$Y=y$，平移后 $M'$ 满足 $\\left(\\frac{1}{2}-\\frac{1}{t^{2}}\\right)X^{2}+Y^{2}=\\frac{t^{2}}{t^{2}-2}$。若 $0<t<\\sqrt{2}$，则 $\\frac{1}{2}-\\frac{1}{t^{2}}<0$ 且右端 $<0$，整理为 $\\frac{(2-t^{2})^{2}}{2t^{4}}X^{2}-\\frac{2-t^{2}}{t^{2}}Y^{2}=1$，$M'$ 为双曲线；若 $t>\\sqrt{2}$，两项系数与右端同号，整理为 $\\frac{(t^{2}-2)^{2}}{2t^{4}}X^{2}+\\frac{t^{2}-2}{t^{2}}Y^{2}=1$，$M'$ 为椭圆。综上：$e=\\frac{\\sqrt{2}}{2}$；$M:\\frac{x^{2}}{2}+y^{2}=\\left(1-\\frac{x}{t}\\right)^{2}(y\\neq0)$；$t\\neq\\sqrt{2}$ 时有对称中心，$0<t<\\sqrt{2}$ 平移得双曲线，$t>\\sqrt{2}$ 平移得椭圆。",
+      "figureNote": "椭圆 $E$ 上取点 $A$，过 $A$ 作 $y$ 轴垂线得垂足 $B$，$M(t,0)$ 在 $x$ 轴正半轴，直线 $BM$ 与 $AO$ 交于点 $P$。"
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 17,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-deriv-mono",
+        "kp-deriv-proof"
+      ],
+      "slot": "gz-sol-19",
+      "stem": "已知 $f(x)=xe^{x}-3x+1$。\n(1) 当 $x>0$ 时，$f(x+m)-f(x)>m$ 对 $\\forall x>0$ 恒成立，求 $m$ 的取值范围；\n(2) 当 $x>0$ 时，$f(x+k)+f(k-x)>2f(k)$ 对 $\\forall x>0$ 恒成立，求 $k$ 的最小值。",
+      "options": [],
+      "answer": "(1) $m\\in[\\ln4,+\\infty)$；(2) $k$ 的最小值为 $-2$",
+      "explanation": "(1) 将不等式改写为 $f(x+m)-(x+m)>f(x)-x$。令 $g(x)=f(x)-x=xe^{x}-4x+1$，则原条件等价于 $g(x+m)>g(x)$ 对 $\\forall x>0$ 成立。$g'(x)=(x+1)e^{x}-4$，其导数 $(x+2)e^{x}>0$，故 $g'$ 在 $(0,+\\infty)$ 上单调递增。若 $m\\leq0$，当 $x$ 充分大时 $g(x+m)\\leq g(x)$，不合（$m=0$ 给等号也不合“$>$”）；故 $m>0$。此时 $(g(x+m)-g(x))'=g'(x+m)-g'(x)>0$，故 $g(x+m)-g(x)>g(m)-g(0)=m(e^{m}-4)$。要对 $\\forall x>0$ 成立只需 $m(e^{m}-4)\\geq0$，即 $m\\geq\\ln4$。所以 $m\\in[\\ln4,+\\infty)$。\n(2) 令 $D(x)=f(k+x)+f(k-x)-2f(k)$，则 $D(0)=0$，$D'(0)=0$，且 $D''(x)=f''(k+x)+f''(k-x)$，$f''(x)=(x+2)e^{x}$。必要性：$x\\to0^{+}$ 时 $D(x)\\approx\\frac{D''(0)}{2}x^{2}$，要恒正必须 $D''(0)\\geq0$，即 $2f''(k)=2(k+2)e^{k}\\geq0$，得 $k\\geq-2$。充分性（验证 $k=-2$）：此时 $D'(x)=f'(x-2)-f'(-x-2)=e^{-2}[(x-1)e^{x}+(x+1)e^{-x}]$。记 $v(x)=(x-1)e^{x}+(x+1)e^{-x}$，则 $v(0)=0$，$v'(x)=x(e^{x}-e^{-x})>0(x>0)$，故 $v(x)>0$，$D'(x)>0$，$D(x)>D(0)=0$ 恒成立。又对 $k>-2$，由 $D''(0)=2(k+2)e^{k}>0$ 知近 $0$ 处更“凸”，同样恒正。因此条件成立等价于 $k\\geq-2$，故 $k$ 的最小值为 $-2$。",
+      "figureNote": ""
+    }
+  ]
+}

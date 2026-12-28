@@ -1,0 +1,345 @@
+{
+  "region": "shanghai",
+  "year": 2024,
+  "paper": "2024年普通高等学校招生全国统一考试（上海卷）数学",
+  "sourceUrls": [
+    "https://www.bjxhbt.com/m/3a782d7aac49477abb2c1c3401e9453e_20240606111435.pdf"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "上海卷 2024：填空 12（1–6 题×4 分、7–12 题×5 分=54）+ 单选 4（13–14×4、15–16×5=18）+ 解答 5（14/14/14/18/18=78），共 150 分；含解析。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 21,
+    "got": 21
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-set"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "设全集 $U=\\{1,2,3,4,5\\}$，集合 $A=\\{2,4\\}$，求 $\\overline{A}=$ ______。",
+      "answer": "$\\{1,3,5\\}$",
+      "explanation": "由补集定义，$\\overline{A}$ 是 $U$ 中不属于 $A$ 的元素组成的集合，故 $\\overline{A}=\\{1,3,5\\}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-func-concept"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "已知 $f(x)=\\begin{cases}\\sqrt{x},&x>0\\\\1,&x\\leq 0\\end{cases}$，则 $f(3)=$ ______。",
+      "answer": "$\\sqrt{3}$",
+      "explanation": "因为 $3>0$，代入第一段解析式得 $f(3)=\\sqrt{3}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-quad-ineq"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "不等式 $x^{2}-2x-3<0$ 的解集为 ______。",
+      "answer": "$(-1,3)$",
+      "explanation": "因式分解得 $(x-3)(x+1)<0$，解得 $-1<x<3$，故解集为 $(-1,3)$。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-func-props"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "已知 $F(x)=x^{3}+a$，$x\\in\\mathbb{R}$，且 $F(x)$ 是奇函数，则 $a=$ ______。",
+      "answer": "$0$",
+      "explanation": "奇函数满足 $F(0)=0$，而 $F(0)=0^{3}+a=a$，故 $a=0$。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-vector"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "已知 $k\\in\\mathbb{R}$，$\\vec{a}=(2,5)$，$\\vec{b}=(6,k)$，且 $\\vec{a}\\parallel\\vec{b}$，则 $k$ 的值为 ______。",
+      "answer": "$15$",
+      "explanation": "两向量平行则对应坐标成比例：$2k=5\\times 6$，解得 $k=15$。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-counting"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "在 $(x+1)^{n}$ 的二项展开式中，若各项系数和为 $32$，则 $x^{2}$ 项的系数为 ______。",
+      "answer": "$10$",
+      "explanation": "令 $x=1$，各项系数和为 $(1+1)^{n}=2^{n}=32$，得 $n=5$。通项 $T_{r+1}=\\mathrm{C}_{5}^{r}x^{5-r}$，令 $5-r=2$ 得 $r=3$，故 $x^{2}$ 项系数为 $\\mathrm{C}_{5}^{3}=10$。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-parabola"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "已知抛物线 $y^{2}=4x$ 上有一点 $P$ 到准线的距离为 $9$，那么 $P$ 到 $x$ 轴的距离为 ______。",
+      "answer": "$4\\sqrt{2}$",
+      "explanation": "抛物线 $y^{2}=4x$ 的准线为 $x=-1$。设 $P(x_{0},y_{0})$，由到准线距离为 $9$ 得 $x_{0}+1=9$，即 $x_{0}=8$。代入 $y_{0}^{2}=4\\times 8=32$，得 $y_{0}=\\pm 4\\sqrt{2}$，故 $P$ 到 $x$ 轴的距离为 $|y_{0}|=4\\sqrt{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 8,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-cond-prob"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "某校举办科学竞技比赛，有 A、B、C 3 种题库，A 题库有 5000 道题，B 题库有 4000 道题，C 题库有 3000 道题。小申已完成所有题，他 A 题库的正确率是 0.92，B 题库的正确率是 0.86，C 题库的正确率是 0.72。现他从所有的题中随机选一题，正确率是 ___。",
+      "answer": "$\\frac{17}{20}$",
+      "explanation": "总题数为 $5000+4000+3000=12000$，故 A、B、C 题库占比分别为 $\\frac{5}{12}$、$\\frac{1}{3}$、$\\frac{1}{4}$。由全概率公式，随机选一题的正确率为\n$$P=\\frac{5}{12}\\times0.92+\\frac{1}{3}\\times0.86+\\frac{1}{4}\\times0.72=\\frac{23}{60}+\\frac{43}{150}+\\frac{9}{50}=\\frac{17}{20}.$$",
+      "figureNote": ""
+    },
+    {
+      "no": 9,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "已知虚数 $z$，其实部为 $1$，且 $z+\\frac{2}{z}=m\\ (m\\in\\mathbb{R})$，则实数 $m$ 为 ___。",
+      "answer": "$2$",
+      "explanation": "设 $z=1+bi\\ (b\\neq0)$，则\n$$z+\\frac{2}{z}=1+bi+\\frac{2(1-bi)}{1+b^2}=1+\\frac{2}{1+b^2}+\\left(b-\\frac{2b}{1+b^2}\\right)i.$$\n因为 $m\\in\\mathbb{R}$，所以虚部为 $0$：$b-\\frac{2b}{1+b^2}=0$，即 $b\\left(1-\\frac{2}{1+b^2}\\right)=0$。由 $b\\neq0$ 得 $1+b^2=2$，$b=\\pm1$。于是 $m=1+\\frac{2}{1+b^2}=1+1=2$。",
+      "figureNote": ""
+    },
+    {
+      "no": 10,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-counting"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "设集合 $A$ 中的元素皆为无重复数字的三位正整数且元素中任意两者之积皆为偶数，求集合中元素个数的最大值 ___。",
+      "answer": "$329$",
+      "explanation": "任意两者之积为偶数，说明集合中至多有一个奇数，其余元素全为偶数。先数无重复数字的三位偶数：\n（1）个位为 $0$：百位、十位从 $1\\sim9$ 中选两个排列，有 $A_9^2=72$ 个；\n（2）个位不为 $0$：个位从 $2,4,6,8$ 中选 $1$ 个（$4$ 种），百位从 $1\\sim9$ 中除去个位数字选 $1$ 个（$8$ 种），十位从剩余 $8$ 个数字（含 $0$）中选 $1$ 个（$8$ 种），共 $4\\times8\\times8=256$ 个。\n故三位偶数共 $72+256=328$ 个，再加上至多 $1$ 个奇数，集合元素个数最大值为 $328+1=329$。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-triangle"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "已知 $A$ 在 $O$ 正东方向，$B$ 在 $O$ 的正北方向，$O$ 到 $A$、$B$ 距离相等，$\\angle BTO=16.5^{\\circ}$，$\\angle ATO=37^{\\circ}$，则 $\\angle BOT=$ ___。（精确到 $0.1$ 度）",
+      "answer": "$7.8^{\\circ}$",
+      "explanation": "设 $OA=OB=a$，$BT=b$，$AT=c$，则 $AB=\\sqrt{2}a$，且 $\\angle AOB=90^{\\circ}$。\n在 $\\triangle ABT$ 中，$\\angle ATB=16.5^{\\circ}+37^{\\circ}=53.5^{\\circ}$，由余弦定理\n$$2a^2=b^2+c^2-2bc\\cos53.5^{\\circ}.\\quad\\text{①}$$\n在 $\\triangle OBT$ 中，由正弦定理 $\\frac{a}{\\sin16.5^{\\circ}}=\\frac{b}{\\sin\\angle BOT}$；在 $\\triangle OAT$ 中，$\\frac{a}{\\sin37^{\\circ}}=\\frac{c}{\\sin(90^{\\circ}-\\angle BOT)}=\\frac{c}{\\cos\\angle BOT}$。\n记 $\\theta=\\angle BOT$，则 $b=\\frac{a\\sin\\theta}{\\sin16.5^{\\circ}}$，$c=\\frac{a\\cos\\theta}{\\sin37^{\\circ}}$，代入①并约去 $a^2$，解得 $\\theta\\approx7.8^{\\circ}$。",
+      "figureNote": "图中 O 为原点，A 在 O 正东方向，B 在 O 正北方向，OA=OB；点 T 位于第一象限内，连接 TB、TA、TO，标注 ∠BTO=16.5°，∠ATO=37°。"
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-geo",
+        "kp-new-def-set"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "等比数列 $\\{a_n\\}$ 首项 $a_1>0$，$q>1$，记 $I_n=\\{x-y\\mid x,y\\in[a_1,a_2]\\cup[a_n,a_{n+1}]\\}$，若对任意正整数 $n$，$I_n$ 是闭区间，则 $q$ 的范围是 ___。",
+      "answer": "$[2,+\\infty)$",
+      "explanation": "由 $a_1>0$，$q>1$ 知 $a_1<a_2<\\cdots<a_n<a_{n+1}$。$x,y$ 同在 $[a_1,a_2]$ 时 $x-y\\in[-(a_2-a_1),a_2-a_1]$；同在 $[a_n,a_{n+1}]$ 时 $x-y\\in[-(a_{n+1}-a_n),a_{n+1}-a_n]$；分处两区间时 $x-y\\in[a_n-a_2,\\ a_{n+1}-a_1]$。\n要使 $I_n$ 为闭区间，需各段首尾相接，即 $a_n-a_2\\le a_{n+1}-a_n$ 对任意 $n$ 恒成立（$n=1$ 时自动成立）。\n由 $a_n=a_1q^{n-1}$，得 $a_1q^{n-1}-a_1q\\le a_1q^n-a_1q^{n-1}$，化简为 $q^{n-1}(q-2)+q\\ge0$。\n当 $q\\ge2$ 时该式恒成立；当 $1<q<2$ 时，取 $n$ 充分大，$q^{n-1}(q-2)+q<0$，不成立。故 $q\\in[2,+\\infty)$。",
+      "figureNote": ""
+    },
+    {
+      "no": 13,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-stats-basic"
+      ],
+      "slot": "sh-choice-easy",
+      "stem": "已知气候温度和海水表层温度相关，且相关系数为正数，对此描述正确的是（ ）",
+      "options": [
+        "气候温度高，海水表层温度就高",
+        "气候温度高，海水表层温度就低",
+        "随着气候温度由低到高，海水表层温度呈上升趋势",
+        "随着气候温度由低到高，海水表层温度呈下降趋势"
+      ],
+      "answer": "C",
+      "explanation": "成对数据的相关分析中，相关系数为正数表示正相关：当 $x$ 由小变大时，$y$ 具有由小变大的变化趋势。但相关关系不等于确定的函数关系，不能说“气候温度高，海水表层温度就高”，故 A、B、D 错误，选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "sh-choice-easy",
+      "stem": "下列函数 $f(x)$ 的最小正周期是 $2\\pi$ 的是（ ）",
+      "options": [
+        "$y=\\sin x+\\cos x$",
+        "$y=\\sin x\\cos x$",
+        "$y=\\sin^{2}x+\\cos^{2}x$",
+        "$y=\\sin^{2}x-\\cos^{2}x$"
+      ],
+      "answer": "A",
+      "explanation": "A：$\\sin x+\\cos x=\\sqrt2\\sin\\left(x+\\frac{\\pi}{4}\\right)$，$T=2\\pi$，符合；\nB：$\\sin x\\cos x=\\frac12\\sin2x$，$T=\\pi$，不符合；\nC：$\\sin^2x+\\cos^2x=1$ 为常值函数，无最小正周期，不符合；\nD：$\\sin^2x-\\cos^2x=-\\cos2x$，$T=\\pi$，不符合。故选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 15,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-vector",
+        "kp-logic"
+      ],
+      "slot": "sh-choice-hard",
+      "stem": "定义一个集合 $\\Omega$，集合元素是空间内的点集，任取 $P_1,P_2,P_3\\in\\Omega$，存在不全为 $0$ 的实数 $\\lambda_1,\\lambda_2,\\lambda_3$，使得 $\\lambda_1\\overrightarrow{OP_1}+\\lambda_2\\overrightarrow{OP_2}+\\lambda_3\\overrightarrow{OP_3}=\\overrightarrow{0}$。已知 $(1,0,0)\\in\\Omega$，则 $(0,0,1)\\notin\\Omega$ 的充分条件是（　　）",
+      "options": [
+        "$(0,0,0)$",
+        "$(-1,0,0)$",
+        "$(0,1,0)$",
+        "$(0,0,-1)$"
+      ],
+      "answer": "C",
+      "explanation": "条件等价于：$\\Omega$ 中任取三点对应的位置向量都线性相关，即不能构成三维空间的一组基。\n\nA：若 $(0,0,0)\\in\\Omega$，取 $(1,0,0),(0,0,0),(0,0,1)$，三者线性相关，条件满足，不能推出 $(0,0,1)\\notin\\Omega$，错误；\nB：若 $(-1,0,0)\\in\\Omega$，取 $(1,0,0),(-1,0,0),(0,0,1)$，三者共面（线性相关），条件满足，不能推出 $(0,0,1)\\notin\\Omega$，错误；\nC：若 $(0,1,0)\\in\\Omega$，则 $(1,0,0),(0,1,0),(0,0,1)$ 线性无关，若 $(0,0,1)\\in\\Omega$ 就与条件矛盾，故必有 $(0,0,1)\\notin\\Omega$，正确；\nD：若 $(0,0,-1)\\in\\Omega$，取 $(1,0,0),(0,0,-1),(0,0,1)$，三者线性相关，条件满足，不能推出 $(0,0,1)\\notin\\Omega$，错误。\n\n故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 16,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-func-zero",
+        "kp-new-def-set"
+      ],
+      "slot": "sh-choice-hard",
+      "stem": "定义集合 $M=\\{x_0\\mid x_0\\in\\mathbb{R},\\ x\\in(-\\infty,x_0),\\ f(x)<f(x_0)\\}$，在使得 $M=[-1,1]$ 的所有 $f(x)$ 中，下列成立的是（　　）",
+      "options": [
+        "$f(x)$ 是偶函数",
+        "$f(x)$ 在 $x=2$ 处取最大值",
+        "$f(x)$ 严格增",
+        "$f(x)$ 在 $x=-1$ 处取到极小值"
+      ],
+      "answer": "B",
+      "explanation": "$x_0\\in M$ 表示 $f(x_0)$ 严格大于其左侧所有函数值，即 $x_0$ 是“左侧严格最大值点”。\n\nA：若 $f$ 为偶函数，取 $x_0=1\\in[-1,1]$，则对任意 $x<1$ 有 $f(x)<f(1)$，特别地 $f(-1)<f(1)$，与 $f(-1)=f(1)$ 矛盾，错误；\nB：构造 $f(x)=\\begin{cases}-2,&x<-1\\\\x,&-1\\le x\\le 1\\\\1,&x>1\\end{cases}$，可验证 $M=[-1,1]$，且 $f$ 在 $x=2$ 处取最大值 $1$，正确；\nC：若 $f$ 严格增，则对任意 $x_0$ 都有 $x<x_0\\Rightarrow f(x)<f(x_0)$，故 $M=\\mathbb{R}$，与 $M=[-1,1]$ 矛盾，错误；\nD：若 $f$ 在 $x=-1$ 处取极小值，则 $-1$ 左侧附近存在 $n<-1$ 使 $f(n)>f(-1)$，于是 $-1\\notin M$，与 $-1\\in M$ 矛盾，错误。\n\n故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-solid-basic",
+        "kp-space-vec"
+      ],
+      "slot": "sh-sol-17",
+      "stem": "如图为正四棱锥 $P-ABCD$，$O$ 为底面 $ABCD$ 的中心。\n\n(1) 若 $AP=5$，$AD=3\\sqrt{2}$，求 $\\triangle POA$ 绕 $PO$ 旋转一周形成的几何体的体积；\n\n(2) 若 $AP=AD$，$E$ 为 $PB$ 的中点，求直线 $BD$ 与平面 $AEC$ 所成角的大小。",
+      "answer": "(1) $12\\pi$；(2) $\\dfrac{\\pi}{4}$",
+      "explanation": "(1) 正四棱锥底面 $ABCD$ 为正方形，$OP\\perp$ 底面。由 $AD=3\\sqrt{2}$ 得 $AO=\\dfrac{AD}{\\sqrt{2}}=3$。又 $AP=5$，故 $PO=\\sqrt{AP^2-AO^2}=\\sqrt{25-9}=4$。\n\n$\\triangle POA$ 绕 $PO$ 旋转一周得到以 $AO=3$ 为底面半径、$PO=4$ 为高的圆锥，体积\n$$V=\\frac13\\pi\\cdot 3^2\\cdot 4=12\\pi.$$\n\n(2) 由 $AP=AD$ 且各侧棱相等，设 $AB=\\sqrt2 a$，则 $AO=OB=OC=OD=a$，$PO=\\sqrt{AP^2-AO^2}=\\sqrt{2a^2-a^2}=a$。\n\n以 $O$ 为原点，$OB,OC,OP$ 方向分别为 $x,y,z$ 轴建立空间直角坐标系，则\n$$O(0,0,0),\\ P(0,0,a),\\ A(0,-a,0),\\ B(a,0,0),\\ C(0,a,0),\\ D(-a,0,0),\\ E\\left(\\frac a2,0,\\frac a2\\right).$$\n\n$\\overrightarrow{BD}=(-2a,0,0)$，$\\overrightarrow{AC}=(0,2a,0)$，$\\overrightarrow{AE}=\\left(\\frac a2,a,\\frac a2\\right)$。\n\n设平面 $AEC$ 的法向量 $\\vec n=(x,y,z)$，由 $\\vec n\\cdot\\overrightarrow{AC}=2ay=0$ 得 $y=0$；由 $\\vec n\\cdot\\overrightarrow{AE}=\\frac a2x+ay+\\frac a2z=0$ 得 $x+z=0$。取 $x=1$，得 $\\vec n=(1,0,-1)$。\n\n设直线 $BD$ 与平面 $AEC$ 所成角为 $\\theta$，则\n$$\\sin\\theta=\\frac{|\\vec n\\cdot\\overrightarrow{BD}|}{|\\vec n|\\,|\\overrightarrow{BD}|}=\\frac{2a}{\\sqrt2\\cdot 2a}=\\frac{\\sqrt2}{2},$$\n又 $\\theta\\in\\left[0,\\frac\\pi2\\right]$，故 $\\theta=\\dfrac{\\pi}{4}$。",
+      "figureNote": "正四棱锥 P-ABCD，O 为底面正方形 ABCD 的中心，OP 垂直于底面；第(2)问中 E 为棱 PB 的中点，并建立以 O 为原点的空间直角坐标系。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-exp-log",
+        "kp-func-props"
+      ],
+      "slot": "sh-sol-18",
+      "stem": "若 $f(x)=\\log_a x\\ (a>0,\\ a\\neq 1)$。\n\n(1) $y=f(x)$ 的图像过点 $(4,2)$，求 $f(2x-2)<f(x)$ 的解集；\n\n(2) 存在 $x$ 使得 $f(x+1)$、$f(ax)$、$f(x+2)$ 成等差数列，求 $a$ 的取值范围。",
+      "answer": "(1) $(1,2)$；(2) $a>1$",
+      "explanation": "(1) 由 $f(4)=2$ 得 $\\log_a 4=2$，即 $a^2=4$，又 $a>0$，故 $a=2$，$f(x)=\\log_2 x$ 在 $(0,+\\infty)$ 上严格增。\n\n$f(2x-2)<f(x)\\iff 0<2x-2<x$，解得 $1<x<2$，解集为 $(1,2)$。\n\n(2) 由 $f(x+1),f(ax),f(x+2)$ 成等差数列得\n$$\\log_a(x+1)+\\log_a(x+2)=2\\log_a(ax),$$\n即 $(x+1)(x+2)=(ax)^2$，且需 $x+1>0,\\ x+2>0,\\ ax>0$，由 $a>0$ 得 $x>0$。\n\n于是 $a^2=\\dfrac{(x+1)(x+2)}{x^2}=1+\\dfrac3x+\\dfrac2{x^2}$。令 $t=\\dfrac1x>0$，则\n$$a^2=2t^2+3t+1=2\\left(t+\\frac34\\right)^2-\\frac18.$$\n当 $t>0$ 时，$2t^2+3t+1$ 严格增，值域为 $(1,+\\infty)$。\n\n故存在 $x>0$ 使等式成立当且仅当 $a^2>1$，结合 $a>0$ 得 $a>1$。",
+      "figureNote": ""
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-stats-basic",
+        "kp-normal"
+      ],
+      "slot": "sh-sol-19",
+      "stem": "为了解某地初中学生体育锻炼时长与学业成绩的关系，从该地区 $29000$ 名学生中抽取 $580$ 人，得到日均体育锻炼时长与学业成绩的数据如下表所示：\n\n| 时间范围 | $[0,0.5)$ | $[0.5,1)$ | $[1,1.5)$ | $[1.5,2)$ | $[2,2.5)$ |\n|---|---|---|---|---|---|\n| 优秀 | 5 | 44 | 42 | 3 | 1 |\n| 不优秀 | 134 | 147 | 137 | 40 | 27 |\n\n(1) 该地区 $29000$ 名学生中体育锻炼时长大于 $1$ 小时的人数约为多少？\n\n(2) 估计该地区初中学生日均体育锻炼的时长（精确到 $0.1$）。\n\n(3) 是否有 $0.95$ 的把握认为学业成绩优秀与日均体育锻炼时长不小于 $1$ 小时且小于 $2$ 小时有关？",
+      "answer": "(1) 约 $12500$ 人；(2) 约 $0.9$ 小时；(3) 有 $0.95$ 的把握认为有关",
+      "explanation": "(1) 样本中锻炼时长不小于 $1$ 小时的人数为 $42+3+1+137+40+27=250$，占比 $\\dfrac{250}{580}=\\dfrac{25}{58}$。\n\n故该地区人数约为 $29000\\times\\dfrac{25}{58}=12500$（人）。\n\n(2) 用各组中点值估计平均时长：\n$$\\bar x=\\frac1{580}\\Big[0.25\\times(5+134)+0.75\\times(44+147)+1.25\\times(42+137)+1.75\\times(3+40)+2.25\\times(1+27)\\Big]$$\n$$=\\frac1{580}(34.75+143.25+223.75+75.25+63)=\\frac{540}{580}=\\frac{27}{29}\\approx 0.9\\ (\\text{h}).$$\n\n(3) 列 $2\\times 2$ 列联表：\n\n| | $[1,2)$ | 其他 | 合计 |\n|---|---|---|---|\n| 优秀 | 45 | 50 | 95 |\n| 不优秀 | 177 | 308 | 485 |\n| 合计 | 222 | 358 | 580 |\n\n提出原假设 $H_0$：学业成绩优秀与日均锻炼时长不小于 $1$ 小时且小于 $2$ 小时无关。\n\n$$\\chi^2=\\frac{580\\times(45\\times 308-177\\times 50)^2}{95\\times 485\\times 222\\times 358}\\approx 3.976.$$\n\n因为 $3.976>3.841$，而 $P(\\chi^2\\ge 3.841)\\approx 0.05$，故否定原假设，即有 $0.95$ 的把握认为学业成绩优秀与日均体育锻炼时长不小于 $1$ 小时且小于 $2$ 小时有关。",
+      "figureNote": ""
+    },
+    {
+      "no": 20,
+      "type": "solution",
+      "score": 18,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-hyperbola",
+        "kp-conic-line"
+      ],
+      "slot": "sh-sol-20",
+      "stem": "双曲线 $\\Gamma: x^2-\\dfrac{y^2}{b^2}=1\\ (b>0)$，$A_1,A_2$ 为左右顶点，过点 $M(-2,0)$ 的直线 $l$ 交双曲线 $\\Gamma$ 于两点 $P,Q$，且点 $P$ 在第一象限。\n\n(1) $e=2$ 时，求 $b$；\n\n(2) $b=\\dfrac{2\\sqrt6}{3}$，$\\triangle MA_2P$ 为等腰三角形时，求点 $P$ 的坐标；\n\n(3) 过点 $Q$ 作 $OQ$ 延长线交 $\\Gamma$ 于点 $R$，若 $\\overrightarrow{A_1R}\\cdot\\overrightarrow{A_2P}=1$，求 $b$ 的取值范围。",
+      "answer": "(1) $b=\\sqrt3$；(2) $P(2,2\\sqrt2)$；(3) $b\\in(0,\\sqrt3)\\cup\\left\\{\\sqrt3,\\dfrac{\\sqrt{30}}{3}\\right\\}$",
+      "explanation": "(1) 由 $a=1$，$e=\\dfrac ca=2$ 得 $c=2$，故 $b^2=c^2-a^2=3$，$b=\\sqrt3$。\n\n(2) 此时 $b^2=\\dfrac83$，$A_2(1,0)$，$M(-2,0)$，$MA_2=3$。设 $P(x_0,y_0)$，$x_0>0,y_0>0$。\n\n① 若 $MA_2$ 为底，则 $P$ 在 $MA_2$ 的垂直平分线 $x=-\\dfrac12$ 上，与 $x_0>0$ 矛盾，舍去；\n② 若 $A_2P$ 为底，则 $MP=MA_2=3$，但 $MP>MA_2$（因 $P$ 在 $M$ 右侧且 $x_0>1$），矛盾，舍去；\n③ 若 $MP$ 为底，则 $MA_2=PA_2=3$，即 $(x_0-1)^2+y_0^2=9$。\n\n又 $x_0^2-\\dfrac{3y_0^2}{8}=1$，即 $y_0^2=\\dfrac83(x_0^2-1)$，代入得\n$$(x_0-1)^2+\\frac83(x_0^2-1)=9\\Rightarrow 11x_0^2-6x_0-32=0,$$\n解得 $x_0=2$（负根舍），$y_0^2=\\dfrac83\\times 3=8$，$y_0=2\\sqrt2$。故 $P(2,2\\sqrt2)$。\n\n(3) $A_1(-1,0)$，$A_2(1,0)$。若 $l$ 斜率为 $0$，则 $\\overrightarrow{A_1R}\\cdot\\overrightarrow{A_2P}=0$，不合题意，故设 $l: x=my-2$。\n\n设 $P(x_1,y_1),Q(x_2,y_2)$，由对称性 $R(-x_2,-y_2)$。联立\n$$\\begin{cases}x=my-2\\\\ x^2-\\dfrac{y^2}{b^2}=1\\end{cases}\\Rightarrow (b^2m^2-1)y^2-4b^2my+3b^2=0,$$\n需 $b^2m^2-1\\neq 0$，且 $\\Delta=4b^4m^2+12b^2>0$ 恒成立，\n$$y_1+y_2=\\frac{4b^2m}{b^2m^2-1},\\qquad y_1y_2=\\frac{3b^2}{b^2m^2-1}.$$\n\n$\\overrightarrow{A_1R}=(-x_2+1,-y_2)$，$\\overrightarrow{A_2P}=(x_1-1,y_1)$，由 $\\overrightarrow{A_1R}\\cdot\\overrightarrow{A_2P}=1$ 得\n$$(-x_2+1)(x_1-1)-y_1y_2=1.$$\n代入 $x_1=my_1-2,\\ x_2=my_2-2$，得\n$$-(my_2-3)(my_1-3)-y_1y_2=1,$$\n即 $(m^2+1)y_1y_2-3m(y_1+y_2)+10=0$。\n\n代入韦达定理：\n$$(m^2+1)\\cdot\\frac{3b^2}{b^2m^2-1}-3m\\cdot\\frac{4b^2m}{b^2m^2-1}+10=0,$$\n化简得 $b^2m^2+3b^2-10=0$，即 $m^2=\\dfrac{10}{b^2}-3$。\n\n由 $m^2\\ge 0$ 得 $b^2\\le\\dfrac{10}{3}$；由 $b^2m^2-1\\neq 0$ 得 $10-3b^2\\neq 1$，即 $b^2\\neq 3$。\n\n又 $b>0$，故 $b\\in(0,\\sqrt3)\\cup\\left\\{\\sqrt3,\\dfrac{\\sqrt{30}}{3}\\right\\}$。",
+      "figureNote": "双曲线 Γ 与 x 轴交于 A₁(-1,0)、A₂(1,0)，M(-2,0) 在左顶点左侧；过 M 的直线 l 交双曲线于第一象限的点 P 和另一点 Q，OQ 延长线交双曲线于 R（R 与 Q 关于原点对称）。"
+    },
+    {
+      "no": 21,
+      "type": "solution",
+      "score": 18,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-deriv-mono",
+        "kp-new-def-set"
+      ],
+      "slot": "sh-sol-21",
+      "stem": "对于点 $M(a,b)$ 和函数 $f(x)$，定义函数 $s(x)=(x-a)^2+(f(x)-b)^2$。若存在点 $P(x_0,f(x_0))$，使得 $s(x_0)$ 为 $s(x)$ 的最小值，则称 $P$ 为 $M$ 的 $f$ 最近点。\n\n(1) 设 $f(x)=\\dfrac1x\\ (x>0)$，$M(0,0)$。是否存在 $M$ 的 $f$ 最近点？证明你的结论；\n\n(2) 设 $f(x)=e^x$，$M(1,0)$。若点 $P(x_0,f(x_0))$ 满足直线 $PM$ 与曲线 $y=f(x)$ 在 $P$ 处的切线垂直，判断 $P$ 是否为 $M$ 的 $f$ 最近点，并说明理由；\n\n(3) 已知函数 $f(x)$ 存在导函数 $f'(x)$，函数 $g(x)$ 恒正。设 $M_1(t-1,f(t)-g(t))$，$M_2(t+1,f(t)+g(t))$。若对任意 $t\\in\\mathbb{R}$，存在点 $P$ 同时为 $M_1$ 与 $M_2$ 的 $f$ 最近点，讨论 $f(x)$ 的单调性。",
+      "answer": "(1) 存在，$P(1,1)$；(2) $P$ 是 $M$ 的 $f$ 最近点；(3) $f(x)$ 在 $\\mathbb{R}$ 上单调递减",
+      "explanation": "(1) 存在。$s(x)=x^2+\\dfrac1{x^2}\\ (x>0)$，由基本不等式\n$$s(x)\\ge 2\\sqrt{x^2\\cdot\\frac1{x^2}}=2,$$\n当且仅当 $x^2=1$，即 $x=1$ 时取等号。故 $s(x)$ 在 $x=1$ 处取最小值 $2$，点 $P(1,1)$ 为 $M$ 的 $f$ 最近点。\n\n(2) 是。$s(x)=(x-1)^2+e^{2x}$，$s'(x)=2(x-1+e^{2x})$。\n\n曲线在 $P$ 处切线斜率为 $e^{x_0}$，由 $PM\\perp$ 切线得 $\\dfrac{e^{x_0}}{x_0-1}=-\\dfrac1{e^{x_0}}$，即 $e^{2x_0}+x_0-1=0$，这恰为 $s'(x_0)=0$。\n\n又 $s'(x)$ 严格增（$s''(x)=2+4e^{2x}>0$），且 $s'(0)=2(0-1+1)=0$，故 $x_0=0$ 是 $s'(x)$ 的唯一零点。\n\n当 $x<0$ 时 $s'(x)<0$，$s(x)$ 严格减；当 $x>0$ 时 $s'(x)>0$，$s(x)$ 严格增。故 $s(x)$ 在 $x_0=0$ 处取最小值，$P$ 是 $M$ 的 $f$ 最近点。\n\n(3) 记\n$$s_1(x)=(x-t+1)^2+(f(x)-f(t)+g(t))^2,\\quad s_2(x)=(x-t-1)^2+(f(x)-f(t)-g(t))^2.$$\n由条件，对任意 $t$，存在 $x_t$ 使 $x_t$ 同时为 $s_1,s_2$ 的最小值点，故对任意 $x\\in\\mathbb{R}$ 有 $s_1(x_t)\\le s_1(x)$，$s_2(x_t)\\le s_2(x)$。\n\n取 $x=t$，得\n$$\\begin{cases}(x_t-t+1)^2+(f(x_t)-f(t)+g(t))^2\\le 1+g(t)^2,\\\\ (x_t-t-1)^2+(f(x_t)-f(t)-g(t))^2\\le 1+g(t)^2.\\end{cases}$$\n两式相加并整理：\n$$2(x_t-t)^2+2(f(x_t)-f(t))^2+2g(t)^2\\le 2+2g(t)^2,$$\n即 $(x_t-t)^2+(f(x_t)-f(t))^2\\le 0$，故 $x_t=t$ 且 $f(x_t)=f(t)$。\n\n又 $x_t$ 是 $s_1,s_2$ 的极小值点，故 $s_1'(x_t)=s_2'(x_t)=0$，即\n$$\\begin{cases}(x_t-t+1)+(f(x_t)-f(t)+g(t))f'(x_t)=0,\\\\ (x_t-t-1)+(f(x_t)-f(t)-g(t))f'(x_t)=0.\\end{cases}$$\n两式相减得 $2+2g(t)f'(x_t)=0$，即 $g(t)f'(x_t)=-1$。代入 $x_t=t$ 并由 $g(t)>0$ 得\n$$f'(t)=-\\frac1{g(t)}<0,\\quad \\forall t\\in\\mathbb{R}.$$\n所以 $f(x)$ 在 $(-\\infty,+\\infty)$ 上单调递减。",
+      "figureNote": ""
+    }
+  ]
+}

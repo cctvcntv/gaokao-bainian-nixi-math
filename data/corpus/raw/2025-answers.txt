@@ -1,0 +1,323 @@
+# 2025 北京高考真题
+
+# 数 学
+
+本试卷共 12 页，150 分.考试时长 120 分钟.考生务必将答案答在答题卡上，在试卷上作答无效.考试结束后，将本试卷和答题卡一并交回.
+
+## 第一部分（选择题 共 40 分）
+
+### 一、 选择题共 10 小题，每小题 4 分，共 40 分. 在每小题列出的四个选项中，选出符合题目要求的一项
+
+1. 集合  $ M=\{x \mid 2x-1>5\} $ ,  $ N=\{1,2,3\} $ ，则  $ M \cap N = (\ ) $ 
+
+A.  $ \{1,2,3\} $           B.  $ \{2,3\} $            C.  $ \{3\} $           D.  $ \varnothing $ 
+
+2. 已知复数 z 满足  $ i \cdot z + 2 = 2i $ ，则  $ |z| = (\quad) $ 
+
+A.  $ \sqrt{2} $  B.  $ 2\sqrt{2} $  C. 4 D. 8
+
+3. 双曲线  $ x^{2}-4y^{2}=4 $  的离心率为（）
+
+A.  $ \frac{\sqrt{3}}{2} $  B.  $ \frac{\sqrt{5}}{2} $  C.  $ \frac{5}{4} $  D.  $ \sqrt{5} $ 
+
+4. 为得到函数  $ y = 9^{x} $  的图象，只需把函数  $ y = 3^{x} $  的图象上的所有点（）
+
+A. 横坐标变成原来的  $ \frac{1}{2} $  倍，纵坐标不变
+
+B. 横坐标变成原来的 2 倍，纵坐标不变
+
+C. 纵坐标变成原来的  $ \frac{1}{3} $  倍，横坐标不变
+
+D. 纵坐标变成原来的 3 倍，横坐标不变
+
+5. 已知  $ \left\{a_{n}\right\} $  是公差不为 0 的等差数列，  $ a_{1}=-2 $  ，若  $ a_{3}, a_{4}, a_{6} $  成等比数列，则  $ a_{10}= $  （）
+
+A. -20 B. -18 C. 16 D. 18
+
+6. 已知 a > 0, b > 0，则（）
+
+A.  $ a^{2}+b^{2}>2ab $  B.  $ \frac{1}{a}+\frac{1}{b}\geq\frac{1}{ab} $  C.  $ a+b>\sqrt{ab} $  D.  $ \frac{1}{a}+\frac{1}{b}\leq\frac{2}{\sqrt{ab}} $ 
+
+7. 已知函数  $ f(x) $  的定义域为 D，则“函数  $ f(x) $  的值域为 R”是“对任意  $ M \in R $ ，存在  $ x_{0} \in D $ ，使得  $ \left|f\left(x_{0}\right)\right| > M $ ”的（）
+
+A. 充分不必要条件          B. 必要不充分条件          C. 充分必要条件          D. 既不充分也不必要条件
+
+8. 设函数  $ f(x) = \sin(\omega x) + \cos(\omega x) (\omega > 0) $ ，若  $ f(x + \pi) = f(x) $  恒成立，且  $ f(x) $  在  $ \left[0, \frac{\pi}{4}\right] $  上存在零点，则  $ \omega $  的最小值为（）
+
+A. 8           B. 6           C. 4           D. 3
+
+9. 在一定条件下，某人工智能大语言模型训练 N 个单位的数据量所需要时间  $ T = k \log_{2} N $  （单位：小时），其中 k 为常数．在此条件下，已知训练数据量 N 从  $ 10^{6} $  个单位增加到  $ 1.024 \times 10^{9} $  个单位时，训练时间增加 20 小时；当训练数据量 N 从  $ 1.024 \times 10^{9} $  个单位增加到  $ 4.096 \times 10^{9} $  个单位时，训练时间增加（单位：小时）（）
+
+A. 2 B. 4 C. 20 D. 40
+
+10. 已知平面直角坐标系 xOy 中， $ \left|\overrightarrow{OA}\right|=\left|\overrightarrow{OB}\right|=\sqrt{2} $ ， $ \left|\overrightarrow{AB}\right|=2 $ ，设  $ C(3,4) $ ，则  $ \left|2\overrightarrow{CA}+\overrightarrow{AB}\right| $  的取值范围是（）
+
+A.  $ [6,14] $           B.  $ [6,12] $           C.  $ [8,14] $           D.  $ [8,12] $ 
+
+## 第二部分（非选择题 共 110 分）
+
+## 二、 填空题共 5 小题，每小题 5 分，共 25 分
+
+11. 抛物线  $ y^{2}=2px(p>0) $  的顶点到焦点的距离为 3，则 p= ___.
+
+12. 已知  $ (1-2x)^{4}=a_{0}-2a_{1}x+4a_{2}x^{2}-8a_{3}x^{3}+16a_{4}x^{4} $ ，则  $ a_{0}= $  ___； $ a_{1}+a_{2}+a_{3}+a_{4}= $  ___.
+
+13. 已知  $ \alpha, \beta \in [0, 2\pi] $ ，且  $ \sin(\alpha + \beta) = \sin(\alpha - \beta) $ ， $ \cos(\alpha + \beta) \neq \cos(\alpha - \beta) $ ，写出满足条件的一组  $ \alpha = ___ $ ， $ \beta = ___ $ 。
+
+14. 某科技兴趣小组通过 3D 打印机的一个零件可以抽象为如图所示的多面体，其中 ABCDEF 是一个平行多边形，平面  $ A R F \perp $  平面 ABC，平面  $ T C D \perp $  平面 ABC， $ A B \perp B C $ ， $ A B \parallel R S \parallel E F \parallel C D $ ， $ A F \parallel S T \parallel B C \parallel E D $ ，若 AB = BC = 8, AF = CD = 4, AR = RF = TC = TD =  $ \frac{5}{2} $ ，则该多面体的体积为 ___.
+
+![](https://aka.doubaocdn.com/s/k9O6Yb2PN3)15. 关于定义域为 R 的函数  $ f(x) $ ，以下说法正确的有 ___。
+
+①存在在 R 上单调递增的函数  $ f(x) $  使得  $ f(x) + f(2x) = -x $  恒成立；
+
+②存在在 R 上单调递减的函数  $ f(x) $  使得  $ f(x) + f(2x) = -x $  恒成立；
+
+③使得  $ f(x)+f(-x)=\cos x $  恒成立的函数  $ f(x) $  存在且有无穷多个；
+
+④使得  $ f(x)-f(-x)=\cos x $  恒成立的函数  $ f(x) $  存在且有无穷多个.
+
+### 三、 解答题共 6 小题，共 85 分. 解答应写出文字说明，演算步骤或证明过程
+
+16. 在  $ \triangle ABC $  中，  $ \cos A = -\frac{1}{3} $ ,  $ a \sin C = 4\sqrt{2} $ 
+
+(1) 求 c;
+
+（2）在以下三个条件中选择一个作为已知，使得 $ \triangle ABC $ 存在，求BC的高.
+
+①a=6；② $ b\sin C=\frac{10\sqrt{2}}{3} $ ；③ $ \triangle ABC $ 面积为 $ 10\sqrt{2} $ 
+
+17. 四棱锥 P-ABCD 中， $ \triangle ACD $  与  $ \triangle ABC $  为等腰直角三角形， $ \angle ADC = 90^{\circ} $ ， $ \angle BAC = 90^{\circ} $ ，E 为 BC 的中点.
+
+![](https://aka.doubaocdn.com/s/lT3yK7CMK1)（1）F 为 PD 的中点，G 为 PE 的中点，证明：FG // 面 PAB;
+
+（2）若  $ PA \perp $  面 ABCD，PA = AC，求 AB 与面 PCD 所成角的正弦值.
+
+18. 有一道选择题考查了一个知识点，甲、乙两校各随机抽取 100 人，甲校有 80 人答对，乙校有 75 人答对，用频率估计概率.
+
+（1）从甲校随机抽取 1 人，求这个人做对该题目的概率.
+
+（2）从甲、乙两校各随机抽取1人，设X为做对的人数，求恰有1人做对的概率以及X的数学期望.
+
+（3）若甲校同学掌握这个知识点则有100%的概率做对该题目，乙校同学掌握这个知识点则有85%的概率做对该题目，未掌握该知识点的同学都是从四个选项里面随机选择一个，设甲校学生掌握该知识点的概率为  $ p_{1} $ ，乙校学生掌握该知识点的概率为  $ p_{2} $ ，试比较  $ p_{1} $  与  $ p_{2} $  的大小（结论不要求证明）
+
+19. 已知  $ E:\frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=1 $  的离心率为  $ \frac{\sqrt{2}}{2} $ ，椭圆上的点到两焦点距离之和为 4，
+
+（1）求椭圆方程；
+
+（2）设 O 为原点， $ M\left(x_{0},y_{0}\right)\left(x_{0}\neq0\right) $  为椭圆上一点，直线  $ x_{0}x+2y_{0}y-4=0 $  与直线 y=2，y=-2 交于 A，B． $ \triangle OAM $  与  $ \triangle OBM $  的面积为  $ S_{1}, S_{2} $ ，比较  $ \frac{S_{1}}{S_{2}} $  与  $ \frac{|OA|}{|OB|} $  的大小.
+
+20. 函数  $ f(x) $  的定义域为  $ (-1, +\infty) $ ， $ f(0) = 0 $ ， $ f'(x) = \frac{\ln(1 + x)}{1 + x} $ ， $ l_1 $  为  $ A(a, f(a))(a \neq 0) $  处的切线.
+
+(1)  $ f'(x) $  的最大值;
+
+（2）-1<a<0，除点A外，曲线 $ y=f(x) $ 均在 $ l_{1} $ 上方；
+
+（3）若 a > 0 时，直线  $ l_{2} $  过 A 且与  $ l_{1} $  垂直， $ l_{1} $ ， $ l_{2} $  分别于 x 轴的交点为  $ x_{1} $  与  $ x_{2} $ ，求  $ \frac{2a - x_{1} - x_{2}}{x_{2} - x_{1}} $  的取值范围.
+
+21.  $ A=\left\{1,2,3,4,5,6,7,8\right\}, M=\left\{\left(x_{i},y_{i}\right)\mid x_{i}\in A, y_{i}\in A\right\} $ ，从 M 中选出 n 个有序数对构成一列：
+
+ $ \left(x_{1},y_{1}\right),\ldots,\left(x_{n},y_{n}\right) $ . 相邻两项  $ \left(x_{i},y_{i}\right),\left(x_{i+1},y_{i+1}\right) $  满足：  $ \left|x_{i+1}-x_{i}\right|=3 $  或  $ \left|x_{i+1}-x_{i}\right|=4 $  ，称为 k 列.
+
+（1）若 k 列的第一项为  $ (3,3) $ ，求第二项.
+
+（2）若  $ \tau $  为 k 列，且满足 i 为奇数时， $ x_{i} \in \{1,2,7,8\} $ ；i 为偶数时， $ x_{i} \in \{3,4,5,6\} $ ；判断：(3,2) 与 (4,4) 能否同时在  $ \tau $  中，并说明；
+
+（3）证明：M 中所有元素都不构成 k 列.
+
+# 参考答案
+
+## 第一部分（选择题 共 40 分）
+
+### 一、 选择题共 10 小题，每小题 4 分，共 40 分. 在每小题列出的四个选项中，选出符合题目要求的一项
+
+1.【答案】D
+
+【分析】先求出集合 M ，再根据集合的交集运算即可解出.
+
+【详解】因为  $ M = \left\{ x \mid 2x - 1 > 5 \right\} = \left\{ x \mid x > 3 \right\} $ ，所以  $ M \cap N = \varnothing $ ，
+
+故选：D.
+
+2.【答案】B
+
+【分析】先求出复数 z，再根据复数模的公式即可求出.
+
+【详解】由  $ i \cdot z + 2 = 2i $  可得，  $ z = \frac{-2 + 2i}{i} = 2 + 2i $  ，所以  $ |z| = \sqrt{2^{2} + 2^{2}} = 2\sqrt{2} $ 
+
+故选：B.
+
+3.【答案】B
+
+【分析】先将双曲线方程化成标准方程，求出 a, b, c，即可求出离心率.
+
+【详解】由 $ x^{2}-4y^{2}=4 $ 得， $ \frac{x^{2}}{4}-y^{2}=1 $ ，所以 $ a^{2}=4,b^{2}=1,c^{2}=a^{2}+b^{2}=5 $ 
+
+即  $ a=2, c=\sqrt{5} $ ，所以  $ e=\frac{c}{a}=\frac{\sqrt{5}}{2} $ ,
+
+故选：B.
+
+4.【答案】A
+
+【分析】由  $ y=9^{x}=3^{2x} $ ，根据平移法则即可解出.
+
+【详解】因为  $ y=9^{x}=3^{2x} $ ，所以将函数  $ y=3^{x} $  的图象上所有点的横坐标变成原来的  $ \frac{1}{2} $  倍，纵坐标不变，即可得到函数  $ y=9^{x} $  的图象，
+
+故选：A.
+
+5.【答案】C
+
+【分析】由等比中项的性质结合等差数列的基本量运算即可求解.
+
+【详解】设等差数列 $ \left\{a_{n}\right\} $ 的公差为 $ d,\left(d\neq0\right) $ 
+
+因为 $ a_{3},a_{4},a_{6} $ 成等比数列，且 $ a_{1}=-2 $ ，
+
+所以  $ a_{4}^{2}=a_{3}a_{6} $ ，即  $ \left(-2+3d\right)^{2}=\left(-2+2d\right)\left(-2+5d\right) $ ，解得 d=2 或 d=0 （舍去），
+
+所以  $ a_{10}=a_{1}+9d=-2+9\times2=16 $ .
+
+故选：C.
+
+### 6. 【答案】C
+
+【分析】由基本不等式结合特例即可判断.
+
+【详解】对于 A, 当 a = b 时， $ a^{2} + b^{2} = 2ab $ ，故 A 错误；
+
+对于 BD，取  $ a=\frac{1}{2}, b=\frac{1}{4} $ ，此时  $ \frac{1}{a}+\frac{1}{b}=2+4=6<\frac{1}{\frac{1}{2}\times\frac{1}{4}}=8=\frac{1}{ab} $ ，
+
+ $ \frac{1}{a}+\frac{1}{b}=2+4=6>\frac{2}{\sqrt{\frac{1}{2}\times\frac{1}{4}}}=4\sqrt{2}=\frac{2}{\sqrt{ab}} $ ，故 BD 错误；
+
+对于 C，由基本不等式可得  $ a + b \geq 2\sqrt{ab} > \sqrt{ab} $ ，故 C 正确.
+
+故选：C.
+
+### 7. 【答案】A
+
+【分析】由函数值域的概念结合特例，再根据充分条件、必要条件的概念即可求解.
+
+【详解】若函数  $ f(x) $  的值域为 R，则对任意  $ M \in R $ ，一定存在  $ x_{1} \in D $ ，使得  $ f(x_{1}) = |M| + 1 $ 。
+
+取  $ x_{0}=x_{1} $ ，则  $ \left|f\left(x_{0}\right)\right|=\left|M\right|+1>M $ ，充分性成立；
+
+取  $ f(x)=2^{x} $ ，D=R，则对任意  $ M \in R $ ，一定存在  $ x_{1} \in D $ ，使得  $ f(x_{1})=\left|M\right|+1 $ ，
+
+取  $ x_{0}=x_{1} $ ，则  $ \left|f\left(x_{0}\right)\right|=\left|M\right|+1>M $ ，但此时函数  $ f(x) $  的值域为  $ \left(0,+\infty\right) $ ，必要性不成立；
+
+所以“函数  $ f(x) $  的值域为 R”是“对任意  $ M \in R $ ，存在  $ x_{0} \in D $ ，使得  $ \left|f\left(x_{0}\right)\right| > M $ ”的充分不必要条件。故选：A.
+
+### 8. 【答案】C
+
+【分析】由辅助角公式化简函数解析式，再由正弦函数的最小正周期与零点即可求解.
+
+【详解】函数  $ f(x)=\sin(\omega x)+\cos(\omega x)=\sqrt{2}\sin(\omega x+\frac{\pi}{4})(\omega>0) $ ,
+
+设函数  $ f(x) $  的最小正周期为 T，由  $ f(x+\pi)=f(x) $  可得  $ kT=\pi,\left(k\in\mathbb{N}^{*}\right) $ 
+
+所以  $ T = \frac{2\pi}{\omega} = \frac{\pi}{k}, \left(k \in \mathbb{N}^{*}\right) $ ，即  $ \omega = 2k, \left(k \in \mathbb{N}^{*}\right) $ ;
+
+又函数  $ f(x) $  在  $ \left[0, \frac{\pi}{4}\right] $  上存在零点，且当  $ x \in \left[0, \frac{\pi}{4}\right] $  时，  $ \omega x + \frac{\pi}{4} \in \left[\frac{\pi}{4}, \frac{\pi\omega}{4} + \frac{\pi}{4}\right] $ 
+
+所以 $ \frac{\pi\omega}{4}+\frac{\pi}{4}\geq\pi $ ，即 $ \omega\geq3 $ ；
+
+综上， $ \omega $ 的最小值为4.
+
+故选：C.
+
+9.【答案】B
+
+【分析】由题给条件列出不同训练数据量时所需的时间，结合对数的运算性质即可求解.
+
+【详解】设当 N 取  $ 10^{6} $  个单位、 $ 1.024 \times 10^{9} $  个单位、 $ 4.096 \times 10^{9} $  个单位时所需时间分别为  $ T_{1}, T_{2}, T_{3} $ ，由题意， $ T_{1} = k \log_{2} 10^{6} = 6 k \log_{2} 10 $ ，
+
+ $ T_{2}=k\log_{2}\left(1.024\times10^{9}\right)=k\log_{2}\left(2^{10}\times10^{6}\right)=k\left(10+6\log_{2}10\right) $ 
+
+ $ T_{3}=k\log_{2}\left(4.096\times10^{9}\right)=k\log_{2}\left(2^{12}\times10^{6}\right)=k\left(12+6\log_{2}10\right) $ 
+
+因为 $ T_{2}-T_{1}=k\left(10+6\log_{2}10\right)-6k\log_{2}10=10k=20 $ ，所以k=2，
+
+所以  $ T_{3}-T_{2}=k\left(12+6\log_{2}10\right)-k\left(10+6\log_{2}10\right)=2k=4 $ 
+
+所以当训练数据量 N 从  $ 1.024 \times 10^{9} $  个单位增加到  $ 4.096 \times 10^{9} $  个单位时，训练时间增加 4 小时。故选：B.
+
+10.【答案】D
+
+【分析】先根据  $ \overrightarrow{AB}=\overrightarrow{OB}-\overrightarrow{OA} $ ，求出  $ \langle\overrightarrow{OA},\overrightarrow{OB}\rangle $ ，进而可以用向量  $ \overrightarrow{OA},\overrightarrow{OB} $  表示出  $ 2\overrightarrow{CA}+\overrightarrow{AB} $ ，即可解出.
+
+【详解】因为  $ |OA|=|OB|=\sqrt{2} $ ， $ |\overrightarrow{AB}|=2 $ ，
+
+由  $ \overrightarrow{AB}=\overrightarrow{OB}-\overrightarrow{OA} $  平方可得， $ \overrightarrow{OA}\cdot\overrightarrow{OB}=0 $  ，所以  $ \left\langle\overrightarrow{OA},\overrightarrow{OB}\right\rangle=\frac{\pi}{2} $ 
+
+ $ 2\overrightarrow{CA}+\overrightarrow{AB}=2\left(\overrightarrow{OA}-\overrightarrow{OC}\right)+\overrightarrow{OB}-\overrightarrow{OA}=\overrightarrow{OA}+\overrightarrow{OB}-2\overrightarrow{OC},\quad\left|\overrightarrow{OC}\right|=\sqrt{3^{2}+4^{2}}=5, $ 
+
+所以， $ \left|2\overrightarrow{CA}+\overrightarrow{AB}\right|^{2}=\overrightarrow{OA}^{2}+\overrightarrow{OB}^{2}+4\overrightarrow{OC}^{2}-4\left(\overrightarrow{OA}+\overrightarrow{OB}\right)\cdot\overrightarrow{OC} $ 
+
+ $ =2+2+4\times25-4\left(\overrightarrow{OA}+\overrightarrow{OB}\right)\cdot\overrightarrow{OC}=104-4\left(\overrightarrow{OA}+\overrightarrow{OB}\right)\cdot\overrightarrow{OC} $ 
+
+又  $ \left|\left(\overrightarrow{OA}+\overrightarrow{OB}\right)\cdot\overrightarrow{OC}\right|\leq\left|\overrightarrow{OA}+\overrightarrow{OB}\right|\left|\overrightarrow{OC}\right|=5\times\sqrt{2+2}=10 $  ，即  $ -10\leq\left(\overrightarrow{OA}+\overrightarrow{OB}\right)\cdot\overrightarrow{OC}\leq10 $ 
+
+所以 $ \left|2\overrightarrow{CA}+\overrightarrow{AB}\right|^{2}\in\left[64,144\right] $ ，即 $ \left|2\overrightarrow{CA}+\overrightarrow{AB}\right|\in\left[8,12\right] $ 
+
+故选：D.
+
+## 第二部分（非选择题 共 110 分）
+
+## 二、 填空题共 5 小题，每小题 5 分，共 25 分
+
+11.【答案】6
+
+【分析】根据抛物线的几何性质可求 P 的值.
+
+【详解】因为抛物线的顶点到焦距的距离为 $ \frac{p}{2} $ ，故 $ \frac{p}{2}=3 $ ，故p=6，
+
+故答案为：6.
+
+12.【答案】①\.1 ②\.15
+
+【分析】利用赋值法可求  $ a_{0} $ ，利用换元法结合赋值法可求  $ a_{1} + a_{2} + a_{3} + a_{4} $  的值.
+
+【详解】令x=0，则 $ a_{0}=1 $ ，
+
+又 $ \left(1-2x\right)^{4}=a_{0}-2a_{1}x+4a_{2}x^{2}-8a_{3}x^{3}+16a_{4}x^{4} $ 
+
+ $$ \left(1-2x\right)^{4}=a_{0}+a_{1}\left(-2x\right)+a_{2}\left(-2x\right)^{2}+a_{3}\left(-2x\right)^{3}+a_{4}\left(-2x\right)^{4} $$ 
+
+令 t = -2x，则  $ (1 + t)^{4} = a_{0} + a_{1}t + a_{2}t^{2} + a_{3}t^{3} + a_{4}t^{4} $ ，
+
+令t=1，则 $ a_{0}+a_{1}+a_{2}+a_{3}+a_{4}=2^{4} $ ，故 $ a_{1}+a_{2}+a_{3}+a_{4}=15 $ 
+
+故答案为：1,15.
+
+13.【答案】①. $ \frac{\pi}{2} $ （答案不唯一）②. $ \frac{\pi}{6} $ （答案不唯一）
+
+【分析】根据角的三角函数的关系可得角的等量关系，从而可得满足条件的一组解.
+
+【详解】因为 $ \sin(\alpha+\beta)=\sin(\alpha-\beta) $ ， $ \cos(\alpha+\beta)\neq\cos(\alpha-\beta) $ ，
+
+所以  $ \alpha + \beta, \alpha - \beta $  的终边关于 y 轴，且不与 y 轴重合，
+
+故  $ \alpha + \beta + \alpha - \beta = \pi + 2k\pi, k \in Z $  且  $ \alpha + \beta \neq \frac{\pi}{2} + l\pi, l \in Z $ 
+
+即  $ \alpha=\frac{\pi}{2}+k\pi,k\inZ, $ 
+
+故取  $ \alpha=\frac{\pi}{2},\beta=\frac{\pi}{6} $  可满足题设要求；
+
+故答案为： $ \frac{\pi}{2} $ ， $ \frac{\pi}{6} $ （答案不唯一）
+
+14.【答案】60
+
+【分析】如图，将一半的几何体分割成直三棱柱  $ ARF-BHT $  和四棱锥 B-HTSE 后结合体积公式可求几何体的体积.
+
+【详解】先证明一个结论：如果平面  $ \alpha \perp $  平面  $ \gamma $ ，平面  $ \beta \perp $  平面  $ \gamma $ ，平面  $ \alpha \cap \beta = l $ ，则  $ l \perp \gamma $ 。
+
+证明：设  $ \alpha \cap \gamma = a $ ， $ \beta \cap \gamma = b $ ，在平面  $ \gamma $  取一点 O， $ O \notin a, O \notin b $ 
+
+在平面 $ \gamma $ 内过O作直线m，使得 $ m\perp a $ ，作直线n，使得 $ n\perp b $ ，
+
+因为平面  $ \alpha \perp $  平面  $ \gamma $ ， $ m \subset \gamma $ ，故  $ m \perp \alpha $ ，而  $ l \subset \alpha $ ，故  $ m \perp l $ ，
+
+同理  $ n \perp l $  ，而  $ m \cap n = O, m, n \subset \gamma $  ，故  $ l \perp \gamma $  .
+
+![](https://aka.doubaocdn.com/s/7zvMYTz6wO)下面回归问题.
+
+连接 BE，

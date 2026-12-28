@@ -1,0 +1,356 @@
+# 2024 年天津高考数学真题及答案
+
+本试卷分为第Ⅰ卷（选择题）和第Ⅱ卷（非选择题）两部分，共150分，考试用时120分钟．第Ⅰ卷1至3页，第Ⅱ卷4至6页.
+
+答卷前，考生务必将自己的姓名、考生号、考场号和座位号填写在答题卡上，并在规定位置粘贴考试用条形码。答卷时，考生务必将答案涂写在答题卡上，答在试卷上的无效。考试结束后，将本试卷和答题卡一并交回。
+
+祝各位考生考试顺利！
+
+## 第Ⅰ卷（选择题）
+
+注意事项：
+
+1. 每小题选出答案后，用铅笔将答题卡上对应题目的答案标号涂黑．如需改动，用橡皮擦干净后，再选涂其他答案标号.
+
+2．本卷共9小题，每小题5分，共45分.
+
+参考公式：
+
+· 如果事件 A, B 互斥，那么  $ P(A \cup B) = P(A) + P(B) $ .
+
+• 如果事件 A, B 相互独立，那么  $ P(AB) = P(A)P(B) $ .
+
+· 球的体积公式  $ V=\frac{4}{3}\pi R^{3} $ ，其中 R 表示球的半径.
+
+·圆锥的体积公式 $ V=\frac{1}{3}Sh $ ，其中S表示圆锥的底面面积，h表示圆锥的高.
+
+## 一、 选择题：在每小题给出的四个选项中，只有一项是符合题目要求的
+
+1. 集合  $ A=\{1,2,3,4\} $ ， $ B=\{2,3,4,5\} $ ，则  $ A \cap B = (\ ) $ 
+
+A.  $ \left\{1,2,3,4\right\} $  B.  $ \left\{2,3,4\right\} $  C.  $ \left\{2,4\right\} $  D.  $ \left\{1\right\} $ 
+
+2. 设  $ a, b \in R $ ，则 “ $ a^{3} = b^{3} $ ” 是 “ $ 3^{a} = 3^{b} $ ” 的（）
+
+A. 充分不必要条件          B. 必要不充分条件
+
+C．充要条件 D．既不充分也不必要条件
+
+3．下列图中，相关性系数最大的是（）
+
+A.
+
+![](https://aka.doubaocdn.com/s/eeBBTZFndV)B.
+
+![](https://aka.doubaocdn.com/s/XZ7hshq7LW)C.
+
+![](https://aka.doubaocdn.com/s/pqalIwzqNA)D.
+
+![](https://aka.doubaocdn.com/s/8rf8ajnXSG)4．下列函数是偶函数的是（）
+
+A.  $ y=\frac{e^{x}-x^{2}}{x^{2}+1} $  B.  $ y=\frac{\cos x+x^{2}}{x^{2}+1} $  C.  $ y=\frac{e^{x}-x}{x+1} $  D.  $ y=\frac{\sin x+4x}{e^{|x|}} $ 
+
+5. 若  $ a=4.2^{-0.3} $ ， $ b=4.2^{0.3} $ ， $ c=\log_{4.2}0.2 $ ，则 a，b，c 的大小关系为（）
+
+A. a > b > c B. b > a > c C. c > a > b D. b > c > a
+
+6. 若 m, n 为两条不同的直线， $ \alpha $  为一个平面，则下列结论中正确的是（）
+
+A. 若  $ m \parallel \alpha $ ， $ n \subset \alpha $ ，则 m // n
+
+B. 若  $ m \parallel \alpha $ ， $ n \parallel \alpha $ ，则 m // n
+
+C. 若  $ m \parallel \alpha, n \perp \alpha $  ，则  $ m \perp n $ 
+
+D. 若  $ m \parallel \alpha, n \perp \alpha $  ，则 m 与 n 相交
+
+7. 已知函数  $ f(x)=\sin3\left(\omega x+\frac{\pi}{3}\right)(\omega>0) $  的最小正周期为  $ \pi $ ．则函数在  $ \left[-\frac{\pi}{12},\frac{\pi}{6}\right] $  的最小值是（）
+
+A.  $ -\frac{\sqrt{3}}{2} $  B.  $ -\frac{3}{2} $  C. 0 D.  $ \frac{3}{2} $ 
+
+8. 双曲线  $ \frac{x^{2}}{a^{2}} - \frac{y^{2}}{b^{2}} = 1 (a > 0, b > 0) $  的左、右焦点分别为  $ F_{1} $ 、 $ F_{2} $ . P 是双曲线右支上一点，且直线  $ PF_{2} $  的斜率为 2.  $ \triangle PF_{1}F_{2} $  是面积为 8 的直角三角形，则双曲线的方程为（）
+
+A.  $ \frac{x^{2}}{8}-\frac{y^{2}}{2}=1 $  B.  $ \frac{x^{2}}{8}-\frac{y^{2}}{4}=1 $  C.  $ \frac{x^{2}}{2}-\frac{y^{2}}{8}=1 $  D.  $ \frac{x^{2}}{4}-\frac{y^{2}}{8}=1 $ 
+
+9．一个五面体 ABC-DEF．已知  $ AD \parallel BE \parallel CF $  ，且两两之间距离为 1．并已知 AD = 1 ，BE = 2 ，CF = 3．则该五面体的体积为（）
+
+![](https://aka.doubaocdn.com/s/aVFmVM2Vyy)A.  $ \frac{\sqrt{3}}{6} $  B.  $ \frac{3\sqrt{3}}{4}+\frac{1}{2} $  C.  $ \frac{\sqrt{3}}{2} $  D.  $ \frac{3\sqrt{3}}{4}-\frac{1}{2} $ 
+
+## 第Ⅱ卷
+
+## 注意事项：
+
+1. 用黑色墨水的钢笔或签字笔将答案写在答题卡上.
+
+2. 本卷共 11 小题，共 105 分.
+
+## 二、 填空题：本大题共 6 小题，每小题 5 分，共 30 分．试题中包含两个空的，答对 1 个的给 3 分，全部答对的给 5 分
+
+10．已知i是虚数单位，复数 $ \left(\sqrt{5}+i\right)\cdot\left(\sqrt{5}-2i\right)= $  ___．
+
+11．在 $ \left(\frac{3}{x^{3}}+\frac{x^{3}}{3}\right)^{6} $ 的展开式中，常数项为___.
+
+12.  $ (x-1)^{2}+y^{2}=25 $  的圆心与抛物线  $ y^{2}=2px(p>0) $  的焦点 F 重合，A 为两曲线的交点，则原点到直线 AF 的距离为 ___.
+
+13\. A, B, C, D, E 五种活动，甲、乙都要选择三个活动参加\.（1）甲选到 A 的概率为 ___；
+
+已知乙选了 A 活动，他再选择 B 活动的概率为 ___.
+
+14．在边长为1的正方形ABCD中，点E为线段CD的三等分点，
+
+ $ CE=\frac{1}{2}DE,\overrightarrow{BE}=\lambda\overrightarrow{BA}+\mu\overrightarrow{BC} $ ，则 $ \lambda+\mu= $ ___；若F为线段BE上的动点，G为AF中点，则 $ \overrightarrow{AF}\cdot\overrightarrow{DG} $ 的最小值为___.
+
+![](https://aka.doubaocdn.com/s/V0jrTEDtca)15. 若函数  $ f(x)=2\sqrt{x^{2}-ax}-|ax-2|+1 $  有唯一零点，则 a 的取值范围为 ___.
+
+## 三、 解答题：本大题共5小题，共75分．解答应写出文字说明，证明过程或演算步骤
+
+16. 在  $ \triangle ABC $  中， $ \cos B=\frac{9}{16} $ ， $ b=5,\frac{a}{c}=\frac{2}{3} $ .
+
+(1) 求 a;
+
+(2) 求  $ \sin A $  ;
+
+(3) 求  $ \cos(B-2A) $ .
+
+17．已知四棱柱  $ ABCD-A_{1}B_{1}C_{1}D_{1} $  中，底面 ABCD 为梯形，  $ AB \parallel CD $  ，  $ A_{1}A \perp $  平面 ABCD ，  $ AD \perp AB $  ，其中  $ AB = AA_{1} = 2, AD = DC = 1 $  。 N 是  $ B_{1}C_{1} $  的中点， M 是  $ DD_{1} $  的中点.
+
+![](https://aka.doubaocdn.com/s/JYFtMdre7v)(1) 求证  $ D_{1}N \parallel $  平面  $ CB_{1}M $  ;
+
+(2) 求平面  $ CB_{1}M $  与平面  $ BB_{1}CC_{1} $  的夹角余弦值；
+
+(3) 求点 B 到平面  $ CB_{1}M $  的距离.
+
+18．已知椭圆  $ \frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=1(a>b>0) $  椭圆的离心率  $ e=\frac{1}{2} $ ．左顶点为 A，下顶点为 B，C 是线段 OB 的中点，其中  $ S_{\triangle ABC}=\frac{3\sqrt{3}}{2} $ ．
+
+(1) 求椭圆方程.
+
+(2) 过点  $ \left(0, -\frac{3}{2}\right) $  的动直线与椭圆有两个交点 P, Q 。在 y 轴上是否存在点 T 使得  $ \overrightarrow{TP} \cdot \overrightarrow{TQ} \leq 0 $  恒成立。若存在求出这个 T 点纵坐标的取值范围，若不存在请说明理由。
+
+19\. 已知数列  $ \left\{a_{n}\right\} $  是公比大于 0 的等比数列．其前 n 项和为  $ S_{n} $ ．若  $ a_{1}=1, S_{2}=a_{3}-1 $ ．
+
+(1) 求数列  $ \left\{a_{n}\right\} $  前 n 项和  $ S_{n} $ ;
+
+(2) 设  $ b_{n}=\begin{cases} k, & n=a_{k} \\ b_{n-1}+2k, & a_{k}<n<a_{k+1} \end{cases} $ ， $ b_{1}=1 $ ，其中 k 是大于 1 的正整数.
+
+（ i ）当 $ n=a_{k+1} $ 时，求证： $ b_{n-1}\geq a_{k}\cdot b_{n} $ ;
+
+（ii）求 $ \sum_{i=1}^{S_{n}}b_{i} $ .
+
+20. 设函数  $ f(x)=x\ln x $ 
+
+(1) 求  $ f(x) $  图象上点  $ (1, f(1)) $  处的切线方程；
+
+(2) 若  $ f(x) \geq a(x - \sqrt{x}) $  在  $ x \in (0, +\infty) $  时恒成立，求 a 的取值范围；
+
+(3) 若  $ x_{1}, x_{2} \in (0,1) $ ，证明  $ \left|f\left(x_{1}\right)-f\left(x_{2}\right)\right| \leq \left|x_{1}-x_{2}\right|^{\frac{1}{2}} $ .
+
+## 参考答案
+
+1. B
+
+【分析】根据集合交集的概念直接求解即可.
+
+【详解】因为集合 $ A=\{1,2,3,4\} $ ， $ B=\{2,3,4,5\} $ ，
+
+所以  $ A \mid B = \{2, 3, 4\} $ ,
+
+故选：B
+
+2\. C
+
+【分析】说明二者与同一个命题等价，再得到二者等价，即是充分必要条件.
+
+【详解】根据立方的性质和指数函数的性质， $ a^{3}=b^{3} $  和  $ 3^{a}=3^{b} $  都当且仅当 a=b，所以二者互为充要条件.
+
+故选：C.
+
+3\. A
+
+【分析】由点的分布特征可直接判断
+
+【详解】观察 4 幅图可知，A 图散点分布比较集中，且大体接近某一条直线，线性回归模型拟合效果比较好，呈现明显的正相关， $ |r| $  值相比于其他 3 图更接近 1.
+
+故选：A
+
+4\. B
+
+【分析】根据偶函数的判定方法一一判断即可.
+
+【详解】对 A，设  $ f(x)=\frac{\mathrm{e}^{x}-x^{2}}{x^{2}+1} $ ，函数定义域为 R，但  $ f(-1)=\frac{\mathrm{e}^{-1}-1}{2} $ ， $ f(1)=\frac{\mathrm{e}-1}{2} $ ，则  $ f(-1)\neq f(1) $ ，故 A 错误；
+
+对 B，设  $ g(x)=\frac{\cos x+x^{2}}{x^{2}+1} $ ，函数定义域为 R，
+
+且  $ g(-x)=\frac{\cos(-x)+(-x)^{2}}{(-x)^{2}+1}=\frac{\cos x+x^{2}}{x^{2}+1}=g(x) $ ，则  $ g(x) $  为偶函数，故 B 正确；
+
+对 C，设  $ h(x)=\frac{\mathrm{e}^{x}-x}{x+1} $ ，函数定义域为  $ \{x|x\neq-1\} $ ，不关于原点对称，则  $ h(x) $  不是偶函数，故 C 错误；
+
+对 D，设  $ \varphi(x)=\frac{\sin x+4x}{\mathrm{e}^{|x|}} $ ，函数定义域为 R，因为  $ \varphi(1)=\frac{\sin1+4}{\mathrm{e}} $ ， $ \varphi(-1)=\frac{-\sin1-4}{\mathrm{e}} $ ，
+
+则  $ \varphi(1) \neq \varphi(-1) $ ，则  $ \varphi(x) $  不是偶函数，故 D 错误.
+
+故选：B.
+
+5\. B
+
+【分析】利用指数函数和对数函数的单调性分析判断即可.
+
+【详解】因为  $ y=4.2^{x} $  在 R 上递增，且 -0.3<0<0.3，
+
+所以  $ 0 < 4.2^{-0.3} < 4.2^{0} < 4.2^{0.3} $ ,
+
+所以  $ 0 < 4.2^{-0.3} < 1 < 4.2^{0.3} $ ，即 0 < a < 1 < b，
+
+因为  $ y=\log_{4.2}x $  在  $ (0,+\infty) $  上递增，且 0<0.2<1，
+
+所以  $ \log_{4.2}0.2 < \log_{4.2}1 = 0 $  ，即 c < 0 ，
+
+所以b>a>c，
+
+故选：B
+
+6\. C
+
+【分析】根据线面平行的性质可判断 AB 的正误，根据线面垂直的性质可判断 CD 的正误.
+
+【详解】对于 A，若  $ m // \alpha $  ， $ n \subset \alpha $  ，则 m, n 平行或异面，故 A 错误.
+
+对于 B，若  $ m \parallel \alpha, n \parallel \alpha $  ，则 m, n 平行或异面或相交，故 B 错误.
+
+对于 C， $ m//\alpha, n\perp\alpha $ ，过 m 作平面  $ \beta $ ，使得  $ \beta\parallel\alpha=s $ ，
+
+因为 $ m\subset\beta $ ，故m//s，而 $ s\subset\alpha $ ，故 $ n\perp s $ ，故 $ m\perp n $ ，故C正确.
+
+对于 D，若  $ m \parallel \alpha, n \perp \alpha $  ，则 m 与 n 相交或异面，故 D 错误.
+
+故选：C.
+
+7\. A
+
+【分析】先由诱导公式化简，结合周期公式求出  $ \omega $ ，得  $ f(x) = -\sin 2x $ ，再整体求出  $ x \in \left[-\frac{\pi}{12}, \frac{\pi}{6}\right] $  时，2x 的范围，结合正弦三角函数图象特征即可求解.
+
+【详解】 $ f(x)=\sin3\left(\omega x+\frac{\pi}{3}\right)=\sin(3\omega x+\pi)=-\sin3\omega x $ ，由 $ T=\frac{2\pi}{3\omega}=\pi $ 得 $ \omega=\frac{2}{3} $ 
+
+即  $ f(x) = -\sin 2x $ ，当  $ x \in \left[-\frac{\pi}{12}, \frac{\pi}{6}\right] $  时， $ 2x \in \left[-\frac{\pi}{6}, \frac{\pi}{3}\right] $ ，
+
+画出  $ f(x) = -\sin 2x $  图象，如下图，
+
+由图可知， $  f(x) = -\sin 2x  $  在  $ \left[-\frac{\pi}{12}, \frac{\pi}{6}\right] $  上递减，
+
+所以，当 $ x=\frac{\pi}{6} $ 时， $ f(x)_{\min}=-\sin\frac{\pi}{3}=-\frac{\sqrt{3}}{2} $ 
+
+![](https://aka.doubaocdn.com/s/BtPBoWOmvC)故选：A
+
+8. C
+
+【分析】可利用  $ \triangle PF_{1}F_{2} $  三边斜率问题与正弦定理，转化出三边比例，设  $ \left|PF_{2}\right|=m $  ，由面积公式求出 m ，由勾股定理得出 c ，结合第一定义再求出 a .
+
+【详解】如下图：由题可知，点P必落在第四象限， $ \angle F_{1}PF_{2}=90^{\circ} $ ，设 $ \left|PF_{2}\right|=m $ ，
+
+ $ \angle PF_{2}F_{1}=\theta_{1},\angle PF_{1}F_{2}=\theta_{2} $ ，由 $ k_{PF_{2}}=\tan\theta_{1}=2 $ ，求得 $ \sin\theta_{1}=\frac{2}{\sqrt{5}} $ 
+
+![](https://aka.doubaocdn.com/s/EhbnMXTqLU)因为  $ \angle F_{1}PF_{2}=90^{\circ} $ ，所以  $ k_{PF_{1}}\cdot k_{PF_{2}}=-1 $ ，求得  $ k_{PF_{1}}=-\frac{1}{2} $ ，即  $ \tan\theta_{2}=\frac{1}{2} $ 
+
+ $ \sin\theta_{2}=\frac{1}{\sqrt{5}} $ ，由正弦定理可得： $ \left|PF_{1}\right|:\left|PF_{2}\right|:\left|F_{1}F_{2}\right|=\sin\theta_{1}:\sin\theta_{2}:\sin90^{\circ}=2:1:\sqrt{5} $ 
+
+则由 $ \left|PF_{2}\right|=m $ 得 $ \left|PF_{1}\right|=2m,\left|F_{1}F_{2}\right|=2c=\sqrt{5}m $ 
+
+由  $ S_{\triangle PF_{1}F_{2}}=\frac{1}{2}\left|PF_{1}\right|\cdot\left|PF_{2}\right|=\frac{1}{2}m\cdot2m=8 $  得  $ m=2\sqrt{2} $ 
+
+则 $ \left|PF_{2}\right|=2\sqrt{2},\left|PF_{1}\right|=4\sqrt{2},\left|F_{1}F_{2}\right|=2c=2\sqrt{10},c=\sqrt{10} $ 
+
+由双曲线第一定义可得： $ \left|PF_{1}\right|-\left|PF_{2}\right|=2a=2\sqrt{2} $ ， $ a=\sqrt{2} $ ， $ b=\sqrt{c^{2}-a^{2}}=\sqrt{8} $ ，
+
+所以双曲线的方程为 $ \frac{x^{2}}{2}-\frac{y^{2}}{8}=1 $ .
+
+故选：C
+
+9\. C
+
+【分析】采用补形法，补成一个棱柱，求出其直截面，再利用体积公式即可.
+
+【详解】用一个完全相同的五面体 HIJ-LMN （顶点与五面体 ABC-DEF 一一对应）与该五面体相嵌，使得 D, N ；E, M ；F, L 重合，
+
+因为  $ AD \parallel BE \parallel CF $  ，且两两之间距离为 1. AD = 1, BE = 2, CF = 3
+
+则形成的新组合体为一个三棱柱，
+
+该三棱柱的直截面（与侧棱垂直的截面）为边长为 1 的等边三角形，侧棱长为
+
+ $$ 1+3=2+2=3+1=4 $$ 
+
+ $$ V_{ABC-DEF}=\frac{1}{2}V_{ABC-HIJ}=\frac{1}{2}\times\frac{1}{2}\times1\times1\times\frac{\sqrt{3}}{2}\times4=\frac{\sqrt{3}}{2}. $$ 
+
+故选：C.
+
+![](https://aka.doubaocdn.com/s/yOEawONUZ3)10.  $ 7 - \sqrt{5}i $ 
+
+【分析】借助复数的乘法运算法则计算即可得.
+
+【详解】 $ \left(\sqrt{5}+\mathrm{i}\right)\cdot\left(\sqrt{5}-2\mathrm{i}\right)=5+\sqrt{5}\mathrm{i}-2\sqrt{5}\mathrm{i}+2=7-\sqrt{5}\mathrm{i} $ 
+
+故答案为： $ 7-\sqrt{5}i $ 
+
+11.20
+
+【分析】根据题意结合二项展开式的通项分析求解即可.
+
+【详解】因为 $ \left(\frac{3}{x^{3}}+\frac{x^{3}}{3}\right)^{6} $ 的展开式的通项为 $ T_{r+1}=C_{6}^{r}\left(\frac{3}{x^{3}}\right)^{6-r}\left(\frac{x^{3}}{3}\right)^{r}=3^{6-2r}C_{6}^{r}x^{6(r-3)},r=0,1,\cdots,6 $ 
+
+令 $ 6(r-3)=0 $ ，可得r=3，
+
+所以常数项为 $ 3^{0}C_{6}^{3}=20 $ .
+
+故答案为：20.
+
+12. $ \frac{4}{5} $ \#\#0.8
+
+【分析】先求出圆心坐标，从而可求焦准距，再联立圆和抛物线方程，求 A 及 AF 的方程，从而可求原点到直线 AF 的距离.
+
+【详解】圆 $ (x-1)^{2}+y^{2}=25 $ 的圆心为 $ F\big(1,0\big) $ ，故 $ \frac{p}{2}=1 $ 即p=2，
+
+由 $ \begin{cases}x-1)^{2}+y^{2}=25\\y^{2}=4x\end{cases} $ 可得 $ x^{2}+2x-24=0 $ ，故x=4或x=-6（舍），
+
+故  $ A(4, \pm 4) $ ，故直线  $ AF: y = \pm \frac{4}{3}(x - 1) $  即 4x - 3y - 4 = 0 或  $ 4x + 3y - 4 = 0 $ ，故原点到直线 AF 的距离为  $ d = \frac{|4|}{5} = \frac{4}{5} $ ，
+
+故答案为： $ \frac{4}{5} $ 
+
+13.  $ \frac{3}{5} $   $ \frac{1}{2} $ 
+
+【分析】结合列举法或组合公式和概率公式可求甲选到A的概率；采用列举法或者条件概率公式可求乙选了A活动，他再选择B活动的概率.
+
+【详解】解法一：列举法
+
+从五个活动中选三个的情况有:
+
+ABC, ABD, ABE, ACD, ACE, ADE, BCD, BCE, BDE, CDE, 共 10 种情况,
+
+其中甲选到A有6种可能性：ABC, ABD, ABE, ACD, ACE, ADE,
+
+则甲选到A得概率为： $ P=\frac{6}{10}=\frac{3}{5} $ ;
+
+乙选 A 活动有 6 种可能性： ABC, ABD, ABE, ACD, ACE, ADE,
+
+其中再选则 B 有 3 种可能性：ABC, ABD, ABE
+
+故乙选了 A 活动，他再选择 B 活动的概率为  $ \frac{3}{6} = \frac{1}{2} $ 
+
+解法二：
+
+设甲、乙选到A为事件M，乙选到B为事件N，
+
+则甲选到A的概率为 $ P(M)=\frac{C_{4}^{2}}{C_{5}^{3}}=\frac{3}{5} $ ;
+
+乙选了 A 活动，他再选择 B 活动的概率为  $ P(N|M)=\frac{P(MN)}{P(M)}=\frac{\frac{C_{3}^{1}}{C_{5}^{3}}}{\frac{C_{4}^{2}}{C_{5}^{3}}}=\frac{1}{2} $ 
+
+故答案为： $ \frac{3}{5} $ ;  $ \frac{1}{2} $ 
+
+14.  $ \frac{4}{3} $   $ -\frac{5}{18} $ 
+
+【分析】解法一：以 $ \left\{\begin{array}{l} u u u u u \\ B A, B C \end{array}\right. $ 为基底向量，根据向量的线性运算求 $ \overrightarrow{BE} $ ，即可得 $ \lambda + \mu $ ，设
+
+以上内容仅为本文档的试下载部分，为可阅读页数的一半内容。
+
+如要下载或阅读全文，请访问：
+
+https://d.book118.com/948112100072006077
+

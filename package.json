@@ -1,0 +1,46 @@
+{
+  "name": "gaokao-100-math-beijing",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "description": "高考百日逆袭 · 高考数学多地区本地多用户版",
+  "scripts": {
+    "dev": "concurrently -k \"node --no-warnings server/index.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node --no-warnings server/index.js",
+    "gen:lessons": "node --no-warnings scripts/gen-lessons.mjs",
+    "gen:practice": "node --no-warnings scripts/gen-practice.mjs",
+    "gen:tutorials": "node --no-warnings scripts/gen-tutorials.mjs",
+    "gen:diagrams": "node --no-warnings scripts/gen-diagrams.mjs",
+    "gen:regexam": "node --no-warnings scripts/gen-region-exam.mjs guizhou",
+    "gen:regexam:xkb1": "node --no-warnings scripts/gen-region-exam.mjs xkb1",
+    "gen:regexam:tianjin": "node --no-warnings scripts/gen-region-exam.mjs tianjin",
+    "gen:regexam:shanghai": "node --no-warnings scripts/gen-region-exam.mjs shanghai",
+    "gen:flashcards": "node --no-warnings scripts/gen-flashcards.mjs",
+    "validate:corpus": "node --no-warnings scripts/validate-corpus.mjs",
+    "smoke": "node --no-warnings scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "katex": "^0.16.22",
+    "lucide-react": "^0.469.0",
+    "multer": "^1.4.5-lts.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.3",
+    "react-router-dom": "^6.28.1",
+    "recharts": "^2.15.0",
+    "rehype-katex": "^7.0.1",
+    "remark-gfm": "^4.0.0",
+    "remark-math": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

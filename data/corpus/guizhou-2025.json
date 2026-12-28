@@ -1,0 +1,367 @@
+{
+  "region": "guizhou",
+  "year": 2025,
+  "paper": "2025年普通高等学校招生全国统一考试（新课标Ⅱ卷）数学（贵州新高考卷）",
+  "sourceUrls": [
+    "https://static-gkcx.gaokao.cn/upload/zhenti/20250613/1749810784_2075.pdf"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "贵州 2025 新高考新课标Ⅱ卷；试卷文本附答案与解析。slot 按贵州卷得分位映射。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 19,
+    "got": 19
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-stats-basic"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "样本数据 $2,8,14,16,20$ 的平均数为（ ）",
+      "options": [
+        "8",
+        "9",
+        "12",
+        "18"
+      ],
+      "answer": "C",
+      "explanation": "平均数 $\\bar{x}=\\frac{2+8+14+16+20}{5}=\\frac{60}{5}=12$，故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "已知 $z=1+i$，则 $\\frac{1}{z-1}=$（ ）",
+      "options": [
+        "$-i$",
+        "$i$",
+        "$-1$",
+        "$1$"
+      ],
+      "answer": "A",
+      "explanation": "$z-1=i$，故 $\\frac{1}{z-1}=\\frac{1}{i}=\\frac{i}{i^{2}}=-i$，故选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-set"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "已知集合 $A=\\{-4,0,1,2,8\\}$，$B=\\{x\\mid x^{3}=x\\}$，则 $A\\cap B=$（ ）",
+      "options": [
+        "$\\{0,1,2\\}$",
+        "$\\{1,2,8\\}$",
+        "$\\{2,8\\}$",
+        "$\\{0,1\\}$"
+      ],
+      "answer": "D",
+      "explanation": "由 $x^{3}=x$ 得 $x(x-1)(x+1)=0$，故 $B=\\{-1,0,1\\}$，于是 $A\\cap B=\\{0,1\\}$，故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-quad-ineq"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "不等式 $\\frac{x-4}{x-1}\\ge 2$ 的解集是（ ）",
+      "options": [
+        "$\\{x\\mid -2\\le x\\le 1\\}$",
+        "$\\{x\\mid x\\le -2\\}$",
+        "$\\{x\\mid -2\\le x<1\\}$",
+        "$\\{x\\mid x>1\\}$"
+      ],
+      "answer": "C",
+      "explanation": "移项得 $\\frac{x-4}{x-1}-2=\\frac{x-4-2x+2}{x-1}=\\frac{-x-2}{x-1}\\ge 0$，即 $\\frac{x+2}{x-1}\\le 0$，等价于 $(x+2)(x-1)\\le 0$ 且 $x\\ne 1$，解得 $-2\\le x<1$，故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-triangle"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "在 $\\triangle ABC$ 中，$BC=2$，$AC=1+\\sqrt{3}$，$AB=\\sqrt{6}$，则 $A=$（ ）",
+      "options": [
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$120^{\\circ}$",
+        "$135^{\\circ}$"
+      ],
+      "answer": "A",
+      "explanation": "由余弦定理 $\\cos A=\\frac{AB^{2}+AC^{2}-BC^{2}}{2\\cdot AB\\cdot AC}=\\frac{6+(1+\\sqrt{3})^{2}-4}{2\\sqrt{6}(1+\\sqrt{3})}=\\frac{6+4+2\\sqrt{3}}{2\\sqrt{6}(1+\\sqrt{3})}=\\frac{2(5+\\sqrt{3})}{2\\sqrt{6}(1+\\sqrt{3})}$，化简得 $\\cos A=\\frac{\\sqrt{2}}{2}$，又 $0^{\\circ}<A<180^{\\circ}$，故 $A=45^{\\circ}$，故选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-parabola"
+      ],
+      "slot": "gz-single-basic",
+      "stem": "设抛物线 $C:y^{2}=2px\\ (p>0)$ 的焦点为 $F$，点 $A$ 在 $C$ 上，过 $A$ 作 $C$ 的准线的垂线，垂足为 $B$，若直线 $BF$ 的方程为 $y=-2x+2$，则 $|AF|=$（ ）",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": "C",
+      "explanation": "令 $y=0$ 得 $x=1$，故 $F(1,0)$，$\\frac{p}{2}=1$，$p=2$，抛物线 $C:y^{2}=4x$，准线 $x=-1$。由 $B$ 在准线上且在直线 $BF$ 上，得 $B(-1,4)$，故 $y_A=4$，代入 $y^{2}=4x$ 得 $x_A=4$。由抛物线定义 $|AF|=|AB|=x_A+1=5$，故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-arith"
+      ],
+      "slot": "gz-single-hard",
+      "stem": "记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和，若 $S_3=6$，$S_5=-5$，则 $S_6=$（ ）",
+      "options": [
+        "$-20$",
+        "$-15$",
+        "$-10$",
+        "$-5$"
+      ],
+      "answer": "B",
+      "explanation": "设公差为 $d$，则 $S_3=3a_1+3d=6$，$S_5=5a_1+10d=-5$，解得 $a_1=5$，$d=-3$。故 $S_6=6a_1+15d=30-45=-15$，故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "gz-single-hard",
+      "stem": "已知 $0<\\alpha<\\pi$，$\\cos\\frac{\\alpha}{2}=\\frac{\\sqrt{5}}{5}$，则 $\\sin\\left(\\alpha-\\frac{\\pi}{4}\\right)=$（ ）",
+      "options": [
+        "$\\frac{\\sqrt{2}}{10}$",
+        "$\\frac{\\sqrt{2}}{5}$",
+        "$\\frac{3\\sqrt{2}}{10}$",
+        "$\\frac{7\\sqrt{2}}{10}$"
+      ],
+      "answer": "D",
+      "explanation": "由二倍角公式 $\\cos\\alpha=2\\cos^2\\frac{\\alpha}{2}-1=2\\times\\frac{1}{5}-1=-\\frac{3}{5}$。因为 $0<\\alpha<\\pi$ 且 $\\cos\\alpha<0$，所以 $\\frac{\\pi}{2}<\\alpha<\\pi$，$\\sin\\alpha=\\sqrt{1-\\cos^2\\alpha}=\\frac{4}{5}$。于是 $\\sin\\left(\\alpha-\\frac{\\pi}{4}\\right)=\\sin\\alpha\\cos\\frac{\\pi}{4}-\\cos\\alpha\\sin\\frac{\\pi}{4}=\\frac{4}{5}\\cdot\\frac{\\sqrt{2}}{2}-\\left(-\\frac{3}{5}\\right)\\cdot\\frac{\\sqrt{2}}{2}=\\frac{7\\sqrt{2}}{10}$。故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 9,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-geo",
+        "kp-seq-sum"
+      ],
+      "slot": "gz-multi",
+      "stem": "记 $S_n$ 为等比数列 $\\{a_n\\}$ 的前 $n$ 项和，$q$ 为 $\\{a_n\\}$ 的公比，$q>0$，若 $S_3=7$，$a_3=1$，则（ ）",
+      "options": [
+        "$q=\\frac{1}{2}$",
+        "$a_5=\\frac{1}{9}$",
+        "$S_5=8$",
+        "$a_n+S_n=8$"
+      ],
+      "answer": "AD",
+      "explanation": "由 $a_3=a_1q^2=1$，$S_3=a_1+a_1q+a_1q^2=7$，得 $a_1=\\frac{1}{q^2}$，代入得 $\\frac{1}{q^2}+\\frac{1}{q}+1=7$，即 $6q^2-q-1=0$，解得 $q=\\frac{1}{2}$ 或 $q=-\\frac{1}{3}$（舍去，因 $q>0$），故 $a_1=4$，A 正确。$a_5=a_1q^4=4\\times\\frac{1}{16}=\\frac{1}{4}$，B 错误。$S_5=\\frac{4\\left(1-\\frac{1}{32}\\right)}{1-\\frac{1}{2}}=\\frac{31}{4}$，C 错误。$a_n=4\\left(\\frac{1}{2}\\right)^{n-1}=2^{3-n}$，$S_n=\\frac{4\\left(1-\\frac{1}{2^n}\\right)}{1-\\frac{1}{2}}=8-2^{3-n}$，故 $a_n+S_n=8$，D 正确。故选 AD。",
+      "figureNote": ""
+    },
+    {
+      "no": 10,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-func-props",
+        "kp-deriv-mono"
+      ],
+      "slot": "gz-multi",
+      "stem": "已知 $f(x)$ 是定义在 $\\mathbb{R}$ 上的奇函数，且当 $x>0$ 时，$f(x)=(x^2-3)e^x+2$，则（ ）",
+      "options": [
+        "$f(0)=0$",
+        "当 $x<0$ 时，$f(x)=-(x^2-3)e^{-x}-2$",
+        "$f(x)\\ge 2$ 当且仅当 $x\\ge\\sqrt{3}$",
+        "$x=-1$ 是 $f(x)$ 的极大值点"
+      ],
+      "answer": "ABD",
+      "explanation": "A：$f(x)$ 是定义在 $\\mathbb{R}$ 上的奇函数，故 $f(0)=0$，正确。B：当 $x<0$ 时，$-x>0$，$f(x)=-f(-x)=-\\left[((-x)^2-3)e^{-x}+2\\right]=-(x^2-3)e^{-x}-2$，正确。C：取 $x=-1$，$f(-1)=-(1-3)e-2=2e-2>2$，故 C 错误。D：当 $x<0$ 时，$f(x)=(3-x^2)e^{-x}-2$，$f'(x)=-(3-x^2)e^{-x}-2xe^{-x}=(x^2-2x-3)e^{-x}=(x-3)(x+1)e^{-x}$。当 $x\\in(-\\infty,-1)$ 时 $f'(x)>0$，$f(x)$ 递增；当 $x\\in(-1,0)$ 时 $f'(x)<0$，$f(x)$ 递减，故 $x=-1$ 是极大值点，正确。故选 ABD。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "multi",
+      "score": 6,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-hyperbola",
+        "kp-conic-fixed"
+      ],
+      "slot": "gz-multi",
+      "stem": "双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1\\ (a>0,b>0)$ 的左、右焦点分别是 $F_1,F_2$，左、右顶点分别为 $A_1,A_2$，以 $F_1F_2$ 为直径的圆与 $C$ 的一条渐近线交于 $M,N$ 两点，且 $\\angle NA_1M=\\frac{5\\pi}{6}$，则（ ）",
+      "options": [
+        "$\\angle A_1MA_2=\\frac{\\pi}{6}$",
+        "$|MA_1|=2|MA_2|$",
+        "$C$ 的离心率为 $\\sqrt{13}$",
+        "当 $a=\\sqrt{2}$ 时，四边形 $NA_1MA_2$ 的面积为 $8\\sqrt{3}$"
+      ],
+      "answer": "ACD",
+      "explanation": "不妨设渐近线 $y=\\frac{b}{a}x$，$M$ 在第一象限，$N$ 在第三象限。A：由双曲线对称性，$A_1MA_2N$ 为平行四边形，故 $\\angle A_1MA_2=\\pi-\\frac{5\\pi}{6}=\\frac{\\pi}{6}$，正确。B：$M$ 在以 $F_1F_2$ 为直径的圆上，$|OM|=c$，设 $M(x_0,y_0)$，由 $x_0^2+y_0^2=c^2$ 及 $y_0=\\frac{b}{a}x_0$ 得 $M(a,b)$，故 $MA_2\\perp A_1A_2$，$|MA_2|=b$。在直角三角形 $A_1MA_2$ 中，$\\angle A_1MA_2=\\frac{\\pi}{6}$，$|A_1A_2|=2a$，故 $|MA_1|=\\frac{2a}{\\sin\\frac{\\pi}{6}}=4a$，$|MA_2|=2a\\cot\\frac{\\pi}{6}=2\\sqrt{3}a$，即 $|MA_1|=\\frac{2\\sqrt{3}}{3}|MA_2|$，B 错误。C：由 $b=2\\sqrt{3}a$，得 $e=\\sqrt{1+\\frac{b^2}{a^2}}=\\sqrt{1+12}=\\sqrt{13}$，正确。D：当 $a=\\sqrt{2}$ 时，$b=2\\sqrt{6}$，四边形 $NA_1MA_2$ 面积 $=2S_{\\triangle MA_1A_2}=2\\times\\frac{1}{2}\\times 2a\\times b=2\\sqrt{2}\\times 2\\sqrt{6}=8\\sqrt{3}$，正确。故选 ACD。",
+      "figureNote": "以 $F_1F_2$ 为直径的圆与双曲线的一条渐近线交于 $M,N$ 两点，$M$ 在第一象限，$N$ 在第三象限，$A_1,A_2$ 为双曲线左、右顶点。"
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-vector"
+      ],
+      "slot": "gz-fill-basic",
+      "stem": "已知平面向量 $\\vec{a}=(x,1)$，$\\vec{b}=(x-1,2x)$，若 $\\vec{a}\\perp(\\vec{a}-\\vec{b})$，则 $|\\vec{a}|=$______。",
+      "options": [],
+      "answer": "$\\sqrt{2}$",
+      "explanation": "$\\vec{a}-\\vec{b}=(x,1)-(x-1,2x)=(1,1-2x)$。由 $\\vec{a}\\perp(\\vec{a}-\\vec{b})$ 得 $\\vec{a}\\cdot(\\vec{a}-\\vec{b})=x\\cdot 1+1\\cdot(1-2x)=0$，即 $1-x=0$，解得 $x=1$。故 $\\vec{a}=(1,1)$，$|\\vec{a}|=\\sqrt{1^2+1^2}=\\sqrt{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 13,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-deriv-basic",
+        "kp-deriv-mono"
+      ],
+      "slot": "gz-fill-basic",
+      "stem": "若 $x=2$ 是函数 $f(x)=(x-1)(x-2)(x-a)$ 的极值点，则 $f(0)=$______。",
+      "options": [],
+      "answer": "$-4$",
+      "explanation": "$f'(x)=(x-2)(x-a)+(x-1)(x-a)+(x-1)(x-2)$。由 $x=2$ 是极值点得 $f'(2)=0$，即 $0+0+(2-1)(2-a)=0$，解得 $a=2$。此时 $f(x)=(x-1)(x-2)^2$，$f'(x)=(x-2)^2+2(x-1)(x-2)=(x-2)(3x-4)$，当 $x\\in(-\\infty,\\frac{4}{3})$ 时 $f'(x)>0$，当 $x\\in(\\frac{4}{3},2)$ 时 $f'(x)<0$，当 $x\\in(2,+\\infty)$ 时 $f'(x)>0$，故 $x=2$ 为极小值点，符合题意。所以 $f(0)=(-1)(-2)(-2)=-4$。",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-solid-basic"
+      ],
+      "slot": "gz-fill-hard",
+      "stem": "一个底面半径为 $4\\,\\mathrm{cm}$、高为 $9\\,\\mathrm{cm}$ 的封闭圆柱形容器（容器壁厚度忽略不计）内有两个半径相等的铁球，则铁球半径的最大值为 ______ $\\mathrm{cm}$。",
+      "options": [],
+      "answer": "2.5",
+      "explanation": "设铁球半径为 $r$（$r<4$）。两球在圆柱内取最大半径时，两球相切，且分别与圆柱的上下底面及侧面相切。取过两球心与圆柱轴的截面：截面为宽 $8$、高 $9$ 的矩形，两球截面为两个半径 $r$ 的圆，两圆心水平距离为 $8-2r$，竖直距离为 $9-2r$，两圆外切故圆心距为 $2r$。于是 $(2r)^2=(8-2r)^2+(9-2r)^2$，化简得 $4r^2-68r+145=0$，即 $(2r-5)(2r-29)=0$，解得 $r=\\frac{5}{2}$ 或 $r=\\frac{29}{2}$。因 $r<4$，故 $r=2.5$。",
+      "figureNote": "圆柱轴截面为矩形（宽8、高9），内有两个半径相等的圆分别与上下底及侧壁相切且两圆外切。"
+    },
+    {
+      "no": 15,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "gz-sol-15",
+      "stem": "已知函数 $f(x)=\\cos(2x+\\varphi)$（$0\\le\\varphi<\\pi$），$f(0)=\\frac{1}{2}$。\n(1) 求 $\\varphi$；\n(2) 设函数 $g(x)=f(x)+f\\left(x-\\frac{\\pi}{6}\\right)$，求 $g(x)$ 的值域和单调区间。",
+      "options": [],
+      "answer": "(1) $\\varphi=\\frac{\\pi}{3}$；(2) 值域 $[-\\sqrt{3},\\sqrt{3}]$，单调递减区间 $\\left[-\\frac{\\pi}{12}+k\\pi,\\frac{5\\pi}{12}+k\\pi\\right]$，单调递增区间 $\\left[\\frac{5\\pi}{12}+k\\pi,\\frac{11\\pi}{12}+k\\pi\\right]$（$k\\in\\mathbb{Z}$）",
+      "explanation": "(1) 由 $f(0)=\\cos\\varphi=\\frac{1}{2}$ 且 $0\\le\\varphi<\\pi$，得 $\\varphi=\\frac{\\pi}{3}$。\n(2) $f(x)=\\cos\\left(2x+\\frac{\\pi}{3}\\right)$，故 $g(x)=\\cos\\left(2x+\\frac{\\pi}{3}\\right)+\\cos 2x=\\frac{1}{2}\\cos 2x-\\frac{\\sqrt{3}}{2}\\sin 2x+\\cos 2x=\\frac{3}{2}\\cos 2x-\\frac{\\sqrt{3}}{2}\\sin 2x=\\sqrt{3}\\cos\\left(2x+\\frac{\\pi}{6}\\right)$。所以值域为 $[-\\sqrt{3},\\sqrt{3}]$。\n令 $2k\\pi\\le 2x+\\frac{\\pi}{6}\\le\\pi+2k\\pi$，得 $-\\frac{\\pi}{12}+k\\pi\\le x\\le\\frac{5\\pi}{12}+k\\pi$，为单调递减区间；\n令 $\\pi+2k\\pi\\le 2x+\\frac{\\pi}{6}\\le 2\\pi+2k\\pi$，得 $\\frac{5\\pi}{12}+k\\pi\\le x\\le\\frac{11\\pi}{12}+k\\pi$，为单调递增区间（$k\\in\\mathbb{Z}$）。",
+      "figureNote": ""
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-ellipse",
+        "kp-conic-line"
+      ],
+      "slot": "gz-sol-16",
+      "stem": "已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\\frac{\\sqrt{2}}{2}$，长轴长为 $4$。\n(1) 求 $C$ 的方程；\n(2) 过点 $(0,2)$ 的直线 $l$ 与 $C$ 交于 $A,B$ 两点，$O$ 为坐标原点，若 $\\triangle OAB$ 的面积为 $\\sqrt{2}$，求 $|AB|$。",
+      "options": [],
+      "answer": "(1) $\\frac{x^2}{4}+\\frac{y^2}{2}=1$；(2) $|AB|=\\sqrt{5}$",
+      "explanation": "(1) 长轴长 $2a=4$，得 $a=2$；离心率 $e=\\frac{c}{a}=\\frac{\\sqrt{2}}{2}$，得 $c=\\sqrt{2}$，故 $b^2=a^2-c^2=2$，椭圆方程为 $\\frac{x^2}{4}+\\frac{y^2}{2}=1$。\n(2) 直线 $l$ 过 $(0,2)$ 且斜率不为 $0$，设 $l:x=t(y-2)$，$A(x_1,y_1),B(x_2,y_2)$。代入 $x^2+2y^2=4$ 得 $(t^2+2)y^2-4t^2y+4t^2-4=0$，$\\Delta=4(8-4t^2)>0$，即 $-\\sqrt{2}<t<\\sqrt{2}$。\n$y_1+y_2=\\frac{4t^2}{t^2+2}$，$y_1y_2=\\frac{4t^2-4}{t^2+2}$。\n$S_{\\triangle OAB}=\\frac{1}{2}\\cdot|2t|\\cdot|y_1-y_2|=|t|\\sqrt{(y_1+y_2)^2-4y_1y_2}=\\frac{|t|\\sqrt{32-16t^2}}{t^2+2}=\\sqrt{2}$，解得 $t^2=\\frac{2}{3}$。\n于是 $|AB|=\\sqrt{1+t^2}\\,|y_1-y_2|=\\sqrt{\\frac{5}{3}}\\cdot\\frac{\\sqrt{32-16\\cdot\\frac{2}{3}}}{\\frac{2}{3}+2}=\\sqrt{5}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-solid-par",
+        "kp-space-vec"
+      ],
+      "slot": "gz-sol-17",
+      "stem": "如图，在四边形 $ABCD$ 中，$AB\\parallel CD$，$\\angle DAB=90^\\circ$，$F$ 为 $CD$ 的中点，点 $E$ 在 $AB$ 上，$EF\\parallel AD$，$AB=3AD$，$CD=2AD$。将四边形 $EFDA$ 沿 $EF$ 翻折至四边形 $EFD'A'$，使得面 $EFD'A'$ 与面 $EFCB$ 所成的二面角为 $60^\\circ$。\n(1) 证明：$A'B\\parallel$ 平面 $CD'F$；\n(2) 求面 $BCD'$ 与面 $EFD'A'$ 所成的二面角的正弦值。",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) $\\frac{\\sqrt{42}}{7}$",
+      "explanation": "(1) 设 $AD=1$，则 $AB=3$，$CD=2$，$DF=1$。由 $EF\\parallel AD$，$AB\\parallel CD$ 知 $AEFD$ 为平行四边形，故 $AE\\parallel DF$，翻折后 $A'E\\parallel D'F$，又 $D'F\\subset$ 平面 $CD'F$，$A'E\\not\\subset$ 平面 $CD'F$，故 $A'E\\parallel$ 平面 $CD'F$。又 $FC\\parallel EB$，$FC\\subset$ 平面 $CD'F$，$EB\\not\\subset$ 平面 $CD'F$，故 $EB\\parallel$ 平面 $CD'F$。$A'E\\cap EB=E$，故平面 $A'EB\\parallel$ 平面 $CD'F$，又 $A'B\\subset$ 平面 $A'EB$，所以 $A'B\\parallel$ 平面 $CD'F$。\n(2) 由 $\\angle DAB=90^\\circ$ 得 $AD\\perp AB$，又 $AB\\parallel FC$，$EF\\parallel AD$，故 $EF\\perp FC$。以 $F$ 为原点，$FE$、$FC$ 及垂直于平面 $EFCB$ 的直线分别为 $x,y,z$ 轴建系。由 $D'F\\perp EF$，$CF\\perp EF$，二面角为 $60^\\circ$，得 $\\angle D'FC=60^\\circ$。\n各点坐标：$F(0,0,0)$，$E(1,0,0)$，$B(1,2,0)$，$C(0,1,0)$，$D'\\left(0,\\frac{1}{2},\\frac{\\sqrt{3}}{2}\\right)$。\n$\\overrightarrow{BC}=(-1,-1,0)$，$\\overrightarrow{CD'}=\\left(0,-\\frac{1}{2},\\frac{\\sqrt{3}}{2}\\right)$。设平面 $BCD'$ 的法向量 $\\vec n=(x,y,z)$，由 $\\vec n\\cdot\\overrightarrow{BC}=0$，$\\vec n\\cdot\\overrightarrow{CD'}=0$ 得 $-x-y=0$，$-\\frac{1}{2}y+\\frac{\\sqrt{3}}{2}z=0$，取 $y=\\sqrt{3}$，得 $\\vec n=(-\\sqrt{3},\\sqrt{3},1)$。\n$\\overrightarrow{FE}=(1,0,0)$，$\\overrightarrow{FD'}=\\left(0,\\frac{1}{2},\\frac{\\sqrt{3}}{2}\\right)$。设平面 $EFD'A'$ 的法向量 $\\vec m=(x_1,y_1,z_1)$，由 $\\vec m\\cdot\\overrightarrow{FE}=0$，$\\vec m\\cdot\\overrightarrow{FD'}=0$ 得 $x_1=0$，$\\frac{1}{2}y_1+\\frac{\\sqrt{3}}{2}z_1=0$，取 $y_1=\\sqrt{3}$，得 $\\vec m=(0,\\sqrt{3},-1)$。\n$\\cos\\langle\\vec m,\\vec n\\rangle=\\frac{|\\vec m\\cdot\\vec n|}{|\\vec m||\\vec n|}=\\frac{|0+3-1|}{\\sqrt{4}\\cdot\\sqrt{7}}=\\frac{1}{\\sqrt{7}}$，故二面角的正弦值为 $\\sqrt{1-\\frac{1}{7}}=\\frac{\\sqrt{42}}{7}$。",
+      "figureNote": "原图为直角梯形ABCD（AB∥CD，∠DAB=90°，F为CD中点，E在AB上且EF∥AD），沿EF翻折四边形EFDA至EFD'A'，使面EFD'A'与面EFCB成60°二面角。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 17,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-deriv-zero",
+        "kp-deriv-proof"
+      ],
+      "slot": "gz-sol-18",
+      "stem": "已知函数 $f(x)=\\ln(1+x)-x+\\frac{1}{2}x^2-kx^3$，其中 $0<k<\\frac{1}{3}$。\n(1) 证明：$f(x)$ 在区间 $(0,+\\infty)$ 存在唯一的极值点和唯一的零点；\n(2) 设 $x_1,x_2$ 分别为 $f(x)$ 在区间 $(0,+\\infty)$ 的极值点和零点。\n(i) 设函数 $g(t)=f(x_1+t)-f(x_1-t)$，证明：$g(t)$ 在区间 $(0,x_1)$ 单调递减；\n(ii) 比较 $2x_1$ 与 $x_2$ 的大小，并证明你的结论。",
+      "options": [],
+      "answer": "(1) 证明见解析；(2)(i) 证明见解析；(ii) $2x_1>x_2$，证明见解析",
+      "explanation": "(1) $f'(x)=\\frac{1}{1+x}-1+x-3kx^2=\\frac{x^2}{1+x}-3kx^2=x^2\\left(\\frac{1}{1+x}-3k\\right)$。令 $h(x)=\\frac{1}{1+x}-3k$（$x>0$），$h'(x)=-\\frac{1}{(1+x)^2}<0$，故 $h(x)$ 在 $(0,+\\infty)$ 单调递减，且 $h(0)=1-3k>0$，$h(x)\\to-3k<0$（$x\\to+\\infty$），故存在唯一 $x_1=\\frac{1}{3k}-1>0$ 使 $h(x_1)=0$。当 $x\\in(0,x_1)$ 时 $f'(x)>0$，$f(x)$ 递增；当 $x\\in(x_1,+\\infty)$ 时 $f'(x)<0$，$f(x)$ 递减，故 $x_1$ 是唯一极值点（极大值点）。\n又 $f(0)=0$，且 $x\\to+\\infty$ 时 $\\frac{1}{2}x^2-kx^3=\\frac{1}{2}x^2(1-2kx)<0$，而 $\\ln(1+x)-x<0$，故 $x\\to+\\infty$ 时 $f(x)<0$。由 $f$ 在 $(0,x_1)$ 递增且 $f(0)=0$ 知 $f(x_1)>0$，再由 $f$ 在 $(x_1,+\\infty)$ 递减且趋于 $-\\infty$，知存在唯一 $x_2\\in(x_1,+\\infty)$ 使 $f(x_2)=0$。\n(2)(i) 由 $x_1+1=\\frac{1}{3k}$，$f'(x)=x^2\\left(\\frac{1}{1+x}-\\frac{1}{1+x_1}\\right)$。$g'(t)=f'(x_1+t)+f'(x_1-t)$（注意 $g(t)=f(x_1+t)-f(x_1-t)$，求导得 $f'(x_1+t)+f'(x_1-t)$）$=\\frac{-t(x_1+t)^2}{(x_1+t+1)(x_1+1)}+\\frac{t(x_1-t)^2}{(x_1-t+1)(x_1+1)}=\\frac{6kt^2(t^2-x_1^2-2x_1)}{(1+x_1)^2-t^2}$。因 $k>0$，$t\\in(0,x_1)$，故 $t^2-x_1^2-2x_1<0$，$(1+x_1)^2-t^2>0$，所以 $g'(t)<0$，$g(t)$ 在 $(0,x_1)$ 单调递减。\n(ii) 由(i) $g(t)$ 在 $(0,x_1)$ 递减，故 $g(0)>g(x_1)$，即 $0>f(2x_1)-f(0)=f(2x_1)$。又 $f(x_2)=0$，且 $f$ 在 $(x_1,+\\infty)$ 单调递减，$x_2\\in(x_1,+\\infty)$，由 $f(2x_1)<f(x_2)$ 得 $2x_1>x_2$。",
+      "figureNote": ""
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 17,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-dist",
+        "kp-innovation"
+      ],
+      "slot": "gz-sol-19",
+      "stem": "甲、乙两人进行乒乓球练习，每个球胜者得 $1$ 分，负者得 $0$ 分。设每个球甲胜的概率为 $p$（$\\frac{1}{2}<p<1$），乙胜的概率为 $q$，$p+q=1$，且各球的胜负相互独立。对正整数 $k\\ge2$，记 $p_k$ 为打完 $k$ 个球后甲比乙至少多得 $2$ 分的概率，$q_k$ 为打完 $k$ 个球后乙比甲至少多得 $2$ 分的概率。\n(1) 求 $p_3,p_4$（用 $p$ 表示）；\n(2) 若 $\\frac{p_4-p_3}{q_4-q_3}=4$，求 $p$；\n(3) 证明：对任意正整数 $m$，$p_{2m+1}-q_{2m+1}<p_{2m}-q_{2m}<p_{2m+2}-q_{2m+2}$。",
+      "options": [],
+      "answer": "(1) $p_3=p^3$，$p_4=p^3(4-3p)$；(2) $p=\\frac{2}{3}$；(3) 证明见解析",
+      "explanation": "(1) $p_3$：打完3球甲至少多得2分，只能甲全胜，$p_3=p^3$。$p_4$：甲胜3场或4场，$p_4=C_4^3p^3q+C_4^4p^4=4p^3(1-p)+p^4=p^3(4-3p)$。\n(2) 同理 $q_3=q^3$，$q_4=q^3(4-3q)$。$\\frac{p_4-p_3}{q_4-q_3}=\\frac{3p^3(1-p)}{3q^3(1-q)}=\\frac{p^3q}{q^3p}=\\left(\\frac{p}{q}\\right)^2=4$，故 $p=2q=2(1-p)$，解得 $p=\\frac{2}{3}$。\n(3) 记 $p_{2m}=\\sum_{k=0}^{m-1}C_{2m}^kp^{2m-k}q^k$，$p_{2m+1}=\\sum_{k=0}^{m-1}C_{2m+1}^kp^{2m+1-k}q^k$。利用 $C_{2m+1}^k=C_{2m}^k+C_{2m}^{k-1}$ 及 $1-p=q$ 化简得 $p_{2m}-p_{2m+1}=C_{2m}^{m-1}p^{m+1}q^m$；同理 $p_{2m+2}-p_{2m+1}=C_{2m+1}^mp^{m+2}q^m$。对称地 $q_{2m}-q_{2m+1}=C_{2m}^{m-1}q^{m+1}p^m$，$q_{2m+2}-q_{2m+1}=C_{2m+1}^mq^{m+2}p^m$。\n因 $p>q$，$p_{2m}-p_{2m+1}=p\\cdot C_{2m}^{m-1}p^mq^m>q\\cdot C_{2m}^{m-1}p^mq^m=q_{2m}-q_{2m+1}$，即 $p_{2m+1}-q_{2m+1}<p_{2m}-q_{2m}$。\n又 $p_{2m+2}-p_{2m}=(p_{2m+2}-p_{2m+1})-(p_{2m}-p_{2m+1})=C_{2m+1}^mp^{m+2}q^m-C_{2m}^{m-1}p^{m+1}q^m=\\frac{(2m+1)!}{m!(m+1)!}p^mq^m\\cdot p\\left(p-\\frac{m}{2m+1}\\right)$，同理 $q_{2m+2}-q_{2m}=\\frac{(2m+1)!}{m!(m+1)!}p^mq^m\\cdot q\\left(q-\\frac{m}{2m+1}\\right)$。两式作差，因 $p\\left(p-\\frac{m}{2m+1}\\right)-q\\left(q-\\frac{m}{2m+1}\\right)=(p-q)\\left(p+q-\\frac{m}{2m+1}\\right)=(p-q)\\cdot\\frac{m+1}{2m+1}>0$，故 $p_{2m+2}-p_{2m}>q_{2m+2}-q_{2m}$，即 $p_{2m}-q_{2m}<p_{2m+2}-q_{2m+2}$。综上得证。",
+      "figureNote": ""
+    }
+  ]
+}

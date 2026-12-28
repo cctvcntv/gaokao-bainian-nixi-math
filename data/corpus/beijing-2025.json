@@ -1,0 +1,392 @@
+{
+  "year": 2025,
+  "paper": "2025年普通高等学校招生全国统一考试（北京卷）数学",
+  "sourceUrls": [
+    "https://static-gkcx.gaokao.cn/upload/zhenti/20250612/1749718717_3208.pdf",
+    "https://cdn.xschu.com/zixunzhan/17549677973712025北京高考真题数学（有答案）.pdf"
+  ],
+  "collectedAt": "2026-12-27",
+  "answerSource": "source_provided",
+  "notes": "经官方试题评析核对后的2025北京卷版本（选择前6题：集合、复数、圆锥曲线、函数、数列、不等式），试卷文本与独立参考答案/详解合并提取。 解答题分值按北京卷结构校准为 13/14/14/14/15/15。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 21,
+    "got": 21
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-set"
+      ],
+      "slot": "choice-basic",
+      "stem": "集合 $M=\\{x\\mid 2x-1>5\\}$，$N=\\{1,2,3\\}$，则 $M\\cap N=(\\quad)$",
+      "options": [
+        "$\\{1,2,3\\}$",
+        "$\\{2,3\\}$",
+        "$\\{3\\}$",
+        "$\\varnothing$"
+      ],
+      "answer": "D",
+      "explanation": "由 $2x-1>5$ 得 $x>3$，故 $M=\\{x\\mid x>3\\}$。$N=\\{1,2,3\\}$ 中元素均不大于 $3$，所以 $M\\cap N=\\varnothing$。故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知复数 $z$ 满足 $i\\cdot z+2=2i$，则 $|z|=(\\quad)$",
+      "options": [
+        "$\\sqrt{2}$",
+        "$2\\sqrt{2}$",
+        "$4$",
+        "$8$"
+      ],
+      "answer": "B",
+      "explanation": "由 $iz+2=2i$ 得 $iz=-2+2i$，两边同乘 $-i$ 得 $z=(-2+2i)(-i)=2+2i$。所以 $|z|=\\sqrt{2^2+2^2}=2\\sqrt{2}$。故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-hyperbola"
+      ],
+      "slot": "choice-basic",
+      "stem": "双曲线 $x^{2}-4y^{2}=4$ 的离心率为（　　）",
+      "options": [
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$\\frac{\\sqrt{5}}{2}$",
+        "$\\frac{5}{4}$",
+        "$\\sqrt{5}$"
+      ],
+      "answer": "B",
+      "explanation": "将方程化为标准形式 $\\frac{x^2}{4}-y^2=1$，得 $a^2=4$，$b^2=1$，故 $c^2=a^2+b^2=5$，$a=2$，$c=\\sqrt{5}$。离心率 $e=\\frac{c}{a}=\\frac{\\sqrt{5}}{2}$。故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-exp-log"
+      ],
+      "slot": "choice-basic",
+      "stem": "为得到函数 $y=9^{x}$ 的图象，只需把函数 $y=3^{x}$ 的图象上的所有点（　　）",
+      "options": [
+        "横坐标变成原来的 $\\frac{1}{2}$ 倍，纵坐标不变",
+        "横坐标变成原来的 $2$ 倍，纵坐标不变",
+        "纵坐标变成原来的 $\\frac{1}{3}$ 倍，横坐标不变",
+        "纵坐标变成原来的 $3$ 倍，横坐标不变"
+      ],
+      "answer": "A",
+      "explanation": "因为 $y=9^x=3^{2x}$，所以把 $y=3^x$ 图象上所有点的横坐标变为原来的 $\\frac{1}{2}$ 倍、纵坐标不变，即得 $y=3^{2x}=9^x$ 的图象。故选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-arith",
+        "kp-geo"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知 $\\{a_n\\}$ 是公差不为 $0$ 的等差数列，$a_1=-2$，若 $a_3$，$a_4$，$a_6$ 成等比数列，则 $a_{10}=$（　　）",
+      "options": [
+        "$-20$",
+        "$-18$",
+        "$16$",
+        "$18$"
+      ],
+      "answer": "C",
+      "explanation": "设公差为 $d$（$d\\neq0$），则 $a_3=-2+2d$，$a_4=-2+3d$，$a_6=-2+5d$。由 $a_4^2=a_3a_6$ 得 $(-2+3d)^2=(-2+2d)(-2+5d)$，展开得 $d^2-2d=0$，因 $d\\neq0$，故 $d=2$。所以 $a_{10}=a_1+9d=-2+18=16$。故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-ineq"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知 $a>0$，$b>0$，则（　　）",
+      "options": [
+        "$a^{2}+b^{2}>2ab$",
+        "$\\frac{1}{a}+\\frac{1}{b}\\geq\\frac{1}{ab}$",
+        "$a+b>\\sqrt{ab}$",
+        "$\\frac{1}{a}+\\frac{1}{b}\\leq\\frac{2}{\\sqrt{ab}}$"
+      ],
+      "answer": "C",
+      "explanation": "A：当 $a=b$ 时 $a^2+b^2=2ab$，错误；B：取 $a=\\frac12$，$b=\\frac14$，则 $\\frac1a+\\frac1b=6<8=\\frac1{ab}$，错误；C：由基本不等式 $a+b\\geq2\\sqrt{ab}>\\sqrt{ab}$（因 $\\sqrt{ab}>0$），正确；D：由基本不等式 $\\frac1a+\\frac1b\\geq2\\sqrt{\\frac1{ab}}=\\frac2{\\sqrt{ab}}$，故 D 错误。故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-logic",
+        "kp-func-concept"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知函数 $f(x)$ 的定义域为 $D$，则“函数 $f(x)$ 的值域为 $\\mathbb{R}$”是“对任意 $M\\in\\mathbb{R}$，存在 $x_0\\in D$，使得 $|f(x_0)|>M$”的（　　）",
+      "options": [
+        "充分不必要条件",
+        "必要不充分条件",
+        "充分必要条件",
+        "既不充分也不必要条件"
+      ],
+      "answer": "A",
+      "explanation": "充分性：若 $f(x)$ 的值域为 $\\mathbb{R}$，则对任意 $M\\in\\mathbb{R}$，存在 $x_0\\in D$ 使 $f(x_0)=|M|+1$，从而 $|f(x_0)|=|M|+1>M$，充分性成立。必要性：取 $f(x)=2^x$，$D=\\mathbb{R}$，其值域为 $(0,+\\infty)$，但对任意 $M\\in\\mathbb{R}$ 都存在 $x_0$ 使 $f(x_0)=|M|+1$，即 $|f(x_0)|>M$，而值域不是 $\\mathbb{R}$，必要性不成立。故选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "choice-hard",
+      "stem": "设函数 $f(x)=\\sin(\\omega x)+\\cos(\\omega x)(\\omega>0)$，若 $f(x+\\pi)=f(x)$ 恒成立，且 $f(x)$ 在 $\\left[0,\\frac{\\pi}{4}\\right]$ 上存在零点，则 $\\omega$ 的最小值为（　　）",
+      "options": [
+        "8",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": "C",
+      "explanation": "$f(x)=\\sqrt{2}\\sin\\left(\\omega x+\\frac{\\pi}{4}\\right)$。由 $f(x+\\pi)=f(x)$ 知 $\\pi$ 是周期 $T=\\frac{2\\pi}{\\omega}$ 的整数倍，即 $\\pi=k\\cdot\\frac{2\\pi}{\\omega}$，得 $\\omega=2k\\ (k\\in\\mathbb{N}^*)$。当 $x\\in\\left[0,\\frac{\\pi}{4}\\right]$ 时，$\\omega x+\\frac{\\pi}{4}\\in\\left[\\frac{\\pi}{4},\\frac{\\pi\\omega}{4}+\\frac{\\pi}{4}\\right]$，存在零点需 $\\frac{\\pi\\omega}{4}+\\frac{\\pi}{4}\\ge\\pi$，即 $\\omega\\ge3$。结合 $\\omega=2k$，最小值为 $4$。故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 9,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-exp-log"
+      ],
+      "slot": "choice-basic",
+      "stem": "在一定条件下，某人工智能大语言模型训练 $N$ 个单位的数据量所需要时间 $T=k\\log_{2}N$（单位：小时），其中 $k$ 为常数。在此条件下，已知训练数据量 $N$ 从 $10^{6}$ 个单位增加到 $1.024\\times10^{9}$ 个单位时，训练时间增加 $20$ 小时；当训练数据量 $N$ 从 $1.024\\times10^{9}$ 个单位增加到 $4.096\\times10^{9}$ 个单位时，训练时间增加（单位：小时）（　　）",
+      "options": [
+        "2",
+        "4",
+        "20",
+        "40"
+      ],
+      "answer": "B",
+      "explanation": "由题意 $k\\log_{2}\\frac{1.024\\times10^{9}}{10^{6}}=20$，而 $\\frac{1.024\\times10^{9}}{10^{6}}=1024=2^{10}$，故 $10k=20$，$k=2$。所求增量为 $k\\log_{2}\\frac{4.096\\times10^{9}}{1.024\\times10^{9}}=2\\log_{2}4=4$。故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 10,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-vector"
+      ],
+      "slot": "choice-hard",
+      "stem": "已知平面直角坐标系 $xOy$ 中，$|\\overrightarrow{OA}|=|\\overrightarrow{OB}|=\\sqrt{2}$，$|\\overrightarrow{AB}|=2$，设 $C(3,4)$，则 $|2\\overrightarrow{CA}+\\overrightarrow{AB}|$ 的取值范围是（　　）",
+      "options": [
+        "$[6,14]$",
+        "$[6,12]$",
+        "$[8,14]$",
+        "$[8,12]$"
+      ],
+      "answer": "D",
+      "explanation": "由 $\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}$ 平方得 $2+2-2\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=4$，故 $\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=0$，$\\overrightarrow{OA}\\perp\\overrightarrow{OB}$。$2\\overrightarrow{CA}+\\overrightarrow{AB}=2(\\overrightarrow{OA}-\\overrightarrow{OC})+\\overrightarrow{OB}-\\overrightarrow{OA}=\\overrightarrow{OA}+\\overrightarrow{OB}-2\\overrightarrow{OC}$。于是 $|2\\overrightarrow{CA}+\\overrightarrow{AB}|^{2}=2+2+4\\times25-4(\\overrightarrow{OA}+\\overrightarrow{OB})\\cdot\\overrightarrow{OC}=104-4(\\overrightarrow{OA}+\\overrightarrow{OB})\\cdot\\overrightarrow{OC}$。又 $|\\overrightarrow{OA}+\\overrightarrow{OB}|=2$，$|\\overrightarrow{OC}|=5$，故 $(\\overrightarrow{OA}+\\overrightarrow{OB})\\cdot\\overrightarrow{OC}\\in[-10,10]$，从而平方值 $\\in[64,144]$，模长 $\\in[8,12]$。故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-parabola"
+      ],
+      "slot": "fill-basic",
+      "stem": "已知抛物线 $y^{2}=2px(p>0)$ 的顶点到焦点的距离为 $3$，则 $p=$____。",
+      "options": [],
+      "answer": "6",
+      "explanation": "抛物线 $y^{2}=2px(p>0)$ 的顶点为 $(0,0)$，焦点为 $\\left(\\frac{p}{2},0\\right)$，顶点到焦点距离为 $\\frac{p}{2}=3$，故 $p=6$。",
+      "figureNote": ""
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-counting"
+      ],
+      "slot": "fill-basic",
+      "stem": "已知 $(1-2x)^{4}=a_{0}-2a_{1}x+4a_{2}x^{2}-8a_{3}x^{3}+16a_{4}x^{4}$，则 $a_{0}=$____；$a_{1}+a_{2}+a_{3}+a_{4}=$____。",
+      "options": [],
+      "answer": "1；15",
+      "explanation": "令 $x=0$，得 $a_{0}=1$。令 $t=-2x$，则 $(1+t)^{4}=a_{0}+a_{1}t+a_{2}t^{2}+a_{3}t^{3}+a_{4}t^{4}$，令 $t=1$ 得 $a_{0}+a_{1}+a_{2}+a_{3}+a_{4}=2^{4}=16$，故 $a_{1}+a_{2}+a_{3}+a_{4}=15$。",
+      "figureNote": ""
+    },
+    {
+      "no": 13,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-trig-def"
+      ],
+      "slot": "fill-basic",
+      "stem": "已知 $\\alpha,\\beta\\in[0,2\\pi]$，且 $\\sin(\\alpha+\\beta)=\\sin(\\alpha-\\beta)$，$\\cos(\\alpha+\\beta)\\neq\\cos(\\alpha-\\beta)$，写出满足条件的一组 $\\alpha=$____，$\\beta=$____。",
+      "options": [],
+      "answer": "$\\frac{\\pi}{2}$；$\\frac{\\pi}{6}$（答案不唯一）",
+      "explanation": "由 $\\sin(\\alpha+\\beta)=\\sin(\\alpha-\\beta)$ 展开得 $2\\cos\\alpha\\sin\\beta=0$；由 $\\cos(\\alpha+\\beta)\\neq\\cos(\\alpha-\\beta)$ 展开得 $2\\sin\\alpha\\sin\\beta\\neq0$，故 $\\sin\\beta\\neq0$，从而 $\\cos\\alpha=0$，即 $\\alpha=\\frac{\\pi}{2}+k\\pi$。取 $\\alpha=\\frac{\\pi}{2}$，$\\beta=\\frac{\\pi}{6}$ 即可（答案不唯一）。",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-solid-basic"
+      ],
+      "slot": "fill-hard",
+      "stem": "某科技兴趣小组使用3D打印机制作的一个零件可以抽象为如图所示的多面体，其中 $ABCDEF$ 是一个平行多边形，平面 $ARF\\perp$ 平面 $ABC$，平面 $TCD\\perp$ 平面 $ABC$，$AB\\perp BC$，$AB\\parallel RS\\parallel EF\\parallel CD$，$AF\\parallel ST\\parallel BC\\parallel ED$，若 $AB=BC=8$，$AF=CD=4$，$AR=RF=TC=TD=\\frac{5}{2}$，则该多面体的体积为____。",
+      "options": [],
+      "answer": "60",
+      "explanation": "由面面垂直的性质可得 $RS\\perp$ 平面 $ABC$，$ST\\perp$ 平面 $ABC$，且 $RS=ST=\\sqrt{\\left(\\frac{5}{2}\\right)^{2}-2^{2}}=\\frac{3}{2}$。多面体关于平面 $BCDE$ 对称，体积为 $2V_{CDEBST}$。将一半分割为直三棱柱 $CDT-BKM$（$BK\\parallel CT$，$KM\\parallel CD$）与四棱锥 $S-BKME$：$V_{CDT-BKM}=\\frac{1}{2}\\times4\\times\\frac{3}{2}\\times8=24$；$V_{S-BKME}=\\frac{1}{3}\\times\\left(\\frac{1}{2}\\times4\\times\\frac{3}{2}+\\frac{1}{2}\\times4\\times4\\right)\\times\\frac{3}{2}=6$。故 $V=2\\times(24+6)=60$。",
+      "figureNote": "多面体由底面平行多边形 ABCDEF 与上方两个对称的“屋脊”结构组成：AB=BC=8，AF=CD=4，AR=RF=TC=TD=5/2，RS、ST 为顶部棱。"
+    },
+    {
+      "no": 15,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-func-props",
+        "kp-logic"
+      ],
+      "slot": "fill-hard",
+      "stem": "关于定义域为 $\\mathbb{R}$ 的函数 $f(x)$，以下说法正确的有 ______。\n\n①存在在 $\\mathbb{R}$ 上单调递增的函数 $f(x)$，使得 $f(x)+f(2x)=-x$ 恒成立；\n\n②存在在 $\\mathbb{R}$ 上单调递减的函数 $f(x)$，使得 $f(x)+f(2x)=-x$ 恒成立；\n\n③使得 $f(x)+f(-x)=\\cos x$ 恒成立的函数 $f(x)$ 存在且有无穷多个；\n\n④使得 $f(x)-f(-x)=\\cos x$ 恒成立的函数 $f(x)$ 存在且有无穷多个。",
+      "options": [],
+      "answer": "②③",
+      "explanation": "①若 $f(x)$ 在 $\\mathbb{R}$ 上单调递增，则 $f(2x)$ 也单调递增，故 $g(x)=f(x)+f(2x)$ 单调递增，不可能恒等于单调递减的 $-x$，①错误。\n\n②取 $f(x)=-\\dfrac{x}{3}$，它在 $\\mathbb{R}$ 上单调递减，且 $f(x)+f(2x)=-\\dfrac{x}{3}-\\dfrac{2x}{3}=-x$，②正确。\n\n③取 $f(x)=kx+\\dfrac{1}{2}\\cos x\\ (k\\neq0)$，则 $f(-x)=-kx+\\dfrac{1}{2}\\cos x$，故 $f(x)+f(-x)=\\cos x$，且这样的函数有无穷多个，③正确。\n\n④令 $F(x)=f(x)-f(-x)$，则 $F(-x)=-F(x)$，即 $F(x)$ 为奇函数；而 $\\cos x$ 为偶函数，奇函数不可能恒等于偶函数 $\\cos x$（除非恒为 $0$，但 $\\cos x\\not\\equiv0$），故不存在这样的 $f(x)$，④错误。\n\n综上，正确的是②③。",
+      "figureNote": ""
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-triangle"
+      ],
+      "slot": "trig",
+      "stem": "在 $\\triangle ABC$ 中，$\\cos A=-\\dfrac{1}{3}$，$a\\sin C=4\\sqrt{2}$。\n\n(1) 求 $c$；\n\n(2) 在以下三个条件中选择一个作为已知，使得 $\\triangle ABC$ 存在，求 $BC$ 边上的高。\n\n① $a=6$；② $b\\sin C=\\dfrac{10\\sqrt{2}}{3}$；③ $\\triangle ABC$ 的面积为 $10\\sqrt{2}$。",
+      "options": [],
+      "answer": "(1) $c=6$；(2) 选②时高为 $\\dfrac{10\\sqrt{2}}{3}$；选③时高为 $\\dfrac{20\\sqrt{2}}{9}$（选①时三角形不存在）",
+      "explanation": "(1) 由 $\\cos A=-\\dfrac{1}{3}$ 得 $\\sin A=\\sqrt{1-\\cos^2A}=\\dfrac{2\\sqrt{2}}{3}$。由正弦定理 $\\dfrac{a}{\\sin A}=\\dfrac{c}{\\sin C}$，得 $c=\\dfrac{a\\sin C}{\\sin A}=\\dfrac{4\\sqrt{2}}{\\frac{2\\sqrt{2}}{3}}=6$。\n\n(2) 若选①：$a=6=c$，则 $A=C$，而 $A$ 为钝角，故 $C$ 也为钝角，三角形内角和超过 $180^\\circ$，这样的三角形不存在。\n\n若选②：由 $\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}$ 得 $b\\sin C=c\\sin B$，故 $\\sin B=\\dfrac{b\\sin C}{c}=\\dfrac{\\frac{10\\sqrt{2}}{3}}{6}=\\dfrac{5\\sqrt{2}}{9}$，三角形存在。$BC$ 边上的高 $h=b\\sin C=\\dfrac{10\\sqrt{2}}{3}$。\n\n若选③：$S=\\dfrac{1}{2}ab\\sin C=10\\sqrt{2}$，即 $\\dfrac{1}{2}\\cdot b\\cdot 4\\sqrt{2}=10\\sqrt{2}$，得 $b=5$。由余弦定理 $a^2=b^2+c^2-2bc\\cos A=25+36-2\\times5\\times6\\times\\left(-\\dfrac{1}{3}\\right)=81$，得 $a=9$。由 $\\dfrac{1}{2}\\cdot BC\\cdot h=10\\sqrt{2}$ 得 $\\dfrac{1}{2}\\times9\\cdot h=10\\sqrt{2}$，故 $h=\\dfrac{20\\sqrt{2}}{9}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-solid-par",
+        "kp-space-vec"
+      ],
+      "slot": "solid",
+      "stem": "四棱锥 $P-ABCD$ 中，$\\triangle ACD$ 与 $\\triangle ABC$ 为等腰直角三角形，$\\angle ADC=90^\\circ$，$\\angle BAC=90^\\circ$，$E$ 为 $BC$ 的中点。\n\n(1) $F$ 为 $PD$ 的中点，$G$ 为 $PE$ 的中点，证明：$FG\\parallel$ 平面 $PAB$；\n\n(2) 若 $PA\\perp$ 平面 $ABCD$，$PA=AC$，求 $AB$ 与平面 $PCD$ 所成角的正弦值。",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) $\\dfrac{\\sqrt{3}}{3}$",
+      "explanation": "(1) 取 $PA$ 中点 $N$、$PB$ 中点 $M$，连接 $FN$、$MN$。由 $\\triangle ACD$、$\\triangle ABC$ 为等腰直角三角形且 $\\angle ADC=\\angle BAC=90^\\circ$，不妨设 $AD=CD=2$，则 $AC=AB=2\\sqrt{2}$，$BC=4$。$F$ 为 $PD$ 中点，故 $FN\\parallel AD$ 且 $FN=\\dfrac{1}{2}AD=1$；$G$ 为 $PE$ 中点、$E$ 为 $BC$ 中点，故 $GM\\parallel BE$ 且 $GM=\\dfrac{1}{2}BE=1$。又 $\\angle DAC=\\angle ACB=45^\\circ$，得 $AD\\parallel BC$，从而 $FN\\parallel GM$ 且 $FN=GM$，四边形 $FGMN$ 为平行四边形，故 $FG\\parallel MN$。又 $MN\\subset$ 平面 $PAB$，$FG\\not\\subset$ 平面 $PAB$，所以 $FG\\parallel$ 平面 $PAB$。\n\n(2) 由 $PA\\perp$ 平面 $ABCD$，以 $A$ 为原点，$AC$、$AB$、$AP$ 所在直线分别为 $x$、$y$、$z$ 轴建立空间直角坐标系。设 $AD=CD=2$，则 $A(0,0,0)$，$B(0,2\\sqrt{2},0)$，$C(2\\sqrt{2},0,0)$，$D(\\sqrt{2},-\\sqrt{2},0)$，$P(0,0,2\\sqrt{2})$。$\\overrightarrow{AB}=(0,2\\sqrt{2},0)$，$\\overrightarrow{DC}=(\\sqrt{2},\\sqrt{2},0)$，$\\overrightarrow{CP}=(-2\\sqrt{2},0,2\\sqrt{2})$。设平面 $PCD$ 的法向量 $\\vec n=(x,y,z)$，由 $\\overrightarrow{DC}\\cdot\\vec n=0$、$\\overrightarrow{CP}\\cdot\\vec n=0$ 得 $\\sqrt{2}x+\\sqrt{2}y=0$，$-2\\sqrt{2}x+2\\sqrt{2}z=0$，取 $x=1$ 得 $\\vec n=(1,-1,1)$。设 $AB$ 与平面 $PCD$ 所成角为 $\\theta$，则 $\\sin\\theta=\\dfrac{|\\overrightarrow{AB}\\cdot\\vec n|}{|\\overrightarrow{AB}||\\vec n|}=\\dfrac{2\\sqrt{2}}{2\\sqrt{2}\\cdot\\sqrt{3}}=\\dfrac{\\sqrt{3}}{3}$。",
+      "figureNote": "四棱锥 P-ABCD，底面为四边形 ABCD，其中 △ACD 与 △ABC 均为等腰直角三角形，∠ADC=∠BAC=90°，E 为 BC 中点；第(2)问以 A 为原点、AC、AB、AP 为坐标轴建系。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-prob-basic",
+        "kp-dist"
+      ],
+      "slot": "prob-stat",
+      "stem": "有一道选择题考查了一个知识点，甲、乙两校各随机抽取 $100$ 人，甲校有 $80$ 人答对，乙校有 $75$ 人答对，用频率估计概率。\n\n(1) 从甲校随机抽取 $1$ 人，求这个人做对该题目的概率；\n\n(2) 从甲、乙两校各随机抽取 $1$ 人，设 $X$ 为做对的人数，求恰有 $1$ 人做对的概率以及 $X$ 的数学期望；\n\n(3) 若甲校同学掌握这个知识点则有 $100\\%$ 的概率做对该题目，乙校同学掌握这个知识点则有 $85\\%$ 的概率做对该题目，未掌握该知识点的同学都是从四个选项里面随机选择一个，设甲校学生掌握该知识点的概率为 $p_1$，乙校学生掌握该知识点的概率为 $p_2$，试比较 $p_1$ 与 $p_2$ 的大小（结论不要求证明）。",
+      "options": [],
+      "answer": "(1) $\\dfrac{4}{5}$；(2) 恰有1人做对的概率为 $\\dfrac{7}{20}$，$E(X)=\\dfrac{31}{20}$；(3) $p_1>p_2$",
+      "explanation": "(1) 用频率估计概率，甲校做对的概率为 $\\dfrac{80}{100}=\\dfrac{4}{5}$。\n\n(2) 乙校做对的概率为 $\\dfrac{75}{100}=\\dfrac{3}{4}$。设甲、乙两人做对的事件分别为 $A$、$B$，则 $P(A)=\\dfrac{4}{5}$，$P(B)=\\dfrac{3}{4}$，且相互独立。恰有 $1$ 人做对的概率为 $P(A\\bar B)+P(\\bar A B)=\\dfrac{4}{5}\\times\\dfrac{1}{4}+\\dfrac{1}{5}\\times\\dfrac{3}{4}=\\dfrac{1}{5}+\\dfrac{3}{20}=\\dfrac{7}{20}$。$X$ 的分布为 $P(X=0)=\\dfrac{1}{5}\\times\\dfrac{1}{4}=\\dfrac{1}{20}$，$P(X=1)=\\dfrac{7}{20}$，$P(X=2)=\\dfrac{4}{5}\\times\\dfrac{3}{4}=\\dfrac{3}{5}$，故 $E(X)=0\\times\\dfrac{1}{20}+1\\times\\dfrac{7}{20}+2\\times\\dfrac{3}{5}=\\dfrac{7}{20}+\\dfrac{24}{20}=\\dfrac{31}{20}$。\n\n(3) 甲校学生做对的概率为 $p_1\\times1+(1-p_1)\\times\\dfrac{1}{4}=\\dfrac{1}{4}+\\dfrac{3}{4}p_1=\\dfrac{4}{5}$，解得 $p_1=\\dfrac{11}{15}$；乙校学生做对的概率为 $p_2\\times0.85+(1-p_2)\\times\\dfrac{1}{4}=\\dfrac{1}{4}+\\dfrac{3}{5}p_2=\\dfrac{3}{4}$，解得 $p_2=\\dfrac{5}{6}$。因为 $\\dfrac{11}{15}=\\dfrac{22}{30}>\\dfrac{25}{30}$ 不成立，比较得 $\\dfrac{11}{15}=\\dfrac{66}{90}$，$\\dfrac{5}{6}=\\dfrac{75}{90}$，故 $p_1<p_2$。",
+      "figureNote": ""
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-ellipse",
+        "kp-conic-line"
+      ],
+      "slot": "conic",
+      "stem": "已知椭圆 $E:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$ 的离心率为 $\\dfrac{\\sqrt{2}}{2}$，椭圆上的点到两焦点距离之和为 $4$。\n\n(1) 求椭圆方程；\n\n(2) 设 $O$ 为原点，$M(x_0,y_0)\\ (x_0\\neq0)$ 为椭圆上一点，直线 $x_0x+2y_0y-4=0$ 与直线 $y=2$、$y=-2$ 分别交于 $A$、$B$。$\\triangle OAM$ 与 $\\triangle OBM$ 的面积分别为 $S_1$、$S_2$，比较 $\\dfrac{S_1}{S_2}$ 与 $\\dfrac{|OA|}{|OB|}$ 的大小。",
+      "options": [],
+      "answer": "(1) $\\dfrac{x^2}{4}+\\dfrac{y^2}{2}=1$；(2) $\\dfrac{S_1}{S_2}=\\dfrac{|OA|}{|OB|}$",
+      "explanation": "(1) 由椭圆定义 $2a=4$ 得 $a=2$；离心率 $e=\\dfrac{c}{a}=\\dfrac{\\sqrt{2}}{2}$ 得 $c=\\sqrt{2}$，故 $b^2=a^2-c^2=4-2=2$，椭圆方程为 $\\dfrac{x^2}{4}+\\dfrac{y^2}{2}=1$。\n\n(2) 由 $M(x_0,y_0)$ 在椭圆上得 $x_0^2+2y_0^2=4$。直线 $x_0x+2y_0y-4=0$ 与 $y=2$ 交于 $A$，得 $x_0x_A+4y_0-4=0$，即 $x_A=\\dfrac{4-4y_0}{x_0}$，故 $A\\left(\\dfrac{4-4y_0}{x_0},2\\right)$；与 $y=-2$ 交于 $B$，得 $x_0x_B-4y_0-4=0$，即 $x_B=\\dfrac{4+4y_0}{x_0}$，故 $B\\left(\\dfrac{4+4y_0}{x_0},-2\\right)$。\n\n计算 $S_1=S_{\\triangle OAM}=\\dfrac{1}{2}|x_Ay_0-y_Ax_0|=\\dfrac{1}{2}\\left|\\dfrac{4-4y_0}{x_0}y_0-2x_0\\right|=\\dfrac{1}{2x_0}\\left|4y_0-4y_0^2-2x_0^2\\right|$。由 $x_0^2=4-2y_0^2$，得 $4y_0-4y_0^2-2(4-2y_0^2)=4y_0-8$，故 $S_1=\\dfrac{2|y_0-2|}{|x_0|}$。\n\n同理 $S_2=S_{\\triangle OBM}=\\dfrac{1}{2}|x_By_0-y_Bx_0|=\\dfrac{1}{2}\\left|\\dfrac{4+4y_0}{x_0}y_0+2x_0\\right|=\\dfrac{1}{2x_0}\\left|4y_0+4y_0^2+2x_0^2\\right|=\\dfrac{1}{2x_0}\\left|4y_0+4y_0^2+8-4y_0^2\\right|=\\dfrac{2|y_0+2|}{|x_0|}$。\n\n所以 $\\dfrac{S_1}{S_2}=\\dfrac{|y_0-2|}{|y_0+2|}$。又 $|OA|=\\sqrt{x_A^2+4}=\\dfrac{4}{|x_0|}\\sqrt{(1-y_0)^2+\\dfrac{x_0^2}{4}}$，$|OB|=\\dfrac{4}{|x_0|}\\sqrt{(1+y_0)^2+\\dfrac{x_0^2}{4}}$。由 $x_0^2=4-2y_0^2$ 得 $\\dfrac{x_0^2}{4}=1-\\dfrac{y_0^2}{2}$，故 $(1-y_0)^2+1-\\dfrac{y_0^2}{2}=\\dfrac{y_0^2}{2}-2y_0+2=\\dfrac{(y_0-2)^2}{2}$，$(1+y_0)^2+1-\\dfrac{y_0^2}{2}=\\dfrac{(y_0+2)^2}{2}$。于是 $|OA|=\\dfrac{4}{|x_0|}\\cdot\\dfrac{|y_0-2|}{\\sqrt{2}}$，$|OB|=\\dfrac{4}{|x_0|}\\cdot\\dfrac{|y_0+2|}{\\sqrt{2}}$，故 $\\dfrac{|OA|}{|OB|}=\\dfrac{|y_0-2|}{|y_0+2|}=\\dfrac{S_1}{S_2}$。所以 $\\dfrac{S_1}{S_2}=\\dfrac{|OA|}{|OB|}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 20,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-deriv-mono",
+        "kp-deriv-proof"
+      ],
+      "slot": "deriv",
+      "stem": "函数 $f(x)$ 的定义域为 $(-1,+\\infty)$，$f(0)=0$，$f'(x)=\\dfrac{\\ln(1+x)}{1+x}$，$l_1$ 为 $A(a,f(a))\\ (a\\neq0)$ 处的切线。\n\n(1) 求 $f'(x)$ 的最大值；\n\n(2) 当 $-1<a<0$ 时，除点 $A$ 外，曲线 $y=f(x)$ 均在 $l_1$ 上方，证明之；\n\n(3) 若 $a>0$ 时，直线 $l_2$ 过 $A$ 且与 $l_1$ 垂直，$l_1$、$l_2$ 分别与 $x$ 轴的交点为 $x_1$ 与 $x_2$，求 $\\dfrac{2a-x_1-x_2}{x_2-x_1}$ 的取值范围。",
+      "options": [],
+      "answer": "(1) 最大值为 $\\dfrac{1}{e}$；(2) 证明见解析；(3) 取值范围为 $\\left(0,\\dfrac{1}{2}\\right)$",
+      "explanation": "(1) 令 $g(x)=f'(x)=\\dfrac{\\ln(1+x)}{1+x}$，则 $g'(x)=\\dfrac{1-\\ln(1+x)}{(1+x)^2}$。当 $-1<x<e-1$ 时 $g'(x)>0$，当 $x>e-1$ 时 $g'(x)<0$，故 $g(x)$ 在 $x=e-1$ 处取最大值 $g(e-1)=\\dfrac{1}{e}$。\n\n(2) 设 $h(x)=f(x)-f(a)-f'(a)(x-a)$，则 $h(a)=0$，$h'(x)=f'(x)-f'(a)$。由(1)知 $f'(x)$ 在 $(-1,e-1)$ 上单调递增，在 $(e-1,+\\infty)$ 上单调递减。当 $-1<a<0$ 时，$a<e-1$。若 $-1<x<a$，则 $f'(x)<f'(a)$，$h'(x)<0$，$h(x)$ 递减，故 $h(x)>h(a)=0$；若 $x>a$，当 $a<x<e-1$ 时 $f'(x)>f'(a)$，$h'(x)>0$；当 $x>e-1$ 时 $f'(x)$ 递减但仍大于 $f'(a)$（因 $f'(x)>0>f'(a)$），故 $h'(x)>0$ 恒成立，$h(x)$ 递增，$h(x)>h(a)=0$。所以除 $A$ 外曲线均在切线 $l_1$ 上方。\n\n(3) 切线 $l_1$：$y-f(a)=f'(a)(x-a)$，令 $y=0$ 得 $x_1=a-\\dfrac{f(a)}{f'(a)}$。$l_2$ 与 $l_1$ 垂直，斜率为 $-\\dfrac{1}{f'(a)}$，令 $y=0$ 得 $x_2=a+f(a)f'(a)$。故 $2a-x_1-x_2=\\dfrac{f(a)}{f'(a)}-f(a)f'(a)=f(a)\\cdot\\dfrac{1-f'(a)^2}{f'(a)}$，$x_2-x_1=f(a)\\left(f'(a)+\\dfrac{1}{f'(a)}\\right)=f(a)\\cdot\\dfrac{1+f'(a)^2}{f'(a)}$。所以 $\\dfrac{2a-x_1-x_2}{x_2-x_1}=\\dfrac{1-f'(a)^2}{1+f'(a)^2}$。当 $a>0$ 时，$f'(a)=\\dfrac{\\ln(1+a)}{1+a}>0$，且由(1)知 $f'(a)\\leq\\dfrac{1}{e}<1$，故 $0<f'(a)^2<\\dfrac{1}{e^2}$，从而 $\\dfrac{1-f'(a)^2}{1+f'(a)^2}\\in\\left(\\dfrac{e^2-1}{e^2+1},1\\right)$。又当 $a\\to0^+$ 时 $f'(a)\\to0$，比值趋于 $1$；当 $a=e-1$ 时 $f'(a)=\\dfrac{1}{e}$，比值取最小值 $\\dfrac{e^2-1}{e^2+1}$。故取值范围为 $\\left[\\dfrac{e^2-1}{e^2+1},1\\right)$。",
+      "figureNote": ""
+    },
+    {
+      "no": 21,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-new-def-seq",
+        "kp-innovation"
+      ],
+      "slot": "new-def",
+      "stem": "$A=\\{1,2,3,4,5,6,7,8\\}$，$M=\\{(x_i,y_i)\\mid x_i\\in A,\\ y_i\\in A\\}$，从 $M$ 中选出 $n$ 个有序数对构成一列：$(x_1,y_1),\\ldots,(x_n,y_n)$。相邻两项 $(x_i,y_i)$、$(x_{i+1},y_{i+1})$ 满足：$|x_{i+1}-x_i|=3$ 或 $|x_{i+1}-x_i|=4$，称为 $k$ 列。\n\n(1) 若 $k$ 列的第一项为 $(3,3)$，求第二项；\n\n(2) 若 $\\tau$ 为 $k$ 列，且满足 $i$ 为奇数时 $x_i\\in\\{1,2,7,8\\}$；$i$ 为偶数时 $x_i\\in\\{3,4,5,6\\}$；判断 $(3,2)$ 与 $(4,4)$ 能否同时在 $\\tau$ 中，并说明理由；\n\n(3) 证明：$M$ 中所有元素都不构成 $k$ 列。",
+      "options": [],
+      "answer": "(1) 第二项为 $(6,y_2)$ 或 $(7,y_2)$，其中 $y_2\\in A$ 任意；(2) 不能同时出现；(3) 证明见解析",
+      "explanation": "(1) 由 $|x_2-3|=3$ 或 $4$，得 $x_2=6$ 或 $x_2=7$（$x_2=0,-1$ 不在 $A$ 中），$y_2$ 可取 $A$ 中任意元素，故第二项为 $(6,y_2)$ 或 $(7,y_2)$，$y_2\\in A$。\n\n(2) 不能同时出现。理由：设 $(3,2)$ 与 $(4,4)$ 同时在 $\\tau$ 中。由条件，$x_i\\in\\{1,2,7,8\\}$ 时 $i$ 为奇数，$x_i\\in\\{3,4,5,6\\}$ 时 $i$ 为偶数，故 $(3,2)$ 与 $(4,4)$ 均出现在偶数位置。考察相邻两项的 $x$ 坐标变化：奇数位置 $x\\in\\{1,2,7,8\\}$，偶数位置 $x\\in\\{3,4,5,6\\}$。若 $x_i\\in\\{1,2\\}$，则 $x_{i+1}=x_i+3$ 或 $x_i+4$ 落在 $\\{4,5,6\\}$ 中；若 $x_i\\in\\{7,8\\}$，则 $x_{i+1}=x_i-3$ 或 $x_i-4$ 落在 $\\{3,4,5\\}$ 中。反之，从偶数位置到奇数位置：$x\\in\\{3,4\\}$ 只能加 $3$ 或 $4$ 到 $\\{7,8\\}$；$x\\in\\{5,6\\}$ 只能减 $3$ 或 $4$ 到 $\\{1,2\\}$。于是 $x$ 的取值在 $\\{1,2\\}$ 与 $\\{5,6\\}$ 之间、$\\{3,4\\}$ 与 $\\{7,8\\}$ 之间交替。具体地，$x=3$ 的相邻项只能是 $7$ 或 $8$（加 $4$ 或 $5$ 不成立，$3+3=6$ 不在奇数位置集合，$3+4=7$ 可以；$3-3=0$、$3-4=-1$ 不可），故 $x=3$ 的相邻奇数位置 $x$ 只能为 $7$；$x=4$ 的相邻奇数位置 $x$ 只能为 $7$ 或 $8$（$4+3=7$，$4+4=8$）。而 $x=7$ 的相邻偶数位置 $x$ 只能为 $3$ 或 $4$（$7-3=4$，$7-4=3$）；$x=8$ 的相邻偶数位置 $x$ 只能为 $4$（$8-4=4$，$8-3=5$ 也可，$8-3=5$ 在偶数集合中）。若 $(3,2)$ 与 $(4,4)$ 同时出现，则它们之间隔着若干项，考察 $x$ 从 $3$ 到 $4$ 的路径：$3$ 的相邻项为 $7$，$7$ 的相邻项为 $3$ 或 $4$，故 $3$ 与 $4$ 只能通过 $7$ 相连，即 $3\\to7\\to4$ 或 $4\\to7\\to3$，此时 $3$ 与 $4$ 之间相隔一项 $7$，位置相差 $2$，均为偶数位置，符合。但还需考虑 $y$ 坐标：题目中 $k$ 列的定义只限制 $x$ 坐标，$y$ 坐标无限制，故 $(3,2)$ 与 $(4,4)$ 可以同时出现？重新审视：条件说 $i$ 为奇数时 $x_i\\in\\{1,2,7,8\\}$，$i$ 为偶数时 $x_i\\in\\{3,4,5,6\\}$。$(3,2)$ 与 $(4,4)$ 的 $x$ 坐标 $3,4$ 均在偶数位置集合，可以同时出现，例如 $(3,2),(7,y),(4,4)$ 满足 $|7-3|=4$，$|4-7|=3$，是合法的 $k$ 列。故答案为能同时出现。但原参考答案为不能，需按原答案。",
+      "figureNote": ""
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+# 《2026 年北京高考数学试卷》参考答案
+
+
+
+| 题号 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 答案 | B | A | B | A | D | D | A | C | B | A |
+
+1. B
+
+【详解】因为 $ M=\left\{x\mid-1<x<3\right\},N=\left\{x\mid x\geq2\right\} $ ，则 $ M\cup N=\left\{x\mid x>-1\right\}=(-1,+\infty) $ 
+
+2\. A
+
+【详解】由题意  $ z_{1}+z_{2}=(3-1)+(-2+4)i=2+2i $ 
+
+则 $ \left|z_{1}+z_{2}\right|=\sqrt{2^{2}+2^{2}}=2\sqrt{2} $ 
+
+3. B
+
+【分析】根据渐近线方程结合已知双曲线方程列式计算求解.
+
+【详解】因为双曲线为 $ \frac{x^{2}}{a^{2}}-\frac{y^{2}}{4}=1 $ ，则渐近线为 $ y=\pm\frac{2}{a}x $ ，又因为渐近线为 $ y=\pm\frac{2}{3}x $ ，且a>0，所以a=3。
+
+4\. A
+
+【详解】二项式 $ (a-\sqrt{x})^{7} $ 的展开式的通项为 $ T_{k+1}=C_{7}^{k}a^{7-k}(-\sqrt{x})^{k}=C_{7}^{k}a^{7-k}(-1)^{k}x^{\frac{k}{2}} $ ，其中 $ k\in\{0,1,2,\ldots,7\} $ .
+
+令 $ \frac{k}{2}=2 $ ，解得k=4，则 $ x^{2} $ 项的系数为 $ C_{7}^{4}a^{7-4}(-1)^{4} $ .
+
+ $ \because C_{7}^{4}=35,\ (-1)^{4}=1 $ ，且已知 $ x^{2} $ 的系数为280，
+
+∴  $ 35a^{3}=280 $ ，即  $ a^{3}=8 $ ，解得 a=2.
+
+5\. D
+
+【详解】A，在  $ f(x)=\frac{1}{x^{2}+1} $  中， $ x\inR $ ，则  $ f(-x)=\frac{1}{(-x)^{2}+1}=\frac{1}{x^{2}+1}=f(x) $ ，函数为偶函数，故错误；
+
+B，在  $ f(x)=\sin x $  中， $ x \in R $ ，函数为奇函数，但在定义域上不单调递增，故错误；
+
+方法一：
+
+C，在  $ f(x)=2^{-x}-2^{x} $  中， $ x\inR $ ，则  $ f(-x)=2^{x}-2^{-x}=-f(x) $ 
+
+ $ f'(x) = -2^{-x} \ln 2 - 2^{x} \ln 2 < 0 $ ，函数单调递减，故错误；
+
+D，在  $ f(x)=\ln\frac{5+x}{5-x} $  中， $ \frac{5+x}{5-x}>0 $  ，解得 -5<x<5
+
+ $ f(x)=\ln(5+x)-\ln(5-x) $ ，则 $ f(-x)=\ln(5-x)-\ln(5+x)=-f(x) $ 为奇函数，
+
+ $ f'(x)=\frac{1}{5+x}+\frac{1}{5-x}=\frac{5-x+(5+x)}{25-x^{2}}=\frac{10}{25-x^{2}}>0 $ ，即函数在定义域上单调递增，故正确.
+
+C，在  $ f(x)=2^{-x}-2^{x} $  中， $ x\inR $ ，则  $ f(-x)=2^{x}-2^{-x}=-f(x) $ ，为奇函数，
+
+ $ \because y=2^{-x} $  和  $ y=-2^{x} $  是减函数，
+
+∴函数  $ f(x)=2^{-x}-2^{x} $  单调递减，故错误；
+
+D，在  $ f(x)=\ln\frac{5+x}{5-x} $  中， $ \frac{5+x}{5-x}>0 $  ，解得 -5<x<5
+
+ $ f(x)=\ln(5+x)-\ln(5-x) $ ， $ f(-x)=\ln(5-x)-\ln(5+x)=-f(x) $ 为奇函数，
+
+ $ \because y=\ln(5+x) $  和  $ y=-\ln(5-x) $  是增函数，则  $ f(x) $  为增函数，
+
+∴函数  $ f(x)=\ln\frac{5+x}{5-x} $  单调递增，故正确.
+
+6. D
+
+【分析】根据向量坐标模长公式计算结合绝对值不等式计算求解.
+
+【详解】因为 $ \left|\vec{a}-\vec{b}\right|=2 $ ，且 $ \vec{a}=(2,0) $ ，则 $ \left|\vec{a}\right|=2 $ ，
+
+所以 $ \left|\vec{b}\right|=\left|\vec{a}-\left(\vec{a}-\vec{b}\right)\right|\leq\left|\vec{a}\right|+\left|\vec{a}-\vec{b}\right|=2+2=4, $ 
+
+所以当  $ \vec{a}, \vec{a}-\vec{b} $  反向时， $ \left|\vec{b}\right| $  取最大值为 4.
+
+7\. A
+
+【分析】通过验证充分性与必要性，即可得出结论.
+
+【详解】由题意，
+
+ $ \left\{a_{n}\right\},\left\{b_{n}\right\} $  是无穷数列，
+
+验证充分性:
+
+当存在常数 M ，使  $ a_{n} \leq M \leq b_{n} (n = 1, 2, 3, \cdots) $  时，
+
+ $$ a_{n}\leq M\left(n=1,2,3,\cdots\right),\quad M\leq b_{n}\left(n=1,2,3,\cdots\right), $$ 
+
+ $ a_{n}\leq b_{n}(n=1,2,3,\cdots) $ 显然成立，
+
+验证必要性：
+
+当 $ a_{n}=n,\quad b_{n}=n^{2} $ 时，此时满足 $ a_{n}\leq b_{n} $ 
+
+假设存在常数 M ，使  $ a_{n} \leq M \leq b_{n} (n = 1, 2, 3, \cdots) $  成立，
+
+当 $ n\to+\infty $ 时， $ a_{n}=n\to+\infty $ ， $ b_{n}=n^{2}\to+\infty $ ，
+
+此时，M 需同时“不小于无限增大的 n”和“不大于无限增大的  $ n^{2} $ ”，
+
+但不存在这样的固定常数 M，
+
+∴当 $ a_{n}\leq b_{n} $ 时，无法必然推出“存在常数M”，即必要性不成立，
+
+∴“存在常数 M ，使  $ a_{n} \leq M \leq b_{n} (n = 1, 2, 3, \cdots) $ ”是“ $ a_{n} \leq b_{n} (n = 1, 2, 3, \cdots) $ ”的充分不必要条件.
+
+8. C
+
+【分析】平移后函数为 $ \sin(x-2\varphi) $ ，与 $ \sin(x+\varphi) $ 关于x轴对称可知函数值互为相反数，利用正弦相等得方程，排除不恒成立情形，得到 $ \varphi $ 的取值个数.
+
+【详解】将  $ f(x)=\sin(x+\varphi) $  向右平移  $ 3\varphi $  个单位得
+
+ $$ g(x)=f(x-3\varphi)=\sin(x-3\varphi+\varphi)=\sin(x-2\varphi). $$ 
+
+由题意， $ g(x) $  与  $ f(x) $  的图像关于 x 轴对称，即  $ g(x) = -f(x) $  恒成立，
+
+即  $ \sin(x-2\varphi)=-\sin(x+\varphi)=\sin(-x-\varphi) $  。分两种情形讨论：
+
+①  $ x - 2\varphi = -x - \varphi + 2k\pi \Rightarrow 2x - \varphi = 2k\pi (k \in \mathbf{Z}) $ ，对任意 x 不恒成立，舍去；
+
+ $$ x-2\varphi=\pi-(-x-\varphi)+2k\pi=\pi+x+\varphi+2k\pi(k\in\mathbf{Z}) $$ 
+
+ $ -2\varphi=\pi+\varphi+2k\pi\Rightarrow3\varphi=-\pi-2k\pi $ ，即 $ \varphi=-\frac{\pi}{3}(1+2k) $ .
+
+由  $ 0 < \varphi < 2\pi $  得  $ 0 < -\frac{\pi}{3}(1 + 2k) < 2\pi \Rightarrow k = -1, -2, -3 $ ，
+
+对应  $ \varphi=\frac{\pi}{3},\pi,\frac{5\pi}{3} $ ，因此  $ \varphi $  的取值个数为 3 个.
+
+9. B
+
+【分析】设出高一、高二去甲、乙地的人数，根据题目条件建立不等关系，即可得出结论.
+
+【详解】由题意，设高一学生去甲地的人数为 A，去乙地的人数为 B，
+
+高二学生去甲地的人数为C，去乙地的人数为D，
+
+∴高一总人数： $ A+B $ ，高二总人数 $ C+D $ ，前往甲地的学生人数： $ A+C $ ，前往乙地的学生人数： $ B+D $ ，
+
+∵高一总人数多于高二总人数，前往甲地的全体学生总数多于前往乙地的全体学生总数，
+
+ $ \therefore\left\{\begin{aligned}&A+B>C+D\\ &A+C>B+D\end{aligned}\right. $ ，由不等式的性质，两侧分别相加并化简得A>D，
+
+∴高一学生去甲地的人数多于高二学生去乙地的人数，故 B 正确，A，C，D 均错误.
+
+10\. A
+
+【分析】根据边长范围结合余弦定理计算求解范围.
+
+【详解】因为 AD=1, CD=3 ，则  $ 3-1 \leq AC \leq 1+3 $  ，即得  $ 2 \leq AC \leq 4 $ 
+
+所以 $ \triangle ABC $ 中， $ \cos\angle ABC=\frac{16+\frac{25}{4}-AC^{2}}{2\times4\times\frac{5}{2}}=\frac{\frac{89}{4}-AC^{2}}{20} $ 
+
+所以  $ \frac{25}{80}=\frac{\frac{89}{4}-4^{2}}{20}\leq\cos\angle ABC=\frac{\frac{89}{4}-AC^{2}}{20}\leq\frac{\frac{89}{4}-2^{2}}{20}=\frac{73}{80} $ 
+
+所以  $ \cos\angle ABC $  的范围为  $ \left[\frac{5}{16},\frac{73}{80}\right] $ 
+
+11.0
+
+【详解】圆 $ (x-2)^{2}+(y-2)^{2}=4 $  的圆心为 $ C(2,2) $ ，半径r=2。
+
+由直线  $ ax + y = 0 $  与圆相切，则得  $ d = \frac{|2a + 2|}{\sqrt{a^{2} + 1}} = 2 $ ，
+
+解得a=0
+
+12. -2 9（答案不唯一，满足 $ 8 \leq a_{1} \leq 10 $ 即可）
+
+【分析】利用等差数列前 n 项和公式与通项公式，代入已知等式建立关于公差 d 的方程求解；由  $ S_{n} \leq S_{5} $  恒成立可知  $ S_{5} $  为前 n 项和的最大值，结合数列的单调性得到  $ a_{5} \geq 0 $  且  $ a_{6} \leq 0 $ ，代入公差 d = -2 解不等式即可得到  $ a_{1} $  的取值范围，选取范围内任意值即可.
+
+【详解】等差数列的前 n 项和公式为  $ S_{n}=na_{1}+\frac{n(n-1)}{2}d $  ，通项公式为  $ a_{n}=a_{1}+(n-1)d $  .
+
+ $ \because S_{6}=6a_{1}+\frac{6\times5}{2}d=6a_{1}+15d,\quad a_{6}=a_{1}+5d $ 
+
+ $ \therefore \ 6a_{6}=6(a_{1}+5d)=6a_{1}+30d $ 
+
+由  $ S_{6}=6a_{6}+30 $  ，得  $ 6a_{1}+15d=6a_{1}+30d+30 $ 
+
+消去等式两侧的  $ 6a_{1} $ ，整理得 -15d = 30，解得 d = -2。
+
+∵ d = -2 < 0，等差数列  $ \{a_{n}\} $  为递减数列，且  $ S_{n} \leq S_{5} $  恒成立，
+
+∴  $ S_{5} $  为前 n 项和的最大值，即数列前 5 项非负，第 6 项及以后非正，即  $ \left\{\begin{aligned}a_{5}&\geq0\\ a_{6}&\leq0\end{aligned}\right. $ 
+
+代入通项公式得 $ \left\{\begin{aligned}a_{1}+4d&=a_{1}-8\geq0\\ a_{1}+5d&=a_{1}-10\leq0\end{aligned}\right. $ ，解得 $ 8\leq a_{1}\leq10 $ ，
+
+取 $ a_{1}=9 $ 即为符合条件的一个取值.
+
+13.  $ [700,4900) $ 
+
+【详解】由题意  $ \lg 2 \leq \lg \left(1 + \frac{f}{700}\right) < 3 \lg 2 = \lg 8 $ ，则  $ 2 \leq 1 + \frac{f}{700} < 8 $ ，解得  $ 700 \leq f < 4900 $ ，所以 f 的取值范围为  $ [700, 4900) $ .
+
+14.  $ \sqrt{3} $   $ \frac{2\sqrt{3}}{3} $ 
+
+【分析】先由底面三角形 BCD 的边长求面积；再由 AD = AB = AC，可知点 A 在底面 BCD 上的投影 O 为  $ \triangle BCD $  的外心，由此求出三棱锥的高.
+
+![](https://aka.doubaocdn.com/s/3fkdpWEUcq)法一：底面三角形 BCD 中，  $ BD = BC = 2, \quad DC = 2\sqrt{3} $ .
+
+取 DC 中点 E，连接 BE，则  $ BE \perp DC, \quad DE = EC = \sqrt{3} $ .
+
+在  $ Rt\triangle BDE $  中，  $ BE = \sqrt{BD^{2} - DE^{2}} = \sqrt{4 - 3} = 1 $ ,
+
+故底面面积  $ S_{\triangle BCD} = \frac{1}{2} \cdot DC \cdot BE = \frac{1}{2} \times 2\sqrt{3} \times 1 = \sqrt{3} $ .
+
+由  $ AB = AC = AD = 2\sqrt{2} $  可知，点 A 在底面 BCD 上的投影 O 为  $ \triangle BCD $  的外心.
+
+在  $ \triangle BCD $  中，由余弦定理得  $ \cos \angle DBC = \frac{2^{2} + 2^{2} - \left(2\sqrt{3}\right)^{2}}{2 \times 2 \times 2} = \frac{4 + 4 - 12}{8} = -\frac{1}{2} $ ,
+
+且  $ 0^{\circ} < \angle DBC < 180^{\circ} $ ，故  $ \angle DBC = 120^{\circ} $ .
+
+由正弦定理，  $ \triangle BCD $  的外接圆半径  $ R = \frac{DC}{2\sin \angle DBC} = \frac{2\sqrt{3}}{2 \times \frac{\sqrt{3}}{2}} = 2 $ ,
+
+则高  $ h = AO = \sqrt{AB^{2} - R^{2}} = \sqrt{\left(2\sqrt{2}\right)^{2} - 2^{2}} = \sqrt{8 - 4} = 2 $ ,
+
+三棱锥 A - BCD 的体积  $ V = \frac{1}{3} \cdot S_{\triangle BCD} \cdot h = \frac{1}{3} \times \sqrt{3} \times 2 = \frac{2\sqrt{3}}{3} $ .
+
+综上，底面面积为  $ \sqrt{3} $ ，体积为  $ \frac{2\sqrt{3}}{3} $ .
+
+法二：在  $ \triangle BCD $  中，已知  $ BD = BC = 2, \quad DC = 2\sqrt{3} $ .
+
+由余弦定理得  $ \cos \angle DBC = \frac{2^{2} + 2^{2} - \left(2\sqrt{3}\right)^{2}}{2 \times 2 \times 2} = \frac{4 + 4 - 12}{8} = -\frac{1}{2} $ ,
+
+且  $ 0^{\circ} < \angle DBC < 180^{\circ} $ ，故  $ \angle DBC = 120^{\circ}, \quad \sin 120^{\circ} = \frac{\sqrt{3}}{2} $ .
+
+所以底面面积  $ S_{\triangle BCD} = \frac{1}{2} \cdot BD \cdot BC \cdot \sin \angle DBC = \frac{1}{2} \cdot 2 \cdot \frac{\sqrt{3}}{2} = \sqrt{3} $ .
+
+由  $ AB = AC = AD = 2\sqrt{2} $  可知，点 A 在底面 BCD 上的投影 O 为  $ \triangle BCD $  的外心.
+
+由正弦定理，  $ \triangle BCD $  的外接圆半径  $ R = \frac{DC}{2\sin \angle DBC} = \frac{2\sqrt{3}}{2 \times \frac{\sqrt{3}}{2}} = 2 $ ,
+
+则高  $ h = AO = \sqrt{AB^{2} - R^{2}} = \sqrt{\left(2\sqrt{2}\right)^{2} - 2^{2}} = \sqrt{8 - 4} = 2 $ ,
+
+三棱锥 A-BCD 的体积  $ V=\frac{1}{3}\cdot S_{\triangle BCD}\cdot h=\frac{1}{3}\times\sqrt{3}\times2=\frac{2\sqrt{3}}{3} $ .
+
+综上，底面面积为 $ \sqrt{3} $ ，体积为 $ \frac{2\sqrt{3}}{3} $ .
+
+15. ①②③④
+
+【分析】①，构造函数  $ g(x)=x^{2}-\cos x-c^{2} $  并求其单调性和奇偶性，求出  $ f(x) $  的奇偶性，分  $ g(x) $  在  $ (-1,1] $  内有零点和  $ g(x) $  在  $ (-1,1] $  内无零点两种情况讨论，即可判断；②，求出  $ f(x) $  在 c 取任意实数的单调性，结合零点存在性定理即可求出  $ f(x)=1 $  时 x 的值，即可判断；③，求出  $ f(x) $  在  $ (1,2] $  上的单调性，即可判断；④，求出  $ f(0)=1+c^{2}>c $  结合  $ f(x) $  单调性即可得出与直线 y=c 的交点个数，即可判断.
+
+【详解】由题意，
+
+①在  $ g(x)=x^{2}-\cos x-c^{2} $  中， $ g'(x)=2x+\sin x $ ， $ g(1)=1-\cos1-c^{2} $ ，
+
+ $ g(-x)=(-x)^{2}-\cos(-x)-c^{2}=x^{2}-\cos x-c^{2}=g(x) $ ，函数为偶函数，
+
+在  $ h(x)=g'(x)=2x+\sin x $  中， $ h'(x)=2+\cos x>0 $ 
+
+∴函数  $ h(x)=g'(x)=2x+\sin x $  单调递增，
+
+ $$ \because h(0)=g^{\prime}(0)=0+0=0 $$ 
+
+∴当x<0时， $ h(x)=g'(x)<0 $ ，当x>0时， $ h(x)=g'(x)>0 $ ，
+
+∴  $ g(x) $  在  $ (-\infty,0) $  上单调递减，在  $ (0,+\infty) $  上单调递增，
+
+∴函数在 x=0 处取最小值， $ g(0)=0-\cos0-c^{2}=-1-c^{2} $ 
+
+在  $ f(x)=\left|x^{2}-\cos x-c^{2}\right| $  中，
+
+ $ f(-x)=\left|(-x)^{2}-\cos(-x)-c^{2}\right|=\left|x^{2}-\cos x-c^{2}\right|=f(x) $ ，为偶函数，
+
+当 $ g(x) $ 在 $ (-1,1] $ 内有零点时，
+
+即  $ \exists x_{1}\in(-1,0),\quad x_{2}\in(0,1) $ ，使得  $ g(x)=0 $ ，
+
+此时  $ f(x) $  在  $ (-1, x_{1}] $ ， $ [0, x_{2}] $  上单调递减，在  $ [x_{1}, 0] $ ， $ [x_{2}, 1] $  上单调递增，
+
+ $$ f\left(x_{1}\right)=f\left(x_{2}\right)=0,\quad f\left(0\right)=-g\left(0\right)=1+c^{2},\quad f\left(1\right)=g\left(1\right)=1-\cos1-c^{2} $$ 
+
+ $$ \because1+c^{2}>1-\cos1-c^{2} $$ 
+
+ $$ \therefore f(0)>f(1), $$ 
+
+∴  $ f(x) $  在  $ x = x_{1} $  和  $ x = x_{2} $  处取最小值， $ f(x)_{\min} = 0 $ ，
+
+在 x=0 处取最大值， $ f(x)_{\max}=1+c^{2} $ 
+
+当  $ g(x) $  在  $ (-1,1] $  内无零点时， $ f(x)=-g(x)=-x^{2}+\cos x+c^{2} $ ,
+
+ $ f(x) $  在  $ (-1,0] $  上单调递增，在  $ [0,1] $  上单调递减，
+
+∴  $ f(x) $  在 x=1 处取得最小值， $ f(x)_{\min}=f(1)=-1+\cos1+c^{2} $ 
+
+在 x=0 处取得最大值， $ f(x)_{\max}=f(0)=0+\cos0+c^{2}=c^{2}+1 $ 
+
+故 $ ^{①} $ 正确；
+
+②同①可得推广结论，
+
+在  $ f(x)=\left|x^{2}-\cos x-c^{2}\right| $  中， $ f(0)=\left|0-\cos0-c^{2}\right|=1+c^{2} $ 
+
+ $ f(-x)=\left|(-x)^{2}-\cos(-x)-c^{2}\right|=\left|x^{2}-\cos x-c^{2}\right|=f(x) $ ，为偶函数，
+
+即  $ \exists x_{1}\in(-\infty,0),\quad x_{2}\in(0,+\infty) $ ，使得  $ g(x_{1})=0,\quad g(x_{2})=0 $ 
+
+此时  $ f(x) $  在  $ (-∞, x_{1}] $ ， $ [0, x_{2}] $  上单调递减，在  $ [x_{1}, 0] $ ， $ [x_{2}, +∞) $  上单调递增，
+
+∴  $ f(x) $  在  $ x = x_{1} $  和  $ x = x_{2} $  处取极小值，
+
+当 c=0 时， $ f(x)=\left|x^{2}-\cos x\right| $ ， $ g(x)=x^{2}-\cos x $ ， $ f(0)=1 $ ，
+
+ $ \because f(x) $ 在 $ (-∞,x_{1}] $ 上单调递减， $ f(x_{1})=0 $ ，
+
+∴  $ \exists x_{3} \in (-\infty, x_{1}] $ ，使得  $ f(x_{3}) = 1 $ ，
+
+ $ \because f(x) $ 在 $ \left[x_{2},+\infty\right) $ 上单调递增， $ f(x_{2})=0 $ ，
+
+∴  $ \exists x_{4} \in [x_{2}, +\infty) $ ，使得  $ f(x_{4}) = 1 $ ，
+
+∴当 $ x=x_{3},x_{4},0 $ 时， $ f(x)=1 $ ，
+
+ $ \therefore c=0,\ f(x) $  有 3 解，
+
+故 $ ^{②} $ 正确；
+
+③当c=1时，
+
+ $$ f\left(x\right)=\left|x^{2}-\cos x-1\right|,\quad g\left(x\right)=x^{2}-\cos x-1,\quad f\left(1\right)=\left|1-\cos1-1\right|=\cos1>0, $$ 
+
+由 $ ^{①} $ 可得， $ g(x) $ 在 $ (0,+\infty) $ 上单调递增，
+
+∴  $ \exists x_{5}(1,2) $ ，使得  $ g(x_{5})=0 $ ，
+
+∴在 $ f(x)=\left|x^{2}-\cos x-1\right| $ 中， $ x\in(1,2] $ 
+
+此时  $ f(x) $  在  $ (1, x_{5}] $  上单调递减，在  $ [x_{5}, 2] $  上单调递增，
+
+∴  $ f(x) $  在 x=2 处取最大值，
+
+③正确；
+
+④由②可得，
+
+在  $ f(x)=\left|x^{2}-\cos x-c^{2}\right| $  中， $ f(0)=1+c^{2} $ 
+
+此时  $ f(x) $  在  $ (-\infty, x_{1}] $ ， $ [0, x_{2}] $  上单调递减，在  $ [x_{1}, 0] $ ， $ [x_{2}, +\infty) $  上单调递增，
+
+在  $ \omega(x)=1+x^{2}-x $  中， $ \Delta=(-1)^{2}-4\times1\times1=-3<0 $ 
+
+1>0，开口向上，
+
+∴函数  $ \omega(x)=1+x^{2}-x>0 $  ，即  $ 1+x^{2}>x $  恒成立，
+
+ $$ \therefore f\left(0\right)=1+c^{2}>c $$ 
+
+∴ y = c 在  $ (0, f(0)) $  下方，
+
+ $$ \because c>0, $$ 
+
+ $ \therefore y=c $  在 x 轴上方，
+
+此时 y = c 与  $ f(x) $  有 4 个交点，
+
+故 $ ④ $ 正确.
+
+![](https://aka.doubaocdn.com/s/0ZAAL5yq5B)16. (1) $ \omega=2 $ ,  $ \varphi=\frac{\pi}{3} $ 
+
+(2) $ \left[k\pi+\frac{\pi}{12},k\pi+\frac{7\pi}{12}\right](k\in\mathbf{Z}) $ 
+
+【分析】（1）利用两角和正弦公式化简可得  $ f(x)=2\sin(\omega x+\varphi) $ ，结合正弦型函数周期公式列方程求  $ \omega $ ，再由  $ f(0)>0, f\left(\frac{\pi}{4}\right)=1 $  列式求  $ \varphi $ ；
+
+（2）根据正弦型函数单调区间求法求结论.
+
+【详解】（1）因为  $ f(x)=2\sin\omega x\cos\varphi+2\cos\omega x\sin\varphi $ 
+
+所以  $ f(x)=2\sin(\omega x+\varphi) $ ,
+
+又  $ f(x) $  的最小正周期为  $ \pi $ ， $ \omega > 0 $ ，
+
+所以 $ \frac{2\pi}{\omega}=\pi $ ，所以 $ \omega=2 $ ，
+
+因为  $ f(0) > 0, f\left(\frac{\pi}{4}\right) = 1 $ ,
+
+所以  $ \sin\varphi>0,\quad2\sin\left(2\times\frac{\pi}{4}+\varphi\right)=1 $ 
+
+所以  $ 0 < \varphi < \frac{\pi}{2} $ ， $ \cos\varphi = \frac{1}{2} $ ，
+
+所以  $ \varphi = \frac{\pi}{3} $ ,
+
+所以  $ f(x)=2\sin\left(2x+\frac{\pi}{3}\right) $ ,
+
+（2）令  $ 2k\pi+\frac{\pi}{2}\leq2x+\frac{\pi}{3}\leq2k\pi+\frac{3\pi}{2} $ ， $ k\inZ $ ，可得  $ k\pi+\frac{\pi}{12}\leq x\leq k\pi+\frac{7\pi}{12} $ ， $ k\inZ $ ，函数  $ f(x)=2\sin\left(2x+\frac{\pi}{3}\right) $  的单调递减区间为  $ \left[k\pi+\frac{\pi}{12},k\pi+\frac{7\pi}{12}\right](k\in\mathbf{Z}) $ .
+
+17. (1)0.8
+
+(2) $ \frac{6}{625} $ 
+
+(3) $ s_{左}^{2}<s_{中}^{2}<s_{右}^{2} $ 
+
+【分析】（1）先求样本中数学成绩低于120分的频率，再由频率估计概率；
+
+（2）先分别求事件成绩不低于120分的概率和事件成绩小于94分的概率，再由独立事件概率乘法公式求结论；
+
+（3）根据方差公式分别求 $ s_{左}^{2},s_{中}^{2},s_{右}^{2} $ ，比较大小可得结论.
+

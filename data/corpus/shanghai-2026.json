@@ -1,0 +1,343 @@
+{
+  "region": "shanghai",
+  "year": 2026,
+  "paper": "2026年普通高等学校招生全国统一考试（上海卷）数学",
+  "sourceUrls": [
+    "https://cdn.gaokzx.com/zixunzhan/%E4%B8%8A%E6%B5%B7%E6%95%B0%E5%AD%A6%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%EF%BC%88%E5%85%A8%EF%BC%891781173421804.pdf"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "上海卷 2026：填空 12 + 选择 4 + 解答 5，150 分；含答案与解析。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 21,
+    "got": 21
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-set"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "已知集合 $A=\\{2,1+a\\}$，$-1\\in A$，则 $a=$ ____.",
+      "answer": "-2",
+      "explanation": "由 $-1\\in A$ 得 $1+a=-1$，解得 $a=-2$。此时 $A=\\{2,-1\\}$，满足集合元素的互异性，符合题意。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-geo"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "已知 $\\{a_n\\}$ 为等比数列，$a_1=2$，$a_2=6$，则 $a_4=$ ____.",
+      "answer": "54",
+      "explanation": "设公比为 $q$，则 $q=\\dfrac{a_2}{a_1}=\\dfrac{6}{2}=3$，所以 $a_4=a_1q^3=2\\times3^3=54$。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "已知 $\\sin\\alpha=\\dfrac{1}{5}$，则 $\\cos2\\alpha=$ ____.",
+      "answer": "$\\frac{23}{25}$",
+      "explanation": "由二倍角公式 $\\cos2\\alpha=1-2\\sin^2\\alpha=1-2\\times\\left(\\dfrac{1}{5}\\right)^2=1-\\dfrac{2}{25}=\\dfrac{23}{25}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-prob-basic"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "已知事件 $A$，$B$ 互斥，$P(A)=0.2$，$P(B)=0.5$，则 $P(A\\cup B)=$ ____.",
+      "answer": "0.7",
+      "explanation": "因为 $A$，$B$ 互斥，所以 $P(A\\cup B)=P(A)+P(B)=0.2+0.5=0.7$。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-func-props"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "已知函数 $f(x)$ 是偶函数，当 $x\\geq0$ 时，$f(x)=\\sqrt{x}-a$，若 $f(-4)=3$，则 $a=$ ____.",
+      "answer": "-1",
+      "explanation": "因为 $f(x)$ 是偶函数，所以 $f(-4)=f(4)=\\sqrt{4}-a=2-a=3$，解得 $a=-1$。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "fill",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-counting"
+      ],
+      "slot": "sh-fill-easy",
+      "stem": "已知 $(x^2+x)^5$，则展开式中 $x^7$ 的系数为 ____.",
+      "answer": "10",
+      "explanation": "展开式的通项为 $T_{k+1}=\\mathrm{C}_5^k(x^2)^{5-k}x^k=\\mathrm{C}_5^k x^{10-k}$（$k=0,1,\\dots,5$）。令 $10-k=7$，得 $k=3$，故 $x^7$ 的系数为 $\\mathrm{C}_5^3=10$。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-ineq"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "已知 $a^2+4b^2=1$，则 $ab$ 的最大值为 ____.",
+      "answer": "$\\frac{1}{4}$",
+      "explanation": "由基本不等式 $a^2+4b^2=a^2+(2b)^2\\geq2\\cdot a\\cdot2b=4ab$，当且仅当 $a=2b$ 时等号成立。结合 $a^2+4b^2=1$ 得 $ab\\leq\\dfrac{1}{4}$。当 $a=\\dfrac{\\sqrt2}{2}$，$b=\\dfrac{\\sqrt2}{4}$ 或 $a=-\\dfrac{\\sqrt2}{2}$，$b=-\\dfrac{\\sqrt2}{4}$ 时等号成立，故 $ab$ 的最大值为 $\\dfrac{1}{4}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 8,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-dist"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "已知随机变量 $X$ 的分布为 $\\begin{pmatrix}-1&0&1\\\\a&0.3&b\\end{pmatrix}$，且 $E(X)=0.5$，则 $b=$ ___。",
+      "answer": "0.6",
+      "explanation": "由分布列概率和为 $1$，得 $a+0.3+b=1$，即 $a+b=0.7$。又 $E(X)=(-1)\\cdot a+0\\cdot0.3+1\\cdot b=b-a=0.5$。联立得 $b=0.6$，$a=0.1$。",
+      "figureNote": ""
+    },
+    {
+      "no": 9,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-arith"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "已知等差数列 $\\{a_n\\}$ 中，$a_1=0$，公差为 $d$，其前 $n$ 项和 $S_n$ 在区间 $(0,1)$ 内至少有两项，则公差 $d$ 的取值范围是 ___。",
+      "answer": "$\\left(0,\\frac{1}{3}\\right)$",
+      "explanation": "$S_n=na_1+\\frac{n(n-1)}{2}d=\\frac{n(n-1)}{2}d$。$S_1=0$。若 $d\\le0$，则 $S_n\\le0$，不可能有项落在 $(0,1)$ 内，故 $d>0$，此时 $\\{S_n\\}$ 单调递增。要使 $S_n$ 在 $(0,1)$ 内至少有两项，需 $S_2=d\\in(0,1)$ 且 $S_3=3d\\in(0,1)$，即 $0<d<\\frac{1}{3}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 10,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-vector"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "已知向量 $\\vec{a}$，$\\vec{b}$，$\\vec{c}$ 是两两不平行的向量，且 $\\vec{a}+3\\vec{b}\\parallel\\vec{b}+\\vec{c}$，$2\\vec{a}+k\\vec{c}\\parallel\\vec{b}+\\vec{c}$，则 $k$ 的值为 ___。",
+      "answer": "-6",
+      "explanation": "由 $\\vec{a}+3\\vec{b}\\parallel\\vec{b}+\\vec{c}$，设 $\\vec{a}+3\\vec{b}=x(\\vec{b}+\\vec{c})$；由 $2\\vec{a}+k\\vec{c}\\parallel\\vec{b}+\\vec{c}$，设 $2\\vec{a}+k\\vec{c}=y(\\vec{b}+\\vec{c})$。由第一式得 $\\vec{a}=x\\vec{c}+(x-3)\\vec{b}$，代入第二式得 $2x\\vec{c}+2(x-3)\\vec{b}+k\\vec{c}=y\\vec{b}+y\\vec{c}$，即 $(2x+k)\\vec{c}+(2x-6)\\vec{b}=y\\vec{b}+y\\vec{c}$。因 $\\vec{b},\\vec{c}$ 不平行，故 $2x+k=y$ 且 $2x-6=y$，两式相减得 $k=-6$。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "已知三角函数 $f(t)=A\\sin(\\omega t+\\varphi)+B$（$A>0$，$B\\in\\mathbb{R}$，$\\omega>0$，$0\\le\\varphi<2\\pi$），若 $v=f(t)$，当 $v=0$ 或 $v=4$ 时其导数为 $0$，初始速度为 $0$，且速度第一次达到 $4$ 时用时为 $0.1$ 秒，则 $f(t)=$ ___。",
+      "answer": "$2\\sin\\left(10\\pi t+\\frac{3\\pi}{2}\\right)+2$",
+      "explanation": "$v=0$ 或 $v=4$ 时导数为 $0$，说明 $f(t)$ 的最小值为 $0$、最大值为 $4$，故 $\\begin{cases}A+B=4\\\\-A+B=0\\end{cases}$，解得 $A=2$，$B=2$，即 $f(t)=2\\sin(\\omega t+\\varphi)+2$。初始速度为 $0$，即 $f(0)=2\\sin\\varphi+2=0$，得 $\\sin\\varphi=-1$，又 $0\\le\\varphi<2\\pi$，故 $\\varphi=\\frac{3\\pi}{2}$。速度第一次达到 $4$ 时 $t=0.1$，即 $2\\sin\\left(0.1\\omega+\\frac{3\\pi}{2}\\right)+2=4$，得 $\\sin\\left(0.1\\omega+\\frac{3\\pi}{2}\\right)=1$，故 $0.1\\omega+\\frac{3\\pi}{2}=\\frac{\\pi}{2}+2k\\pi$，$0.1\\omega=-\\pi+2k\\pi$，取 $k=1$ 得最小正数 $\\omega=10\\pi$。所以 $f(t)=2\\sin\\left(10\\pi t+\\frac{3\\pi}{2}\\right)+2$。",
+      "figureNote": ""
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-ellipse"
+      ],
+      "slot": "sh-fill-hard",
+      "stem": "在 $\\triangle ABC$ 中，$AB=3$，$AC=5$，$BC=\\sqrt{14}$。已知点 $A$，$B$，$C$ 分别为椭圆的上、下、右顶点，以及两个焦点中的三点，求椭圆的离心率 ___。",
+      "answer": "$\\frac{2}{3}$",
+      "explanation": "由 $AB<BC<AC$，结合椭圆对称性，三点中一个为上（下）顶点、一个为右顶点、一个为焦点。不妨取上顶点。\n\n①若三点为上顶点、右顶点、左焦点：则 $\\begin{cases}\\sqrt{b^2+c^2}=3\\\\\\sqrt{a^2+b^2}=\\sqrt{14}\\\\a+c=5\\end{cases}$ 或 $\\begin{cases}\\sqrt{b^2+c^2}=3\\\\\\sqrt{a^2+b^2}=5\\\\a+c=\\sqrt{14}\\end{cases}$，前者解得 $a=3$，$b=\\sqrt{5}$，$c=2$，后者无解。\n\n②若三点为上顶点、右顶点、右焦点：则 $\\begin{cases}a=3\\\\\\sqrt{a^2+b^2}=5\\\\a-c=\\sqrt{14}\\end{cases}$ 或 $\\begin{cases}a=\\sqrt{14}\\\\\\sqrt{a^2+b^2}=5\\\\a-c=3\\end{cases}$，均无解。\n\n综上 $a=3$，$b=\\sqrt{5}$，$c=2$，离心率 $e=\\frac{c}{a}=\\frac{2}{3}$。",
+      "figureNote": "图1：椭圆中上顶点、右顶点、左焦点构成三角形，三边分别为 $AB=3$，$BC=\\sqrt{14}$，$AC=5$；图2：上顶点、右顶点、右焦点构成三角形。"
+    },
+    {
+      "no": 13,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-power"
+      ],
+      "slot": "sh-choice-easy",
+      "stem": "$a$ 为不为 $1$ 的任意实数，则 $a\\cdot\\sqrt[3]{a}=$（　　）",
+      "options": [
+        "$a^{\\frac{3}{2}}$",
+        "$a^{\\frac{4}{3}}$",
+        "$a^{\\frac{5}{2}}$",
+        "$a^{\\frac{5}{3}}$"
+      ],
+      "answer": "B",
+      "explanation": "$a\\cdot\\sqrt[3]{a}=a\\cdot a^{\\frac{1}{3}}=a^{1+\\frac{1}{3}}=a^{\\frac{4}{3}}$，故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-prob-basic"
+      ],
+      "slot": "sh-choice-easy",
+      "stem": "事件 $A$ 和事件 $B$ 相互独立，“$A$ 和 $B$ 至少一个发生”的对立事件是（　　）",
+      "options": [
+        "$A\\cap B$",
+        "$A\\cup B$",
+        "$\\overline{A}\\cap\\overline{B}$",
+        "$\\overline{A}\\cup\\overline{B}$"
+      ],
+      "answer": "C",
+      "explanation": "“$A$ 和 $B$ 至少一个发生”即事件 $A\\cup B$，其对立事件为“$A$ 与 $B$ 都不发生”，即 $\\overline{A}\\cap\\overline{B}$，故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 15,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "sh-choice-hard",
+      "stem": "已知 $\\omega$，$z$ 为复数，当 $\\omega-z$ 为实数或 $\\omega-z$ 的共轭复数为实数时，称 $\\omega$ 和 $z$ 互相伴随。则当 $\\omega$ 和 $z$ 互相伴随时，$\\omega+i$ 和 $z+i$ 互相伴随的充要条件是（　　）",
+      "options": [
+        "$\\operatorname{Re}\\omega+\\operatorname{Re}z=0$",
+        "$\\operatorname{Re}\\omega-\\operatorname{Re}z=0$",
+        "$\\operatorname{Im}\\omega+\\operatorname{Im}z=0$",
+        "$\\operatorname{Im}\\omega-\\operatorname{Im}z=0$"
+      ],
+      "answer": "D",
+      "explanation": "设 $\\omega=x+yi$，$z=a+bi$（$x,y,a,b\\in\\mathbb{R}$），则 $\\omega-z=(x-a)+(y-b)i$，其共轭为 $(x-a)-(y-b)i$。$\\omega$ 与 $z$ 互相伴随等价于 $y-b=0$，即 $\\operatorname{Im}\\omega=\\operatorname{Im}z$。又 $(\\omega+i)-(z+i)=\\omega-z$，故 $\\omega+i$ 与 $z+i$ 互相伴随仍等价于 $y=b$，即 $\\operatorname{Im}\\omega-\\operatorname{Im}z=0$。故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 16,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-solid-perp",
+        "kp-space-vec"
+      ],
+      "slot": "sh-choice-hard",
+      "stem": "已知空间直角坐标系中有一正方体，其三组棱分别与 $x$ 轴、$y$ 轴、$z$ 轴重合，顶点 $A$ 与坐标原点重合，点 $C$ 是正方体底面中与 $A$ 相对的对角顶点，点 $C_1$ 在点 $C$ 的正上方。将正方体绕直线 $AC_1$ 旋转一周，试问点 $C$ 的运动轨迹会经过几个空间卦限（　　）",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "7"
+      ],
+      "answer": "A",
+      "explanation": "不妨设棱长为 $3$，则 $A(0,0,0)$，$C(3,3,0)$，$C_1(3,3,3)$，$\\overrightarrow{AC_1}=(3,3,3)$。设 $C$ 在 $AC_1$ 上的投影为 $E$，由 $\\overrightarrow{CE}\\cdot\\overrightarrow{AC_1}=0$ 得 $E(2,2,2)$，$CE=\\sqrt{6}$，故 $C$ 的轨迹是以 $E$ 为圆心、$\\sqrt{6}$ 为半径且所在平面垂直于 $AC_1$ 的圆。轨迹上任一点 $P(x,y,z)$ 满足 $x+y+z=6$ 且 $(x-2)^2+(y-2)^2+(z-2)^2=6$。令 $z=0$ 得 $x+y=6$，$(x-2)^2+(y-2)^2=2$，解得 $x=y=3$，即轨迹与平面 $xOy$ 相切于 $(3,3,0)$；同理与平面 $xOz$、$yOz$ 分别相切于 $(3,0,3)$、$(0,3,3)$。因此轨迹只位于第一卦限内（与坐标面相切），经过 $1$ 个卦限。故选 A。",
+      "figureNote": "正方体棱长为3，A为原点，C(3,3,0)为底面与A相对的对角顶点，C1(3,3,3)在C正上方；C绕体对角线AC1旋转所得圆与三个坐标面分别相切。"
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-stats-basic",
+        "kp-app-model"
+      ],
+      "slot": "sh-sol-17",
+      "stem": "某工厂为进行环境保护和改善，对 2023 年前九年间空气中颗粒物密度和二氧化硫密度进行了监测和记录，数据如下：\n\n| 颗粒物密度 | 101.02 | 87.02 | 57.47 | 21.85 | 11.76 | 8.86 | 5.03 | 4.63 | 3.86 |\n|---|---|---|---|---|---|---|---|---|---|\n| 二氧化硫密度 | 119.47 | 81.94 | 53.20 | 9.16 | 6.60 | 4.40 | 3.31 | 3.35 | 3.86 |\n\n（1）为进一步研究，从这9年间随机抽取一年，该年份颗粒物的密度大于二氧化硫密度的概率是多少？\n\n（2）为研究颗粒物密度与二氧化硫密度的相关性，该工厂应选取茎叶图、扇形图、散点图中的哪一种进行分析，并请你判断相关系数在 $(-1,0)$，$(0,1)$，$(1,2)$ 哪个区间内？（直接写结论）\n\n（3）2023 年前 9 年的年份 $x$ 的平均数为 2018，$y$（颗粒物密度）关于 $x$（年份）的回归方程拟采用 $y=106.544e^{-0.461(x-2014)}$，或 $y=a(x-2014)+83.743$。已知 2023 年实际颗粒物密度为 3.88，则哪个回归方程对于 2023 年的预测值与实际值的差值绝对值更小？\n\n参考数据：$106.544e^{-0.461\\times9}\\approx1.681$",
+      "answer": "（1）$\\frac{7}{9}$；（2）散点图，$(0,1)$；（3）$y=106.544e^{-0.461(x-2014)}$ 的预测值与实际值之差的绝对值更小",
+      "explanation": "（1）逐项比较，9年中颗粒物密度大于二氧化硫密度的有：101.02>119.47 否；87.02>81.94 是；57.47>53.20 是；21.85>9.16 是；11.76>6.60 是；8.86>4.40 是；5.03>3.31 是；4.63>3.35 是；3.86=3.86 否。共7年，故概率为 $\\frac{7}{9}$。\n\n（2）研究两个变量的相关性应选用散点图。由数据可见二氧化硫密度增大时颗粒物密度总体也增大，二者正相关，故相关系数 $r\\in(0,1)$。\n\n（3）指数型方程：$x=2023$ 时 $x-2014=9$，预测值 $106.544e^{-0.461\\times9}\\approx1.681$，与实际的差的绝对值为 $|1.681-3.88|=2.199$。\n\n线性型方程：$\\overline{y}=\\frac{101.02+87.02+57.47+21.85+11.76+8.86+5.03+4.63+3.86}{9}\\approx33.499$，由 $33.499=a(2018-2014)+83.743$ 得 $a\\approx-12.561$。于是 $x=2023$ 时预测值 $y=-12.561\\times9+83.743\\approx-29.306$，与实际的差的绝对值为 $|-29.306-3.88|\\approx33.186$。\n\n因为 $2.199<33.186$，所以 $y=106.544e^{-0.461(x-2014)}$ 的预测值与实际值之差的绝对值更小。",
+      "figureNote": ""
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-space-vec",
+        "kp-solid-perp"
+      ],
+      "slot": "sh-sol-18",
+      "stem": "已知四棱锥 $P-ABCD$，底面 $ABCD$ 为矩形，$PH\\perp$ 底面 $ABCD$，垂足 $H$ 在 $AD$ 边上，且 $AH=1$，$HD=4$，$AB=2$。\n\n（1）求证：$HC\\perp PB$；\n\n（2）若四棱锥 $P-ABCD$ 的体积为 $\\frac{10\\sqrt{5}}{3}$，求二面角 $C-PB-H$ 的大小。",
+      "answer": "（1）证明见解析；（2）$\\arccos\\frac{1}{3}$",
+      "explanation": "（1）以 $A$ 为原点，$AB$、$AD$ 所在直线分别为 $x$ 轴、$y$ 轴，过 $A$ 垂直于底面的直线为 $z$ 轴建立空间直角坐标系。则 $A(0,0,0)$，$B(2,0,0)$，$H(0,1,0)$，$C(2,5,0)$，设 $P(0,1,t)$。于是 $\\overrightarrow{CH}=(-2,-4,0)$，$\\overrightarrow{PB}=(2,-1,-t)$，$\\overrightarrow{CH}\\cdot\\overrightarrow{PB}=-4+4+0=0$，故 $HC\\perp PB$。\n\n（2）底面矩形面积 $S=AB\\cdot AD=2\\times5=10$，由 $V=\\frac{1}{3}S\\cdot PH=\\frac{10\\sqrt{5}}{3}$ 得 $PH=\\sqrt{5}$，故 $P(0,1,\\sqrt{5})$。\n\n$\\overrightarrow{CP}=(-2,-4,\\sqrt{5})$，$\\overrightarrow{CB}=(0,-5,0)$，$\\overrightarrow{HP}=(0,0,\\sqrt{5})$，$\\overrightarrow{HB}=(2,-1,0)$。\n\n设平面 $PBH$ 的法向量 $\\vec{m}=(x,y,z)$，由 $\\vec{m}\\cdot\\overrightarrow{HP}=\\sqrt{5}z=0$，$\\vec{m}\\cdot\\overrightarrow{HB}=2x-y=0$，取 $x=1$ 得 $\\vec{m}=(1,2,0)$。\n\n设平面 $PCB$ 的法向量 $\\vec{n}=(x_1,y_1,z_1)$，由 $\\vec{n}\\cdot\\overrightarrow{CB}=-5y_1=0$，$\\vec{n}\\cdot\\overrightarrow{CP}=-2x_1-4y_1+\\sqrt{5}z_1=0$，取 $x_1=\\sqrt{5}$ 得 $\\vec{n}=(\\sqrt{5},0,2)$。\n\n设二面角 $C-PB-H$ 为 $\\theta$，则 $|\\cos\\theta|=\\frac{|\\vec{m}\\cdot\\vec{n}|}{|\\vec{m}||\\vec{n}|}=\\frac{\\sqrt{5}}{\\sqrt{5}\\cdot3}=\\frac{1}{3}$。由图知该二面角为锐角，故二面角 $C-PB-H$ 的大小为 $\\arccos\\frac{1}{3}$。",
+      "figureNote": "四棱锥P-ABCD，底面ABCD为矩形，AB=2，AD=5，H在AD上且AH=1，HD=4，PH垂直于底面。"
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-deriv-mono",
+        "kp-ineq"
+      ],
+      "slot": "sh-sol-19",
+      "stem": "已知 $a\\in\\mathbb{R}$，函数 $f(x)=x^2+ax+3$，$g(x)=4x+\\frac{1}{x^2}$。\n\n（1）已知 $f(1)=4$，求 $f(x)+\\frac{1}{x^2}>g(x)$ 的解集；\n\n（2）已知 $a\\neq0$，$l_1$ 是 $f(x)$ 在点 $(0,3)$ 处的切线，$l_2$ 是过点 $(0,3)$ 且垂直于 $l_1$ 的直线，$g(x)$ 与 $l_1$、$l_2$ 在第一象限内均无公共点，求 $a$ 的取值范围。",
+      "answer": "（1）$(-\\infty,0)\\cup(0,1)\\cup(3,+\\infty)$；（2）$\\left(-\\infty,-\\frac{1}{2}\\right)\\cup(0,2)$",
+      "explanation": "（1）由 $f(1)=1+a+3=4$ 得 $a=0$，故 $f(x)=x^2+3$。不等式化为 $x^2+3+\\frac{1}{x^2}>4x+\\frac{1}{x^2}$（$x\\neq0$），即 $x^2-4x+3>0$，解得 $x<1$ 或 $x>3$。结合 $x\\neq0$，解集为 $(-\\infty,0)\\cup(0,1)\\cup(3,+\\infty)$。\n\n（2）$f'(x)=2x+a$，$f'(0)=a$，故 $l_1:y=ax+3$；$l_2$ 过 $(0,3)$ 且与 $l_1$ 垂直，故 $l_2:y=-\\frac{1}{a}x+3$。\n\n$g(x)$ 与 $l_1$、$l_2$ 在第一象限内均无公共点，即方程 $4x+\\frac{1}{x^2}=ax+3$ 与 $4x+\\frac{1}{x^2}=-\\frac{1}{a}x+3$ 均无正实数解。分离参数得 $a=\\frac{1}{x^3}-\\frac{3}{x}+4$ 与 $-\\frac{1}{a}=\\frac{1}{x^3}-\\frac{3}{x}+4$ 在 $x>0$ 时均无解，即直线 $y=a$ 与 $y=-\\frac{1}{a}$ 与曲线 $h(x)=\\frac{1}{x^3}-\\frac{3}{x}+4$（$x>0$）均无交点。\n\n$h'(x)=-\\frac{3}{x^4}+\\frac{3}{x^2}=\\frac{3(x^2-1)}{x^4}$，当 $0<x<1$ 时 $h'(x)<0$，$h$ 单调递减；当 $x>1$ 时 $h'(x)>0$，$h$ 单调递增。故 $h(x)_{\\min}=h(1)=2$；又 $x\\to0^+$ 时 $h(x)\\to+\\infty$，$x\\to+\\infty$ 时 $h(x)\\to4$，故 $h(x)$ 在 $(0,+\\infty)$ 上的值域为 $[2,+\\infty)$。\n\n因此 $y=a$ 与曲线无交点需 $a<2$；$y=-\\frac{1}{a}$ 与曲线无交点需 $-\\frac{1}{a}<2$，即 $\\frac{1}{a}>-2$。结合 $a\\neq0$：当 $a>0$ 时恒成立，得 $0<a<2$；当 $a<0$ 时 $\\frac{1}{a}>-2\\iff 1<-2a\\iff a<-\\frac{1}{2}$。\n\n综上，$a$ 的取值范围为 $\\left(-\\infty,-\\frac{1}{2}\\right)\\cup(0,2)$。",
+      "figureNote": ""
+    },
+    {
+      "no": 20,
+      "type": "solution",
+      "score": 18,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-hyperbola",
+        "kp-conic-range"
+      ],
+      "slot": "sh-sol-20",
+      "stem": "已知双曲线 $\\Gamma:x^2-y^2=1$，点 $P$ 在 $\\Gamma$ 上，$F_1$，$F_2$ 分别为双曲线的左、右焦点。\n\n（1）求点 $(2,0)$ 到双曲线渐近线的距离；\n\n（2）若 $\\overrightarrow{PF_1}\\cdot\\overrightarrow{PF_2}=1$，求 $S_{\\triangle PF_1F_2}$；\n\n（3）记 $\\Omega$ 为双曲线 $\\Gamma$ 满足 $\\begin{cases}x>0\\\\y\\geq-1\\end{cases}$ 和 $\\begin{cases}x<0\\\\y\\leq-1\\end{cases}$ 的部分；直线 $l$，$m$ 均过右焦点 $F_2$，$l$ 与 $\\Omega$ 交于 $P$，$Q$ 两点（分别在第一、第四象限），$m$ 与 $\\Omega$ 交于 $M$，$N$ 两点（分别在第三、第四象限），问：是否存在常数 $\\lambda$，使得对任意直线 $l$，都存在唯一一对应的直线 $m$ 满足 $\\lambda|PQ|=|MN|$？若存在，求出 $\\lambda$ 的值；若不存在，请说明理由。",
+      "answer": "（1）$\\sqrt{2}$；（2）$\\sqrt{2}$；（3）存在，$\\lambda\\in\\left[\\frac{9}{7},+\\infty\\right)$",
+      "explanation": "（1）由 $x^2-y^2=1$ 得 $a=b=1$，$c=\\sqrt{2}$，渐近线为 $y=\\pm x$，即 $x\\pm y=0$。点 $(2,0)$ 到渐近线的距离为 $\\frac{2}{\\sqrt{2}}=\\sqrt{2}$。\n\n（2）设 $P(x_0,y_0)$，则 $x_0^2-y_0^2=1$，$F_1(-\\sqrt{2},0)$，$F_2(\\sqrt{2},0)$。$\\overrightarrow{PF_1}=(-x_0-\\sqrt{2},-y_0)$，$\\overrightarrow{PF_2}=(-x_0+\\sqrt{2},-y_0)$，故 $\\overrightarrow{PF_1}\\cdot\\overrightarrow{PF_2}=x_0^2-2+y_0^2=1$，即 $x_0^2+y_0^2=3$。与 $x_0^2-y_0^2=1$ 联立得 $y_0^2=1$，$|y_0|=1$。于是 $S_{\\triangle PF_1F_2}=\\frac{1}{2}|F_1F_2|\\cdot|y_0|=\\frac{1}{2}\\cdot2\\sqrt{2}\\cdot1=\\sqrt{2}$。\n\n（3）取 $A(-\\sqrt{2},-1)$，$B(\\sqrt{2},-1)$，直线 $AF_2$ 的斜率为 $\\frac{\\sqrt{2}}{4}$。设 $l:x=n_1y+\\sqrt{2}$，由 $l$ 与 $\\Omega$ 交于第一、第四象限两点得 $n_1\\in[0,1)$；设 $m:x=n_2y+\\sqrt{2}$，由 $m$ 与 $\\Omega$ 交于第三、第四象限两点得 $n_2\\in(1,2\\sqrt{2}]$。\n\n将 $l$ 代入 $x^2-y^2=1$ 得 $(n_1^2-1)y^2+2\\sqrt{2}n_1y+1=0$，则 $y_1+y_2=-\\frac{2\\sqrt{2}n_1}{n_1^2-1}$，$y_1y_2=\\frac{1}{n_1^2-1}$，故 $|PQ|=\\sqrt{1+n_1^2}\\cdot\\frac{\\sqrt{(y_1+y_2)^2-4y_1y_2}}{1}=\\frac{2(1+n_1^2)}{1-n_1^2}=2\\left(\\frac{2}{1-n_1^2}-1\\right)$。函数 $f(t)=2\\left(\\frac{2}{1-t^2}-1\\right)$ 在 $[0,1)$ 上单调递增，$f(0)=2$，$t\\to1^-$ 时 $f(t)\\to+\\infty$，故 $|PQ|\\in[2,+\\infty)$。\n\n同理 $|MN|=\\frac{2(1+n_2^2)}{n_2^2-1}=2\\left(\\frac{2}{n_2^2-1}+1\\right)$，函数 $g(s)=2\\left(\\frac{2}{s^2-1}+1\\right)$ 在 $(1,2\\sqrt{2}]$ 上单调递减，$g(2\\sqrt{2})=\\frac{18}{7}$，$s\\to1^+$ 时 $g(s)\\to+\\infty$，故 $|MN|\\in\\left[\\frac{18}{7},+\\infty\\right)$。\n\n要使对任意 $l$ 都存在唯一对应的 $m$ 满足 $\\lambda|PQ|=|MN|$，需 $\\lambda|PQ|$ 的取值集合 $[2\\lambda,+\\infty)$ 包含于 $|MN|$ 的取值集合 $\\left[\\frac{18}{7},+\\infty\\right)$，即 $2\\lambda\\geq\\frac{18}{7}$，解得 $\\lambda\\geq\\frac{9}{7}$。\n\n所以存在常数 $\\lambda$，其取值范围为 $\\left[\\frac{9}{7},+\\infty\\right)$。",
+      "figureNote": "双曲线x²-y²=1，Ω为右支y≥-1部分与左支y≤-1部分；F2(√2,0)为右焦点，A(-√2,-1)，B(√2,-1)。"
+    },
+    {
+      "no": 21,
+      "type": "solution",
+      "score": 18,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-new-def-set",
+        "kp-innovation"
+      ],
+      "slot": "sh-sol-21",
+      "stem": "已知 $(i,j,k)$ 是 $1,2,3$ 的一个排列，若函数 $f_1(x)$，$f_2(x)$，$f_3(x)$，对任意 $x\\in I$，都有 $f_1(x)\\leq f_i(x)$ 且 $f_1(x)+f_2(x)\\leq f_i(x)+f_j(x)$，则称 $(i,j,k)$ 是关于 $f_1(x)$，$f_2(x)$，$f_3(x)$ 的一个 $I$ 排列，则关于 $f_1(x)$，$f_2(x)$，$f_3(x)$ 的 $I$ 排列总数记为 $n_I$。\n\n（1）已知 $I=[3,+\\infty)$，$f_1(x)=x$，$f_2(x)=0$，$f_3(x)=x^2+1$，判断 $(3,1,2)$ 是否为 $I$ 排列；\n\n（2）对 $I=(0,+\\infty)$，$f_1(x)=x-1$，$f_2(x)=x+m$，$f_3(x)=x^2$ 满足条件的 $n_I=6$，求 $m$ 的取值范围；\n\n（3）对 $x\\in[0,+\\infty)$，且对任意 $x\\in[0,+\\infty)$，$0<F(x)<1$，令 $I=[a,+\\infty)$，$f_1(x)=F(x)$，$f_2(x)=\\frac{1}{2}(F(x+a)+F(x-a))$，$f_3(x)=1-e^{-x}$，证明：若 $F(x)$ 严格减，则存在 $a>0$，使 $n_I\\geq4$；若 $F(x)$ 严格增，则存在 $a\\in(0,1)$，$n_I\\neq2$。",
+      "answer": "（1）是 $I$ 排列；（2）$-1\\leq m\\leq-\\frac{1}{4}$；（3）证明见解析",
+      "explanation": "（1）$(i,j,k)=(3,1,2)$，需验证 $f_1(x)\\leq f_3(x)$ 与 $f_1(x)+f_2(x)\\leq f_3(x)+f_1(x)$。$f_1(x)-f_3(x)=x-x^2-1=-\\left(x-\\frac{1}{2}\\right)^2-\\frac{3}{4}\\leq0$，故 $f_1(x)\\leq f_3(x)$ 恒成立；$[f_1(x)+f_2(x)]-[f_3(x)+f_1(x)]=(x+0)-(x^2+1+x)=-x^2-1\\leq0$，故第二个不等式也恒成立。所以 $(3,1,2)$ 是 $I$ 排列。\n\n（2）$n_I=6$ 表示 $1,2,3$ 的全部6个排列都是 $I$ 排列。逐一列出条件：\n①$(1,2,3)$：显然成立；\n②$(1,3,2)$：需 $f_2(x)\\leq f_3(x)$；\n③$(2,1,3)$：需 $f_1(x)\\leq f_2(x)$；\n④$(2,3,1)$：需 $f_1(x)\\leq f_2(x)$ 且 $f_1(x)\\leq f_3(x)$；\n⑤$(3,1,2)$：需 $f_1(x)\\leq f_3(x)$ 且 $f_2(x)\\leq f_3(x)$；\n⑥$(3,2,1)$：需 $f_1(x)\\leq f_3(x)$。\n\n取交集得对任意 $x>0$ 有 $f_1(x)\\leq f_2(x)\\leq f_3(x)$，即 $x-1\\leq x+m\\leq x^2$。由 $x-1\\leq x+m$ 得 $m\\geq-1$；由 $x+m\\leq x^2$ 得 $m\\leq x^2-x=\\left(x-\\frac{1}{2}\\right)^2-\\frac{1}{4}$ 对 $x>0$ 恒成立，故 $m\\leq-\\frac{1}{4}$。所以 $-1\\leq m\\leq-\\frac{1}{4}$。\n\n（3）先证第一个结论。若在 $I=[a,+\\infty)$ 上 $f_1(x)\\leq f_3(x)$ 与 $f_2(x)\\leq f_3(x)$ 同时成立，则排列 $(1,2,3)$、$(1,3,2)$、$(3,1,2)$、$(3,2,1)$ 都是 $I$ 排列，此时 $n_I\\geq4$。\n\n因 $F$ 严格减，在 $[a,+\\infty)$ 上 $F(x)\\leq F(a)\\leq F(0)$；又 $f_3(x)=1-e^{-x}$ 在 $[a,+\\infty)$ 上递增，$f_3(x)\\geq1-e^{-a}$。取 $a=-\\ln(1-F(0))>0$，则 $1-e^{-a}=F(0)$，于是 $f_1(x)=F(x)\\leq F(0)=1-e^{-a}\\leq f_3(x)$。又 $f_2(x)=\\frac{1}{2}(F(x+a)+F(x-a))\\leq\\frac{1}{2}(F(0)+F(0))=F(0)\\leq f_3(x)$。故两不等式同时成立，$n_I\\geq4$。\n\n再证第二个结论（反证法）。假设对任意 $a\\in(0,1)$ 都有 $n_I=2$。注意排列 $(1,2,3)$ 恒为 $I$ 排列，故其余5个排列中恰有一个是 $I$ 排列。\n\n先证 $f_1(x)\\leq f_2(x)$ 不可能在 $[a,+\\infty)$ 上恒成立。若恒成立，则 $F(x)\\leq\\frac{1}{2}(F(x+a)+F(x-a))$，即 $F(x+a)-F(x)\\geq F(x)-F(x-a)$。取 $x_n=2a+na$，令 $\\Delta=F(2a)-F(a)>0$，由 $F$ 严格增得 $F(x_n+a)-F(x_n)\\geq\\cdots\\geq\\Delta$，于是 $F(x_N)-F(x_0)\\geq N\\Delta\\to+\\infty$，与 $0<F(x)<1$ 矛盾。故排列 $(2,1,3)$、$(2,3,1)$ 永不为 $I$ 排列。\n\n于是只剩 $(1,3,2)$（需 $f_2\\leq f_3$）、$(3,1,2)$（需 $f_1\\leq f_3$ 且 $f_2\\leq f_3$）、$(3,2,1)$（需 $f_1\\leq f_3$）。\n\n(i) 若对任意 $x>0$ 都有 $f_1(x)\\leq f_3(x)$，即 $F(x)\\leq1-e^{-x}$，则对任意 $a\\in(0,1)$ 及 $x\\geq a$，由 $F$ 严格增有 $F(x+a)<F(x)$、$F(x-a)\\leq F(x)$，故 $f_2(x)=\\frac{1}{2}(F(x+a)+F(x-a))<F(x)\\leq1-e^{-x}=f_3(x)$，即 $f_2\\leq f_3$ 恒成立。此时 $(1,3,2)$、$(3,1,2)$、$(3,2,1)$ 均为 $I$ 排列，$n_I=4$，与假设矛盾。\n\n(ii) 若存在 $x_0>0$ 使 $F(x_0)>1-e^{-x_0}$，记 $F(x_0)=1-e^{-x_0}+2\\Delta$（$\\Delta>0$）。由 $1-e^{-x}$ 连续递增，可取 $x_1>x_0$ 使 $(1-e^{-x_1})-(1-e^{-x_0})<\\Delta$，则 $F(x_1)>F(x_0)>1-e^{-x_1}$，即 $f_1(x_1)>f_3(x_1)$，故 $f_1\\leq f_3$ 不恒成立。于是若 $n_I=2$，只能是 $(1,3,2)$ 为 $I$ 排列，即 $f_2(x)\\leq f_3(x)$ 在 $[a,+\\infty)$ 上恒成立。取充分小的 $a\\in(0,x_1)$，在 $x=x_1$ 处有 $F(x_1+a)+F(x_1-a)\\leq2(1-e^{-x_1})$。由 $F$ 严格增，$F(x_1+a)>F(x_1)>1-e^{-x_1}+\\Delta$，故 $F(x_1-a)<1-e^{-x_1}-\\Delta$。令 $t=x_1-a$，则对任意 $t\\in(0,x_1)$ 有 $F(t)<1-e^{-x_1}-\\Delta$。特别取 $t=x_0$（因 $0<x_0<x_1$），得 $F(x_0)<1-e^{-x_1}-\\Delta$。但由 $1-e^{-x_1}<1-e^{-x_0}+\\Delta$ 得 $1-e^{-x_1}-\\Delta<1-e^{-x_0}$，故 $F(x_0)<1-e^{-x_0}$，与 $F(x_0)>1-e^{-x_0}$ 矛盾。\n\n综上，必存在 $a\\in(0,1)$ 使 $n_I\\neq2$。",
+      "figureNote": ""
+    }
+  ]
+}

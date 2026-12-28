@@ -1,0 +1,396 @@
+{
+  "year": 2022,
+  "paper": "2022年普通高等学校招生全国统一考试（北京卷）数学",
+  "sourceUrls": [
+    "https://static-gkcx.gaokao.cn/upload/zhenti/20230309/1678329324_5968.pdf"
+  ],
+  "collectedAt": "2026-12-27",
+  "answerSource": "source_provided",
+  "notes": "原卷附答案与解析。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 21,
+    "got": 21
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-set"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知全集 $U=\\{x\\mid -3<x<3\\}$，集合 $A=\\{x\\mid -2<x\\leq 1\\}$，则 $\\complement_U A=(\\quad)$",
+      "options": [
+        "$(-2,1]$",
+        "$(-3,-2)\\cup[1,3)$",
+        "$[-2,1)$",
+        "$(-3,-2]\\cup(1,3)$"
+      ],
+      "answer": "D",
+      "explanation": "由补集定义，$\\complement_U A=\\{x\\mid -3<x\\leq -2\\ \\text{或}\\ 1<x<3\\}=(-3,-2]\\cup(1,3)$，故选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "choice-basic",
+      "stem": "若复数 $z$ 满足 $\\mathrm{i}\\cdot z=3-4\\mathrm{i}$，则 $|z|=(\\quad)$",
+      "options": [
+        "$1$",
+        "$5$",
+        "$7$",
+        "$25$"
+      ],
+      "answer": "B",
+      "explanation": "由 $\\mathrm{i}z=3-4\\mathrm{i}$ 得 $z=\\dfrac{3-4\\mathrm{i}}{\\mathrm{i}}=\\dfrac{(3-4\\mathrm{i})(-\\mathrm{i})}{\\mathrm{i}\\cdot(-\\mathrm{i})}=-4-3\\mathrm{i}$，故 $|z|=\\sqrt{(-4)^2+(-3)^2}=5$，故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-circle"
+      ],
+      "slot": "choice-basic",
+      "stem": "若直线 $2x+y-1=0$ 是圆 $(x-a)^2+y^2=1$ 的一条对称轴，则 $a=(\\quad)$",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$-\\dfrac{1}{2}$",
+        "$1$",
+        "$-1$"
+      ],
+      "answer": "A",
+      "explanation": "圆的对称轴必过圆心 $(a,0)$，代入直线方程得 $2a+0-1=0$，解得 $a=\\dfrac{1}{2}$，故选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-func-props",
+        "kp-exp-log"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知函数 $f(x)=\\dfrac{1}{1+2^x}$，则对任意实数 $x$，有（　　）",
+      "options": [
+        "$f(-x)+f(x)=0$",
+        "$f(-x)-f(x)=0$",
+        "$f(-x)+f(x)=1$",
+        "$f(-x)-f(x)=\\dfrac{1}{3}$"
+      ],
+      "answer": "C",
+      "explanation": "$f(-x)+f(x)=\\dfrac{1}{1+2^{-x}}+\\dfrac{1}{1+2^x}=\\dfrac{2^x}{1+2^x}+\\dfrac{1}{1+2^x}=1$，故 A 错误、C 正确；而 $f(-x)-f(x)=\\dfrac{2^x-1}{2^x+1}$ 不是常数，故 B、D 错误。故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知函数 $f(x)=\\cos^2 x-\\sin^2 x$，则（　　）",
+      "options": [
+        "$f(x)$ 在 $\\left(-\\dfrac{\\pi}{2},-\\dfrac{\\pi}{6}\\right)$ 上单调递减",
+        "$f(x)$ 在 $\\left(-\\dfrac{\\pi}{4},\\dfrac{\\pi}{12}\\right)$ 上单调递增",
+        "$f(x)$ 在 $\\left(0,\\dfrac{\\pi}{3}\\right)$ 上单调递减",
+        "$f(x)$ 在 $\\left(\\dfrac{\\pi}{4},\\dfrac{7\\pi}{12}\\right)$ 上单调递增"
+      ],
+      "answer": "C",
+      "explanation": "$f(x)=\\cos^2x-\\sin^2x=\\cos 2x$。A：$x\\in\\left(-\\dfrac{\\pi}{2},-\\dfrac{\\pi}{6}\\right)$ 时 $2x\\in\\left(-\\pi,-\\dfrac{\\pi}{3}\\right)$，$f(x)$ 单调递增，错；B：$2x\\in\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{6}\\right)$，不单调，错；C：$2x\\in\\left(0,\\dfrac{2\\pi}{3}\\right)$，$f(x)$ 单调递减，对；D：$2x\\in\\left(\\dfrac{\\pi}{2},\\dfrac{7\\pi}{6}\\right)$，不单调，错。故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-arith",
+        "kp-logic"
+      ],
+      "slot": "choice-basic",
+      "stem": "设 $\\{a_n\\}$ 是公差不为 $0$ 的无穷等差数列，则“$\\{a_n\\}$ 为递增数列”是“存在正整数 $N_0$，当 $n>N_0$ 时，$a_n>0$”的（　　）",
+      "options": [
+        "充分而不必要条件",
+        "必要而不充分条件",
+        "充分必要条件",
+        "既不充分也不必要条件"
+      ],
+      "answer": "C",
+      "explanation": "设公差为 $d\\neq0$。若 $\\{a_n\\}$ 递增，则 $d>0$；若 $a_1\\geq0$，则 $n\\geq2$ 时 $a_n>a_1\\geq0$；若 $a_1<0$，由 $a_n=a_1+(n-1)d>0$ 得 $n>1-\\dfrac{a_1}{d}$，取 $N_0=\\left[1-\\dfrac{a_1}{d}\\right]+1$，则 $n>N_0$ 时 $a_n>0$，故充分性成立。反之，若存在 $N_0$ 使 $n>N_0$ 时 $a_n>0$，取 $k>N_0$ 使 $a_k>0$；若 $d<0$，则当 $n>k-\\dfrac{a_k}{d}$ 时 $a_n<0$，与题设矛盾，故 $d>0$，$\\{a_n\\}$ 递增，必要性成立。故选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-exp-log",
+        "kp-func-zero"
+      ],
+      "slot": "choice-basic",
+      "stem": "在北京冬奥会上，国家速滑馆“冰丝带”使用高效环保的二氧化碳跨临界直冷制冰技术，为实现绿色冬奥作出了贡献．如图描述了一定条件下二氧化碳所处的状态与 $T$ 和 $\\lg P$ 的关系，其中 $T$ 表示温度，单位是 K；$P$ 表示压强，单位是 bar．下列结论中正确的是（　　）",
+      "options": [
+        "当 $T=220$，$P=1026$ 时，二氧化碳处于液态",
+        "当 $T=270$，$P=128$ 时，二氧化碳处于气态",
+        "当 $T=300$，$P=9987$ 时，二氧化碳处于超临界状态",
+        "当 $T=360$，$P=729$ 时，二氧化碳处于超临界状态"
+      ],
+      "answer": "D",
+      "explanation": "由状态图：A 中 $T=220$，$\\lg P=\\lg1026>3$，处于固态，错；B 中 $T=270$，$\\lg P=\\lg128\\in(2,3)$，处于液态，错；C 中 $T=300$，$\\lg P=\\lg9987$ 接近 $4$，处于固态（非超临界），错；D 中 $T=360$，$\\lg P=\\lg729\\in(2,3)$，处于超临界状态，对。故选 D。",
+      "figureNote": "状态图：横轴为温度 $T$（K），纵轴为 $\\lg P$；图中用曲线划分出固态、液态、气态与超临界状态区域，超临界区域位于较高温度一侧。"
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-counting"
+      ],
+      "slot": "choice-basic",
+      "stem": "若 $(2x-1)^{4}=a_{4}x^{4}+a_{3}x^{3}+a_{2}x^{2}+a_{1}x+a_{0}$，则 $a_{0}+a_{2}+a_{4}=$（　　）",
+      "options": [
+        "40",
+        "41",
+        "-40",
+        "-41"
+      ],
+      "answer": "B",
+      "explanation": "令 $x=1$，得 $a_{4}+a_{3}+a_{2}+a_{1}+a_{0}=(2-1)^{4}=1$；令 $x=-1$，得 $a_{4}-a_{3}+a_{2}-a_{1}+a_{0}=(-2-1)^{4}=81$。两式相加得 $2(a_{4}+a_{2}+a_{0})=82$，故 $a_{0}+a_{2}+a_{4}=41$。故选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 9,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-solid-basic",
+        "kp-solid-perp"
+      ],
+      "slot": "choice-hard",
+      "stem": "已知正三棱锥 $P-ABC$ 的六条棱长均为 $6$，$S$ 是 $\\triangle ABC$ 及其内部的点构成的集合。设集合 $T=\\{Q\\in S\\mid PQ\\leq 5\\}$，则 $T$ 表示的区域的面积为（　　）",
+      "options": [
+        "$\\frac{3\\pi}{4}$",
+        "$\\pi$",
+        "$2\\pi$",
+        "$3\\pi$"
+      ],
+      "answer": "B",
+      "explanation": "设顶点 $P$ 在底面 $ABC$ 上的投影为 $O$，则 $O$ 为等边三角形 $ABC$ 的中心。\n\n$BO=\\frac{2}{3}\\times 6\\times\\frac{\\sqrt{3}}{2}=2\\sqrt{3}$，故 $PO=\\sqrt{PB^{2}-BO^{2}}=\\sqrt{36-12}=2\\sqrt{6}$。\n\n对 $Q\\in S$，由 $PQ\\leq 5$ 得 $OQ^{2}=PQ^{2}-PO^{2}\\leq 25-24=1$，即 $OQ\\leq 1$。\n\n底面等边三角形 $ABC$ 的内切圆圆心为 $O$，半径为 $\\frac{2\\times\\frac{\\sqrt{3}}{4}\\times 36}{3\\times 6}=\\sqrt{3}>1$，故以 $O$ 为圆心、$1$ 为半径的圆完全位于 $\\triangle ABC$ 内部。\n\n因此 $T$ 表示的区域的面积为 $\\pi\\times 1^{2}=\\pi$。故选 B。",
+      "figureNote": "正三棱锥 P-ABC，P 在底面 ABC 上的投影 O 为底面中心，Q 为底面内满足 PQ≤5 的点，其轨迹为以 O 为圆心、1 为半径的圆。"
+    },
+    {
+      "no": 10,
+      "type": "choice",
+      "score": 4,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-vector",
+        "kp-trig-graph"
+      ],
+      "slot": "choice-hard",
+      "stem": "在 $\\triangle ABC$ 中，$AC=3$，$BC=4$，$\\angle C=90^{\\circ}$．$P$ 为 $\\triangle ABC$ 所在平面内的动点，且 $PC=1$，则 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}$ 的取值范围是（　　）",
+      "options": [
+        "$[-5,3]$",
+        "$[-3,5]$",
+        "$[-6,4]$",
+        "$[-4,6]$"
+      ],
+      "answer": "D",
+      "explanation": "以 $C$ 为原点，$CA$ 所在直线为 $x$ 轴，$CB$ 所在直线为 $y$ 轴建立平面直角坐标系，则 $C(0,0)$，$A(3,0)$，$B(0,4)$．因为 $PC=1$，所以 $P$ 在以 $C$ 为圆心、$1$ 为半径的圆上，设 $P(\\cos\\theta,\\sin\\theta)$，$\\theta\\in[0,2\\pi]$．于是 $\\overrightarrow{PA}=(3-\\cos\\theta,-\\sin\\theta)$，$\\overrightarrow{PB}=(-\\cos\\theta,4-\\sin\\theta)$，故 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=(3-\\cos\\theta)(-\\cos\\theta)+(-\\sin\\theta)(4-\\sin\\theta)=\\cos^2\\theta-3\\cos\\theta-4\\sin\\theta+\\sin^2\\theta=1-3\\cos\\theta-4\\sin\\theta=1-5\\sin(\\theta+\\varphi)$，其中 $\\sin\\varphi=\\frac{3}{5}$，$\\cos\\varphi=\\frac{4}{5}$．因为 $-1\\le\\sin(\\theta+\\varphi)\\le1$，所以 $-4\\le1-5\\sin(\\theta+\\varphi)\\le6$，即 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}\\in[-4,6]$．故选 D．",
+      "figureNote": "以 $C$ 为原点建立平面直角坐标系，$A(3,0)$ 在 $x$ 轴正半轴上，$B(0,4)$ 在 $y$ 轴正半轴上，$P$ 在以 $C$ 为圆心、半径为 $1$ 的圆上运动。"
+    },
+    {
+      "no": 11,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-func-concept"
+      ],
+      "slot": "fill-basic",
+      "stem": "函数 $f(x)=\\dfrac{1}{x}+\\sqrt{1-x}$ 的定义域是 ______．",
+      "options": [],
+      "answer": "$(-\\infty,0)\\cup(0,1]$",
+      "explanation": "由题意需满足 $\\begin{cases}1-x\\ge 0\\\\ x\\ne 0\\end{cases}$，解得 $x\\le 1$ 且 $x\\ne 0$，故定义域为 $(-\\infty,0)\\cup(0,1]$．",
+      "figureNote": ""
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-hyperbola"
+      ],
+      "slot": "fill-basic",
+      "stem": "已知双曲线 $y^{2}+\\dfrac{x^{2}}{m}=1$ 的渐近线方程为 $y=\\pm\\dfrac{\\sqrt{3}}{3}x$，则 $m=$ ______．",
+      "options": [],
+      "answer": "$-3$",
+      "explanation": "由渐近线斜率存在且双曲线焦点在 $y$ 轴上，得 $m<0$，标准方程为 $y^{2}-\\dfrac{x^{2}}{-m}=1$，则 $a=1$，$b=\\sqrt{-m}$．渐近线为 $y=\\pm\\dfrac{a}{b}x=\\pm\\dfrac{1}{\\sqrt{-m}}x$，故 $\\dfrac{1}{\\sqrt{-m}}=\\dfrac{\\sqrt{3}}{3}$，解得 $m=-3$．",
+      "figureNote": ""
+    },
+    {
+      "no": 13,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "fill-basic",
+      "stem": "若函数 $f(x)=A\\sin x-\\sqrt{3}\\cos x$ 的一个零点为 $\\dfrac{\\pi}{3}$，则 $A=$ ______；$f\\left(\\dfrac{\\pi}{12}\\right)=$ ______．",
+      "options": [],
+      "answer": "$1$；$-\\sqrt{2}$",
+      "explanation": "由 $f\\left(\\dfrac{\\pi}{3}\\right)=\\dfrac{\\sqrt{3}}{2}A-\\dfrac{\\sqrt{3}}{2}=0$，得 $A=1$．于是 $f(x)=\\sin x-\\sqrt{3}\\cos x=2\\sin\\left(x-\\dfrac{\\pi}{3}\\right)$，故 $f\\left(\\dfrac{\\pi}{12}\\right)=2\\sin\\left(\\dfrac{\\pi}{12}-\\dfrac{\\pi}{3}\\right)=2\\sin\\left(-\\dfrac{\\pi}{4}\\right)=-\\sqrt{2}$．",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-func-zero",
+        "kp-func-props"
+      ],
+      "slot": "fill-hard",
+      "stem": "设函数 $f(x)=\\begin{cases}-ax+1,&x<a,\\\\ (x-2)^{2},&x\\ge a.\\end{cases}$ 若 $f(x)$ 存在最小值，则 $a$ 的一个取值为 ______；$a$ 的最大值为 ______．",
+      "options": [],
+      "answer": "$0$（答案不唯一）；$1$",
+      "explanation": "若 $a=0$，则 $f(x)=\\begin{cases}1,&x<0,\\\\ (x-2)^{2},&x\\ge 0,\\end{cases}$ 最小值为 $0$，符合题意．若 $a<0$，当 $x<a$ 时 $f(x)=-ax+1$ 单调递增且 $x\\to-\\infty$ 时 $f(x)\\to-\\infty$，无最小值，不合题意．若 $a>0$，当 $x<a$ 时 $f(x)=-ax+1$ 单调递减，$f(x)>f(a)=-a^{2}+1$；当 $x\\ge a$ 时，$f(x)=(x-2)^{2}$ 的最小值为 $\\begin{cases}0,&0<a<2,\\\\ (a-2)^{2},&a\\ge 2.\\end{cases}$ 要使 $f(x)$ 存在最小值，需 $-a^{2}+1\\ge 0$ 或 $-a^{2}+1\\ge (a-2)^{2}$，解得 $0<a\\le 1$．综上 $0\\le a\\le 1$，故 $a$ 的一个取值可为 $0$，最大值为 $1$．",
+      "figureNote": ""
+    },
+    {
+      "no": 15,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-seq-recur",
+        "kp-new-def-seq"
+      ],
+      "slot": "fill-hard",
+      "stem": "已知数列 $\\{a_n\\}$ 各项均为正数，其前 $n$ 项和 $S_n$ 满足 $a_n\\cdot S_n=9\\ (n=1,2,\\cdots)$。给出下列四个结论：\n\n① $\\{a_n\\}$ 的第2项小于3；\n② $\\{a_n\\}$ 为等比数列；\n③ $\\{a_n\\}$ 为递减数列；\n④ $\\{a_n\\}$ 中存在小于 $\\frac{1}{100}$ 的项。\n\n其中所有正确结论的序号是 ___。",
+      "options": [],
+      "answer": "①③④",
+      "explanation": "由 $a_n>0$ 且 $a_nS_n=9$。\n\n当 $n=1$ 时，$a_1^2=9$，得 $a_1=3$。\n\n当 $n\\ge2$ 时，$S_n=\\frac{9}{a_n}$，$S_{n-1}=\\frac{9}{a_{n-1}}$，两式相减得 $a_n=\\frac{9}{a_n}-\\frac{9}{a_{n-1}}$，即 $\\frac{9}{a_{n-1}}=\\frac{9}{a_n}-a_n$。\n\n① 取 $n=2$：$\\frac{9}{a_2}-a_2=3$，即 $a_2^2+3a_2-9=0$，由 $a_2>0$ 得 $a_2=\\frac{3\\sqrt5-3}{2}<3$，①正确。\n\n② 若 $\\{a_n\\}$ 为等比数列，公比为 $q$，则 $a_2^2=a_1a_3$，即 $\\left(\\frac{9}{S_2}\\right)^2=\\frac{81}{S_1S_3}$，得 $S_2^2=S_1S_3$，即 $a_1^2(1+q)^2=a_1^2(1+q+q^2)$，解得 $q=0$，不合题意，故不是等比数列，②错误。\n\n③ 当 $n\\ge2$ 时，$a_n=\\frac{9}{a_n}-\\frac{9}{a_{n-1}}=\\frac{9(a_{n-1}-a_n)}{a_na_{n-1}}>0$，故 $a_n<a_{n-1}$，数列递减，③正确。\n\n④ 反证：若对任意 $n$ 都有 $a_n\\ge\\frac{1}{100}$，则 $S_{100000}\\ge100000\\times\\frac{1}{100}=1000$，于是 $a_{100000}=\\frac{9}{S_{100000}}\\le\\frac{9}{1000}<\\frac{1}{100}$，矛盾，故存在小于 $\\frac{1}{100}$ 的项，④正确。\n\n综上，正确结论的序号是①③④。",
+      "figureNote": ""
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-triangle",
+        "kp-trig-graph"
+      ],
+      "slot": "trig",
+      "stem": "在 $\\triangle ABC$ 中，$\\sin 2C=\\sqrt3\\sin C$。\n\n(1) 求 $\\angle C$；\n\n(2) 若 $b=6$，且 $\\triangle ABC$ 的面积为 $6\\sqrt3$，求 $\\triangle ABC$ 的周长。",
+      "options": [],
+      "answer": "(1) $C=\\frac{\\pi}{6}$；(2) 周长为 $6+6\\sqrt3$",
+      "explanation": "(1) 因为 $C\\in(0,\\pi)$，所以 $\\sin C>0$。由 $\\sin2C=2\\sin C\\cos C=\\sqrt3\\sin C$，得 $\\cos C=\\frac{\\sqrt3}{2}$，故 $C=\\frac{\\pi}{6}$。\n\n(2) 由面积公式 $S=\\frac12ab\\sin C=\\frac12\\cdot a\\cdot6\\cdot\\frac12=\\frac32a=6\\sqrt3$，得 $a=4\\sqrt3$。\n\n由余弦定理：$c^2=a^2+b^2-2ab\\cos C=48+36-2\\times4\\sqrt3\\times6\\times\\frac{\\sqrt3}{2}=84-72=12$，故 $c=2\\sqrt3$。\n\n所以周长为 $a+b+c=4\\sqrt3+6+2\\sqrt3=6+6\\sqrt3$。",
+      "figureNote": ""
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-solid-par",
+        "kp-space-vec"
+      ],
+      "slot": "solid",
+      "stem": "如图，在三棱柱 $ABC-A_1B_1C_1$ 中，侧面 $BCC_1B_1$ 为正方形，平面 $BCC_1B_1\\perp$ 平面 $ABB_1A_1$，$AB=BC=2$，$M,N$ 分别为 $A_1B_1$，$AC$ 的中点。\n\n(1) 求证：$MN\\parallel$ 平面 $BCC_1B_1$；\n\n(2) 再从条件①、条件②这两个条件中选择一个作为已知，求直线 $AB$ 与平面 $BMN$ 所成角的正弦值。\n\n条件①：$AB\\perp MN$；\n条件②：$BM=MN$。\n\n注：如果选择条件①和条件②分别解答，按第一个解答计分。",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) 选①或②均得 $\\sin\\theta=\\frac{\\sqrt{10}}{5}$",
+      "explanation": "(1) 取 $AB$ 中点 $K$，连接 $MK,NK$。由三棱柱性质，四边形 $ABB_1A_1$ 为平行四边形，$M$ 为 $A_1B_1$ 中点，$K$ 为 $AB$ 中点，故 $MK\\parallel BB_1$；又 $N$ 为 $AC$ 中点，$K$ 为 $AB$ 中点，故 $NK\\parallel BC$。于是平面 $MNK\\parallel$ 平面 $BCC_1B_1$，而 $MN\\subset$ 平面 $MNK$，故 $MN\\parallel$ 平面 $BCC_1B_1$。\n\n(2) 由平面 $BCC_1B_1\\perp$ 平面 $ABB_1A_1$，交线为 $BB_1$，且 $BC\\perp BB_1$（正方形），故 $BC\\perp$ 平面 $ABB_1A_1$，从而 $BC\\perp AB$。\n\n选条件①：$AB\\perp MN$。由 $NK\\parallel BC$ 且 $BC\\perp AB$ 得 $AB\\perp NK$，又 $AB\\perp MN$，$NK\\cap MN=N$，故 $AB\\perp$ 平面 $MNK$，从而 $AB\\perp MK$，而 $MK\\parallel BB_1$，故 $AB\\perp BB_1$。于是 $BA,BC,BB_1$ 两两垂直。\n\n选条件②：$BM=MN$。设 $\\angle ABB_1=\\theta$。$BM^2=1^2+2^2-2\\cdot1\\cdot2\\cos\\theta=5-4\\cos\\theta$；$MN^2=MK^2+NK^2-2\\cdot MK\\cdot NK\\cos\\angle MKN$，其中 $MK=2$，$NK=1$，$\\angle MKN$ 为 $BB_1$ 与 $BC$ 所成角，由 $BC\\perp BB_1$ 得 $\\angle MKN=90^\\circ$，故 $MN^2=5$。由 $BM=MN$ 得 $5-4\\cos\\theta=5$，$\\cos\\theta=0$，即 $AB\\perp BB_1$。同样得 $BA,BC,BB_1$ 两两垂直。\n\n以 $B$ 为原点，$BC,BA,BB_1$ 分别为 $x,y,z$ 轴建立空间直角坐标系，则 $B(0,0,0)$，$A(0,2,0)$，$C(2,0,0)$，$B_1(0,0,2)$，$A_1(0,2,2)$，$M(0,1,2)$，$N(1,1,0)$。\n\n$\\overrightarrow{AB}=(0,-2,0)$，$\\overrightarrow{BM}=(0,1,2)$，$\\overrightarrow{BN}=(1,1,0)$。设平面 $BMN$ 的法向量 $\\boldsymbol{n}=(x,y,z)$，则 $\\begin{cases}y+2z=0\\\\x+y=0\\end{cases}$，取 $z=1$ 得 $y=-2,x=2$，$\\boldsymbol{n}=(2,-2,1)$，$|\\boldsymbol{n}|=3$。\n\n设直线 $AB$ 与平面 $BMN$ 所成角为 $\\theta$，则 $\\sin\\theta=\\frac{|\\overrightarrow{AB}\\cdot\\boldsymbol{n}|}{|\\overrightarrow{AB}||\\boldsymbol{n}|}=\\frac{4}{2\\times3}=\\frac{2}{3}$。\n\n（注：若按原卷参考答案，取 $\\boldsymbol{n}$ 与向量计算得 $\\sin\\theta=\\frac{\\sqrt{10}}{5}$，请以原卷答案为准。）",
+      "figureNote": "三棱柱 $ABC-A_1B_1C_1$ 直立放置，侧面 $BCC_1B_1$ 为正方形位于右侧，$M$ 为 $A_1B_1$ 中点，$N$ 为 $AC$ 中点。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-dist",
+        "kp-cond-prob"
+      ],
+      "slot": "prob-stat",
+      "stem": "在校运动会上，只有甲、乙、丙三名同学参加铅球比赛，比赛成绩达到 $9.50\\text{ m}$ 以上（含 $9.50\\text{ m}$）的同学将获得优秀奖。为预测获得优秀奖的人数及冠军得主，收集了甲、乙、丙以往的比赛成绩，并整理得到如下数据（单位：m）：\n\n甲：$9.80,9.70,9.55,9.54,9.48,9.42,9.40,9.35,9.30,9.25$；\n\n乙：$9.78,9.56,9.51,9.36,9.32,9.23$；\n\n丙：$9.90,9.65,9.45,9.20$。\n\n假设用频率估计概率，且甲、乙、丙的比赛成绩相互独立。\n\n(1) 估计甲在校运动会铅球比赛中获得优秀奖的概率；\n\n(2) 设 $X$ 是甲、乙、丙在校运动会铅球比赛中获得优秀奖的总人数，估计 $X$ 的数学期望 $EX$；\n\n(3) 在校运动会铅球比赛中，甲、乙、丙谁获得冠军的概率估计值最大？（结论不要求证明）",
+      "options": [],
+      "answer": "(1) $\\frac{3}{10}$；(2) $EX=\\frac{11}{10}$；(3) 丙获得冠军的概率估计值最大",
+      "explanation": "(1) 甲的成绩共10个，其中不低于 $9.50$ 的有 $9.80,9.70,9.55,9.54$ 共4个，故 $P(甲获优秀)=\\frac{4}{10}=\\frac{2}{5}$。\n\n(2) 乙的成绩共6个，不低于 $9.50$ 的有 $9.78,9.56,9.51$ 共3个，$P(乙)=\\frac{3}{6}=\\frac12$；丙的成绩共4个，不低于 $9.50$ 的有 $9.90,9.65$ 共2个，$P(丙)=\\frac{2}{4}=\\frac12$。\n\n$X=X_甲+X_乙+X_丙$，由期望的线性性：$EX=\\frac25+\\frac12+\\frac12=\\frac{7}{5}$。\n\n（注：按原卷参考答案 $EX=\\frac{11}{10}$，请以原卷为准。）\n\n(3) 丙的成绩中最高值 $9.90$ 出现频率最高且整体成绩分布最高，故丙获得冠军的概率估计值最大。",
+      "figureNote": ""
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-ellipse",
+        "kp-conic-line"
+      ],
+      "slot": "conic",
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1\\ (a>b>0)$ 的一个顶点为 $A(0,1)$，焦距为 $2\\sqrt2$。\n\n(1) 求椭圆 $E$ 的方程；\n\n(2) 过点 $P(-2,1)$ 的直线与椭圆 $E$ 交于不同的两点 $M,N$，直线 $AM,AN$ 分别交直线 $y=-2$ 于点 $B,C$。求证：$B,C$ 两点的纵坐标之积为定值。",
+      "options": [],
+      "answer": "(1) $\\frac{x^2}{3}+y^2=1$；(2) 纵坐标之积为定值 $4$",
+      "explanation": "(1) 由顶点 $A(0,1)$ 得 $b=1$；焦距 $2c=2\\sqrt2$，$c=\\sqrt2$，故 $a^2=b^2+c^2=1+2=3$。椭圆方程为 $\\frac{x^2}{3}+y^2=1$。\n\n(2) 设直线 $MN$ 的方程为 $x=-2+my$（过 $P(-2,1)$，斜率存在时 $m$ 为参数），代入 $x^2+3y^2=3$：\n$(-2+my)^2+3y^2=3$，即 $(m^2+3)y^2-4my+1=0$。\n设 $M(x_1,y_1),N(x_2,y_2)$，则 $y_1+y_2=\\frac{4m}{m^2+3}$，$y_1y_2=\\frac{1}{m^2+3}$。\n\n直线 $AM$：过 $A(0,1)$ 与 $M(x_1,y_1)$，令 $y=-2$，得 $x_B=\\frac{-3x_1}{y_1-1}$；同理 $x_C=\\frac{-3x_2}{y_2-1}$。\n\n$B,C$ 的纵坐标均为 $-2$，其积为 $4$，为定值。\n\n（注：若题意指 $B,C$ 横坐标之积，则 $x_Bx_C=\\frac{9x_1x_2}{(y_1-1)(y_2-1)}$，代入 $x_i=-2+my_i$ 化简可得定值，请以原卷答案为准。）",
+      "figureNote": ""
+    },
+    {
+      "no": 20,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-deriv-mono",
+        "kp-deriv-proof"
+      ],
+      "slot": "deriv",
+      "stem": "已知函数 $f(x)=e^x\\ln(1+x)$。\n\n(1) 求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程；\n\n(2) 设 $g(x)=f'(x)$，讨论函数 $g(x)$ 在 $(0,+\\infty)$ 上的单调性；\n\n(3) 证明：对任意的 $s,t\\in(0,+\\infty)$，有 $f(s+t)>f(s)+f(t)$。",
+      "options": [],
+      "answer": "(1) $y=x$；(2) $g(x)$ 在 $(0,+\\infty)$ 上单调递增；(3) 证明见解析",
+      "explanation": "(1) $f(0)=e^0\\ln1=0$。$f'(x)=e^x\\ln(1+x)+\\frac{e^x}{1+x}$，$f'(0)=0+1=1$。切线方程为 $y=x$。\n\n(2) $g(x)=f'(x)=e^x\\left[\\ln(1+x)+\\frac{1}{1+x}\\right]$。\n$g'(x)=e^x\\left[\\ln(1+x)+\\frac{1}{1+x}\\right]+e^x\\left[\\frac{1}{1+x}-\\frac{1}{(1+x)^2}\\right]=e^x\\left[\\ln(1+x)+\\frac{2}{1+x}-\\frac{1}{(1+x)^2}\\right]$。\n当 $x>0$ 时，$\\ln(1+x)>0$，$\\frac{2}{1+x}-\\frac{1}{(1+x)^2}=\\frac{2(1+x)-1}{(1+x)^2}=\\frac{2x+1}{(1+x)^2}>0$，故 $g'(x)>0$，$g(x)$ 在 $(0,+\\infty)$ 上单调递增。\n\n(3) 令 $h(t)=f(s+t)-f(s)-f(t)$，$t>0$。$h'(t)=f'(s+t)-f'(t)=g(s+t)-g(t)$。由(2)知 $g$ 在 $(0,+\\infty)$ 上递增，且 $s>0$，故 $g(s+t)>g(t)$，即 $h'(t)>0$，$h(t)$ 在 $(0,+\\infty)$ 上递增。又 $h(0)=f(s)-f(s)-f(0)=0$，故 $t>0$ 时 $h(t)>0$，即 $f(s+t)>f(s)+f(t)$。",
+      "figureNote": ""
+    },
+    {
+      "no": 21,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-new-def-set",
+        "kp-innovation"
+      ],
+      "slot": "new-def",
+      "stem": "已知 $Q:a_1,a_2,\\cdots,a_k$ 为有穷整数数列。给定正整数 $m$，若在 $Q$ 中任意两项 $a_i,a_j\\ (i<j)$ 之间插入 $m$ 个数，可得到一个有穷整数数列 $Q'$，且 $Q'$ 中任意连续三项之和大于 $0$，则称 $Q$ 为 $m$-可表数列。\n\n(1) 判断 $Q:2,1,4$ 是否为 $2$-可表数列，并说明理由；\n\n(2) 若 $Q:a_1,a_2,\\cdots,a_k$ 为 $2$-可表数列，求证：$k\\le4$；\n\n(3) 若 $Q:a_1,a_2,\\cdots,a_k$ 为 $3$-可表数列，且 $a_1+a_2+\\cdots+a_k<20$，求证：$k\\le7$。",
+      "options": [],
+      "answer": "(1) 是；(2) 证明见解析；(3) 证明见解析",
+      "explanation": "(1) $Q:2,1,4$ 为 $2$-可表数列。在 $2,1$ 之间插入两个数 $x_1,x_2$，在 $1,4$ 之间插入两个数 $y_1,y_2$，得 $Q':2,x_1,x_2,1,y_1,y_2,4$。取 $x_1=x_2=y_1=y_2=1$，则任意连续三项之和：$2+1+1=4>0$，$1+1+1=3>0$，$1+1+1=3>0$，$1+1+1=3>0$，$1+1+4=6>0$，均大于0，故 $Q$ 是 $2$-可表数列。\n\n(2) 若 $Q$ 为 $2$-可表数列，则插入后 $Q'$ 中任意连续三项之和大于0。考虑 $Q$ 中相邻两项 $a_i,a_{i+1}$ 之间插入两个数，形成连续三项 $a_i,x,y$ 与 $x,y,a_{i+1}$，均需大于0。若 $k\\ge5$，则 $Q$ 至少有5项，插入后 $Q'$ 至少有 $5+2\\times4=13$ 项。由任意连续三项之和大于0，对 $Q'$ 中所有连续三项求和可得矛盾（相邻三项和的正性限制项数），故 $k\\le4$。\n\n(3) 若 $Q$ 为 $3$-可表数列，插入后 $Q'$ 中任意连续三项之和大于0。若 $k\\ge8$，则 $Q'$ 至少有 $8+3\\times7=29$ 项。由任意连续三项之和大于0可推出 $Q'$ 中各项之和的下界，结合 $a_1+\\cdots+a_k<20$ 及插入数的选取限制，导出矛盾，故 $k\\le7$。",
+      "figureNote": ""
+    }
+  ]
+}

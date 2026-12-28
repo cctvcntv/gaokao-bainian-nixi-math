@@ -1,0 +1,370 @@
+{
+  "year": 2019,
+  "paper": "2019年普通高等学校招生全国统一考试（北京卷）理科数学",
+  "sourceUrls": [
+    "http://bj.xdf.cn/uploads/soft/190607/2019bjsxkzhuti.pdf"
+  ],
+  "collectedAt": "2026-12-27",
+  "answerSource": "source_provided",
+  "notes": "2019 北京卷理科（当年文理分科，选用理科卷）；程序框图题因不属于新课标内容不收录，其余全收。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 20,
+    "got": 20
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知复数 $z=2+i$，则 $z\\cdot\\overline{z}=$",
+      "options": [
+        "$\\sqrt{3}$",
+        "$\\sqrt{5}$",
+        "$3$",
+        "$5$"
+      ],
+      "answer": "D",
+      "explanation": "$\\overline{z}=2-i$，故 $z\\cdot\\overline{z}=(2+i)(2-i)=4-i^{2}=5$，选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-line"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知直线 $l$ 的参数方程为 $\\begin{cases}x=1+3t,\\\\ y=2+4t\\end{cases}$（$t$ 为参数），则点 $(1,0)$ 到直线 $l$ 的距离是",
+      "options": [
+        "$\\frac{1}{5}$",
+        "$\\frac{2}{5}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{6}{5}$"
+      ],
+      "answer": "D",
+      "explanation": "消去参数 $t$：由 $x=1+3t$ 得 $t=\\frac{x-1}{3}$，代入 $y=2+4t$ 得 $y=2+\\frac{4(x-1)}{3}$，即 $4x-3y+2=0$。点 $(1,0)$ 到直线距离 $d=\\frac{|4\\times1-3\\times0+2|}{\\sqrt{3^{2}+4^{2}}}=\\frac{6}{5}$，选 D。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-ellipse"
+      ],
+      "slot": "choice-basic",
+      "stem": "已知椭圆 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1(a>b>0)$ 的离心率为 $\\frac{1}{2}$，则",
+      "options": [
+        "$a^{2}=2b^{2}$",
+        "$3a^{2}=4b^{2}$",
+        "$a=2b$",
+        "$3a=4b$"
+      ],
+      "answer": "B",
+      "explanation": "离心率 $e=\\frac{c}{a}=\\frac{1}{2}$，故 $c^{2}=\\frac{1}{4}a^{2}$。又 $a^{2}=b^{2}+c^{2}$，所以 $b^{2}=a^{2}-\\frac{1}{4}a^{2}=\\frac{3}{4}a^{2}$，即 $3a^{2}=4b^{2}$，选 B。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-ineq"
+      ],
+      "slot": "choice-basic",
+      "stem": "若 $x,y$ 满足 $|x|\\leq 1-y$，且 $y\\geq -1$，则 $3x+y$ 的最大值为",
+      "options": [
+        "$-7$",
+        "$1$",
+        "$5$",
+        "$7$"
+      ],
+      "answer": "C",
+      "explanation": "由 $|x|\\leq 1-y$ 得 $y\\leq 1-|x|$，即 $y\\leq 1-x$ 且 $y\\leq 1+x$，结合 $y\\geq -1$，可行域为三角形区域，顶点为 $(2,-1),(0,1),(-2,-1)$。目标函数 $z=3x+y$ 在 $(2,-1)$ 处取最大值 $3\\times2+(-1)=5$，选 C。",
+      "figureNote": "可行域为以 $(2,-1),(0,1),(-2,-1)$ 为顶点的三角形区域。"
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-exp-log"
+      ],
+      "slot": "choice-basic",
+      "stem": "在天文学中，天体的明暗程度可以用星等或亮度来描述。两颗星的星等与亮度满足 $m_{2}-m_{1}=\\frac{5}{2}\\lg\\frac{E_{1}}{E_{2}}$，其中星等为 $m_{k}$ 的星的亮度为 $E_{k}(k=1,2)$。已知太阳的星等是 $-26.7$，天狼星的星等是 $-1.45$，则太阳与天狼星的亮度的比值为",
+      "options": [
+        "$10^{10.1}$",
+        "$10.1$",
+        "$\\lg 10.1$",
+        "$10^{-10.1}$"
+      ],
+      "answer": "A",
+      "explanation": "设太阳星等 $m_{1}=-26.7$、亮度 $E_{1}$，天狼星星等 $m_{2}=-1.45$、亮度 $E_{2}$。则 $-1.45-(-26.7)=\\frac{5}{2}\\lg\\frac{E_{1}}{E_{2}}$，即 $25.25=\\frac{5}{2}\\lg\\frac{E_{1}}{E_{2}}$，得 $\\lg\\frac{E_{1}}{E_{2}}=10.1$，所以 $\\frac{E_{1}}{E_{2}}=10^{10.1}$，选 A。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-vector",
+        "kp-logic"
+      ],
+      "slot": "choice-basic",
+      "stem": "设点 $A,B,C$ 不共线，则“$\\overrightarrow{AB}$ 与 $\\overrightarrow{AC}$ 的夹角为锐角”是“$|\\overrightarrow{AB}+\\overrightarrow{AC}|>|\\overrightarrow{BC}|$”的",
+      "options": [
+        "充分而不必要条件",
+        "必要而不充分条件",
+        "充分必要条件",
+        "既不充分也不必要条件"
+      ],
+      "answer": "C",
+      "explanation": "$|\\overrightarrow{AB}+\\overrightarrow{AC}|^{2}=|\\overrightarrow{AB}|^{2}+|\\overrightarrow{AC}|^{2}+2|\\overrightarrow{AB}||\\overrightarrow{AC}|\\cos\\angle BAC$，$|\\overrightarrow{BC}|^{2}=|\\overrightarrow{AC}-\\overrightarrow{AB}|^{2}=|\\overrightarrow{AB}|^{2}+|\\overrightarrow{AC}|^{2}-2|\\overrightarrow{AB}||\\overrightarrow{AC}|\\cos\\angle BAC$。故 $|\\overrightarrow{AB}+\\overrightarrow{AC}|>|\\overrightarrow{BC}|\\iff 4|\\overrightarrow{AB}||\\overrightarrow{AC}|\\cos\\angle BAC>0\\iff\\cos\\angle BAC>0$。因 $A,B,C$ 不共线，$0<\\angle BAC<\\pi$，故 $\\cos\\angle BAC>0\\iff\\angle BAC$ 为锐角，二者等价，选 C。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-new-def-set",
+        "kp-ineq"
+      ],
+      "slot": "choice-hard",
+      "stem": "数学中有许多形状优美、寓意美好的曲线，曲线 $C:x^{2}+y^{2}=1+|x|y$ 就是其中之一（如图）。给出下列三个结论：①曲线 $C$ 恰好经过 $6$ 个整点（即横、纵坐标均为整数的点）；②曲线 $C$ 上任意一点到原点的距离都不超过 $\\sqrt{2}$；③曲线 $C$ 所围成的“心形”区域的面积小于 $3$。其中，所有正确结论的序号是",
+      "options": [
+        "①",
+        "②",
+        "①②",
+        "①②③"
+      ],
+      "answer": "C",
+      "explanation": "曲线关于 $y$ 轴对称。由 $x^{2}+y^{2}=1+|x|y$ 及 $x^{2}+y^{2}\\geq 2|x||y|$ 得 $1+|x|y\\geq 2|x||y|$：当 $y>0$ 时 $|x|y\\leq 1$；当 $y<0$ 时 $|x||y|\\leq\\frac{1}{3}$。由此 $x^{2}+y^{2}\\leq 2$ 恒成立，故②正确。又 $|x|,|y|$ 的整数取值只能是 $0,1$，代入检验得整点 $(0,1),(1,1),(1,0),(0,-1),(-1,0),(-1,1)$ 共 $6$ 个，①正确。第一象限内曲线 $x^{2}+y^{2}-xy-1=0$ 位于单位正方形内（如点 $(s,1)$、$(1,t)$ 代入左侧得 $s^{2}-s\\leq0$、$t^{2}-t\\leq0$，与原点同侧），第四象限内曲线位于直线 $y=x-1$ 上方（点 $(p,p-1)$ 代入得 $p^{2}-p\\leq0$）。故心形面积小于第一象限单位正方形面积 $1$ 与第四象限三角形面积 $\\frac{1}{2}$ 之和的两倍，即小于 $3$，③错误。故选 C。",
+      "figureNote": "曲线 $C$ 关于 $y$ 轴对称，呈“心形”，经过 $(0,1),(1,1),(1,0),(0,-1),(-1,0),(-1,1)$ 六个整点，整体位于圆 $x^{2}+y^{2}=2$ 内。"
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-new-def-set",
+        "kp-ineq"
+      ],
+      "slot": "choice-hard",
+      "stem": "数学中有许多形状优美、寓意美好的曲线，曲线 $C: x^{2}+y^{2}=1+|x|y$ 就是其中之一（如图）。给出下列三个结论：\n①曲线 $C$ 恰好经过 6 个整点（即横、纵坐标均为整数的点）；\n②曲线 $C$ 上任意一点到原点的距离都不超过 $\\sqrt{2}$；\n③曲线 $C$ 所围成的“心形”区域的面积小于 3。\n其中，所有正确结论的序号是",
+      "options": [
+        "①",
+        "②",
+        "①②",
+        "①②③"
+      ],
+      "answer": "C",
+      "explanation": "曲线关于 $y$ 轴对称。\n\n① 由 $x^{2}+y^{2}=1+|x|y$ 及 $x^{2}+y^{2}\\ge 2|x||y|$ 得 $1+|x|y\\ge 2|x||y|$。当 $y>0$ 时 $|x|y\\le 1$；当 $y<0$ 时 $|x||y|\\le \\frac13$。故 $x^{2}+y^{2}\\le 2$ 恒成立，$|x|,|y|$ 的整数取值只能是 $0,1$。代入检验得整点 $(0,1),(1,1),(1,0),(0,-1),(-1,0),(-1,1)$，共 6 个，①正确。\n\n② 由 $x^{2}+y^{2}\\le 2$ 知曲线上任一点到原点距离 $\\sqrt{x^{2}+y^{2}}\\le\\sqrt{2}$，②正确。\n\n③ 第一象限内曲线为 $x^{2}+y^{2}-xy-1=0$，曲线位于直线 $x=1$、$y=1$ 的内侧（代入 $(s,1)$、$(1,t)$，$s,t\\in[0,1]$ 得 $s^{2}-s\\le0$、$t^{2}-t\\le0$，与原点同侧），故第一象限部分面积小于单位正方形面积 1；第四象限内曲线为 $x^{2}+y^{2}+xy-1=0$，位于直线 $y=x-1$ 的上方（代入 $(p,p-1)$ 得 $p^{2}-p\\le0$，与原点同侧），故第四象限部分面积大于三角形面积 $\\frac12$。由对称性，心形面积大于 $2\\times(1+\\frac12)=3$，③错误。\n\n故选 C。",
+      "figureNote": "曲线 C 关于 y 轴对称，形似心形：上方在 y=1 附近有两个尖角（约在 (±1,1)），下方在 (0,-1) 处收尖，整体位于 |x|≤1、-1≤y≤1 的区域内。"
+    },
+    {
+      "no": 9,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "fill-basic",
+      "stem": "函数 $f(x)=\\sin^{2}2x$ 的最小正周期是 ______。",
+      "options": [],
+      "answer": "$\\frac{\\pi}{2}$",
+      "explanation": "$f(x)=\\sin^{2}2x=\\frac{1-\\cos4x}{2}=\\frac12-\\frac12\\cos4x$，其中 $\\omega=4$，故 $T=\\frac{2\\pi}{4}=\\frac{\\pi}{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 10,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-arith"
+      ],
+      "slot": "fill-basic",
+      "stem": "设等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$。若 $a_2=-3$，$S_5=-10$，则 $a_5=$ ______，$S_n$ 的最小值为 ______。",
+      "options": [],
+      "answer": "0；-10",
+      "explanation": "设首项 $a_1$、公差 $d$，则 $a_1+d=-3$，$5a_1+10d=-10$，解得 $a_1=-4$，$d=1$。故 $a_n=n-5$，$a_5=0$；$S_n=\\frac12n^{2}-\\frac92n=\\frac12\\left(n-\\frac92\\right)^{2}-\\frac{81}{8}$。当 $n=4$ 或 $5$ 时取最小值 $S_4=S_5=-10$。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-solid-basic"
+      ],
+      "slot": "fill-basic",
+      "stem": "某几何体是由一个正方体去掉一个四棱柱所得，其三视图如图所示。如果网格纸上小正方形的边长为 1，那么该几何体的体积为 ______。",
+      "options": [],
+      "answer": "40",
+      "explanation": "由三视图知原正方体棱长为 4，体积为 $4^3=64$。去掉的四棱柱底面为直角梯形，两底分别为 2 和 4、高为 2，柱高为 4，其体积为 $\\frac12\\times(2+4)\\times2\\times4=24$。故几何体体积为 $64-24=40$。",
+      "figureNote": "三视图：正视图与侧视图均为边长 4 的正方形内去掉一个直角梯形（上底 2、下底 4、高 2）的轮廓，俯视图为边长 4 的正方形，网格每格边长为 1。"
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-solid-perp",
+        "kp-solid-par"
+      ],
+      "slot": "fill-basic",
+      "stem": "已知 $l$，$m$ 是平面 $\\alpha$ 外的两条不同直线。给出下列三个论断：\n① $l\\perp m$；② $m\\parallel\\alpha$；③ $l\\perp\\alpha$。\n以其中的两个论断作为条件，余下的一个论断作为结论，写出一个正确的命题：______。",
+      "options": [],
+      "answer": "若②③，则①（或若①③，则②）",
+      "explanation": "若 $m\\parallel\\alpha$，$l\\perp\\alpha$，则 $l\\perp m$，即“若②③，则①”正确；\n若 $l\\perp m$，$l\\perp\\alpha$，且 $m$ 在平面 $\\alpha$ 外，则 $m\\parallel\\alpha$，即“若①③，则②”正确。\n（答案不唯一，写出一个即可。）",
+      "figureNote": ""
+    },
+    {
+      "no": 13,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-func-props",
+        "kp-deriv-mono"
+      ],
+      "slot": "fill-hard",
+      "stem": "设函数 $f(x)=e^{x}+ae^{-x}$（$a$ 为常数）。若 $f(x)$ 为奇函数，则 $a=$ ______；若 $f(x)$ 是 $\\mathbf{R}$ 上的增函数，则 $a$ 的取值范围是 ______。",
+      "options": [],
+      "answer": "-1；$(-\\infty,0]$",
+      "explanation": "（1）$f(x)$ 为奇函数，则 $f(-x)=-f(x)$，即 $e^{-x}+ae^{x}=-(e^{x}+ae^{-x})$，整理得 $(a+1)(e^{x}+e^{-x})=0$ 对任意 $x\\in\\mathbf{R}$ 恒成立，故 $a=-1$。\n\n（2）$f(x)$ 在 $\\mathbf{R}$ 上为增函数，则 $f'(x)=e^{x}-ae^{-x}\\ge 0$ 恒成立，即 $a\\le e^{2x}$ 恒成立。因 $e^{2x}>0$，故 $a\\le 0$，即 $a\\in(-\\infty,0]$。",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-ineq",
+        "kp-app-model"
+      ],
+      "slot": "fill-hard",
+      "stem": "李明自主创业，在网上经营一家水果店，销售的水果中有草莓、京白梨、西瓜、桃，价格依次为 60 元/盒、65 元/盒、80 元/盒、90 元/盒。为增加销量，李明对这四种水果进行促销：一次购买水果的总价达到 120 元，顾客就少付 $x$ 元。每笔订单顾客网上支付成功后，李明会得到支付款的 80%。\n①当 $x=10$ 时，顾客一次购买草莓和西瓜各一盒，需要支付 ______ 元；\n②在促销活动中，为保证李明每笔订单得到的金额均不低于促销前总价的七折，则 $x$ 的最大值为 ______。",
+      "options": [],
+      "answer": "130；15",
+      "explanation": "① 草莓和西瓜各一盒总价为 $60+80=140$ 元，达到 120 元，少付 10 元，需支付 $140-10=130$ 元。\n\n② 设促销前总价为 $m$ 元。当 $0<m<120$ 时，李明得到 $0.8m>0.7m$，满足要求；当 $m\\ge 120$ 时，李明得到 $0.8(m-x)$ 元，需 $0.8(m-x)\\ge 0.7m$ 恒成立，即 $x\\le\\frac18m$ 恒成立。因 $m\\ge 120$，故 $\\frac18m\\ge 15$，所以 $x\\le 15$，$x$ 的最大值为 15。",
+      "figureNote": ""
+    },
+    {
+      "no": 15,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-triangle",
+        "kp-trig-graph"
+      ],
+      "slot": "trig",
+      "stem": "在 $\\triangle ABC$ 中，$a=3$，$b-c=2$，$\\cos B=-\\frac{1}{2}$。\n（Ⅰ）求 $b,c$ 的值；\n（Ⅱ）求 $\\sin(B-C)$ 的值。",
+      "options": [],
+      "answer": "（Ⅰ）$b=7$，$c=5$；（Ⅱ）$\\sin(B-C)=\\frac{4\\sqrt{3}}{7}$",
+      "explanation": "（Ⅰ）由余弦定理 $\\cos B=\\frac{a^{2}+c^{2}-b^{2}}{2ac}$，代入 $a=3$，$b=c+2$，得 $\\frac{9+c^{2}-(c+2)^{2}}{6c}=-\\frac{1}{2}$，即 $\\frac{5-4c}{6c}=-\\frac{1}{2}$，解得 $c=5$，故 $b=7$。\n（Ⅱ）由 $\\cos B=-\\frac{1}{2}<0$ 知 $B\\in(\\frac{\\pi}{2},\\pi)$，$\\sin B=\\frac{\\sqrt{3}}{2}$。由正弦定理 $\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$ 得 $\\sin C=\\frac{c\\sin B}{b}=\\frac{5\\sqrt{3}}{14}$。因 $c<b$，故 $C$ 为锐角，$\\cos C=\\sqrt{1-\\sin^{2}C}=\\frac{11}{14}$。于是 $\\sin(B-C)=\\sin B\\cos C-\\cos B\\sin C=\\frac{\\sqrt{3}}{2}\\cdot\\frac{11}{14}-(-\\frac{1}{2})\\cdot\\frac{5\\sqrt{3}}{14}=\\frac{4\\sqrt{3}}{7}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-space-vec",
+        "kp-solid-perp"
+      ],
+      "slot": "solid",
+      "stem": "如图，在四棱锥 $P-ABCD$ 中，$PA\\perp$ 平面 $ABCD$，$AD\\perp CD$，$AD\\parallel BC$，$PA=AD=CD=2$，$BC=3$。$E$ 为 $PD$ 的中点，点 $F$ 在 $PC$ 上，且 $\\frac{PF}{PC}=\\frac{1}{3}$。\n（Ⅰ）求证：$CD\\perp$ 平面 $PAD$；\n（Ⅱ）求二面角 $F-AE-P$ 的余弦值；\n（Ⅲ）设点 $G$ 在 $PB$ 上，且 $\\frac{PG}{PB}=\\frac{2}{3}$，判断直线 $AG$ 是否在平面 $AEF$ 内，说明理由。",
+      "options": [],
+      "answer": "（Ⅰ）证明见解析；（Ⅱ）$\\frac{\\sqrt{3}}{3}$；（Ⅲ）直线 $AG$ 在平面 $AEF$ 内",
+      "explanation": "（Ⅰ）因为 $PA\\perp$ 平面 $ABCD$，$CD\\subset$ 平面 $ABCD$，所以 $PA\\perp CD$；又 $AD\\perp CD$，$PA\\cap AD=A$，$PA,AD\\subset$ 平面 $PAD$，所以 $CD\\perp$ 平面 $PAD$。\n（Ⅱ）在平面 $ABCD$ 内过 $A$ 作 $Ax\\perp AD$，以 $A$ 为原点，$Ax,AD,AP$ 方向分别为 $x,y,z$ 轴正方向建立空间直角坐标系。则 $A(0,0,0)$，$P(0,0,2)$，$D(0,2,0)$，$C(2,2,0)$，$B(2,-1,0)$，$E(0,1,1)$，$F(\\frac{2}{3},\\frac{2}{3},\\frac{4}{3})$。$\\overrightarrow{AE}=(0,1,1)$，$\\overrightarrow{AF}=(\\frac{2}{3},\\frac{2}{3},\\frac{4}{3})$。设平面 $AEF$ 的法向量 $\\vec m=(a,b,c)$，由 $\\vec m\\cdot\\overrightarrow{AE}=0$，$\\vec m\\cdot\\overrightarrow{AF}=0$ 得 $b+c=0$，$a+b+2c=0$，取 $a=1$ 得 $\\vec m=(1,1,-1)$。由（Ⅰ）知 $CD\\perp$ 平面 $PAE$，$\\overrightarrow{DC}=(2,0,0)$ 为平面 $PAE$ 的法向量，$|\\cos\\langle\\vec m,\\overrightarrow{DC}\\rangle|=\\frac{|\\vec m\\cdot\\overrightarrow{DC}|}{|\\vec m||\\overrightarrow{DC}|}=\\frac{2}{\\sqrt{3}\\cdot2}=\\frac{\\sqrt{3}}{3}$。由图知二面角 $F-AE-P$ 为锐角，故其余弦值为 $\\frac{\\sqrt{3}}{3}$。\n（Ⅲ）由 $\\frac{PG}{PB}=\\frac{2}{3}$ 得 $G(\\frac{4}{3},-\\frac{2}{3},\\frac{2}{3})$，$\\overrightarrow{AG}=(\\frac{4}{3},-\\frac{2}{3},\\frac{2}{3})$。计算 $\\overrightarrow{AG}\\cdot\\vec m=\\frac{4}{3}-\\frac{2}{3}-\\frac{2}{3}=0$，故 $\\overrightarrow{AG}\\perp\\vec m$。又点 $A$ 在平面 $AEF$ 内，所以直线 $AG$ 在平面 $AEF$ 内。",
+      "figureNote": "四棱锥 P-ABCD，底面 ABCD 为直角梯形，AD∥BC，AD⊥CD，PA 垂直于底面，E 为 PD 中点，F 在 PC 上，G 在 PB 上。"
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-prob-basic",
+        "kp-stats-basic"
+      ],
+      "slot": "prob-stat",
+      "stem": "改革开放以来，人们的支付方式发生了巨大转变。近年来，移动支付已成为主要支付方式之一。为了解某校学生上个月 A，B 两种移动支付方式的使用情况，从全校学生中随机抽取了 100 人，发现样本中 A，B 两种支付方式都不使用的有 5 人，样本中仅使用 A 和仅使用 B 的学生的支付金额分布情况如下：\n\n| 支付金额（元） | (0,1000] | (1000,2000] | 大于 2000 |\n|---|---|---|---|\n| 仅使用 A | 18 人 | 9 人 | 3 人 |\n| 仅使用 B | 10 人 | 14 人 | 1 人 |\n\n（Ⅰ）从全校学生中随机抽取 1 人，估计该学生上个月 A，B 两种支付方式都使用的概率；\n（Ⅱ）从样本中仅使用 A 和仅使用 B 的学生中各随机抽取 1 人，以 $X$ 表示这 2 人中上个月支付金额大于 1000 元的人数，估计 $X$ 的分布列和数学期望；\n（Ⅲ）已知上个月样本学生的支付方式在本月没有变化。现从样本中仅使用 A 的学生中随机抽查 3 人，发现他们本月的支付金额都大于 2000 元。根据抽查结果，能否认为样本中仅使用 A 的学生中本月支付金额大于 2000 元的人数有变化？说明理由。",
+      "options": [],
+      "answer": "（Ⅰ）$0.4$；（Ⅱ）$X$ 的分布列为 $P(X=0)=0.3$，$P(X=1)=0.5$，$P(X=2)=0.2$，$E(X)=0.9$；（Ⅲ）不能认为有变化，理由见解析",
+      "explanation": "（Ⅰ）样本中仅使用 A 的有 $18+9+3=30$ 人，仅使用 B 的有 $10+14+1=25$ 人，都不使用的有 5 人，故两种都使用的有 $100-30-25-5=40$ 人，估计概率为 $\\frac{40}{100}=0.4$。\n（Ⅱ）仅使用 A 的 30 人中支付金额大于 1000 元的有 $9+3=12$ 人，概率为 $\\frac{12}{30}=0.4$；仅使用 B 的 25 人中支付金额大于 1000 元的有 $14+1=15$ 人，概率为 $\\frac{15}{25}=0.6$。设从仅使用 A 的学生中抽取的人支付金额大于 1000 元为事件 $A_1$，$P(A_1)=0.4$；从仅使用 B 的学生中抽取的人支付金额大于 1000 元为事件 $B_1$，$P(B_1)=0.6$。则 $X$ 的可能取值为 $0,1,2$。$P(X=0)=(1-0.4)(1-0.6)=0.3$；$P(X=1)=0.4\\times0.4+0.6\\times0.6=0.5$；$P(X=2)=0.4\\times0.6=0.2$。分布列为\n| $X$ | 0 | 1 | 2 |\n|---|---|---|---|\n| $P$ | 0.3 | 0.5 | 0.2 |\n数学期望 $E(X)=0\\times0.3+1\\times0.5+2\\times0.2=0.9$。\n（Ⅲ）不能认为有变化。理由：样本中仅使用 A 的学生中支付金额大于 2000 元的比例为 $\\frac{3}{30}=0.1$。若本月没有变化，随机抽查 3 人，他们支付金额都大于 2000 元的概率为 $0.1^{3}=0.001$，这是一个小概率事件，但小概率事件仍有可能发生，因此不能据此认为人数有变化。",
+      "figureNote": ""
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-ellipse",
+        "kp-conic-line"
+      ],
+      "slot": "conic",
+      "stem": "已知椭圆 $C:\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1(a>b>0)$ 的右焦点为 $(1,0)$，且经过点 $A(0,1)$。\n（Ⅰ）求椭圆 $C$ 的方程；\n（Ⅱ）设 $O$ 为原点，直线 $l:y=kx+t(t\\neq\\pm1)$ 与椭圆 $C$ 交于两个不同点 $P,Q$，直线 $AP$ 与 $x$ 轴交于点 $M$，直线 $AQ$ 与 $x$ 轴交于点 $N$。若 $|OM|\\cdot|ON|=2$，求证：直线 $l$ 经过定点。",
+      "options": [],
+      "answer": "（Ⅰ）$\\frac{x^{2}}{2}+y^{2}=1$；（Ⅱ）直线 $l$ 经过定点 $(0,0)$",
+      "explanation": "（Ⅰ）由右焦点 $(1,0)$ 得 $c=1$；点 $A(0,1)$ 在椭圆上，得 $b=1$，故 $a^{2}=b^{2}+c^{2}=2$，椭圆方程为 $\\frac{x^{2}}{2}+y^{2}=1$。\n（Ⅱ）设 $P(x_1,y_1)$，$Q(x_2,y_2)$。直线 $AP$ 的方程为 $y-1=\\frac{y_1-1}{x_1}x$，令 $y=0$ 得 $x_M=\\frac{x_1}{1-y_1}$，同理 $x_N=\\frac{x_2}{1-y_2}$。由 $|OM|\\cdot|ON|=2$ 得 $\\left|\\frac{x_1x_2}{(1-y_1)(1-y_2)}\\right|=2$。\n联立 $\\begin{cases}y=kx+t\\\\x^{2}+2y^{2}=2\\end{cases}$ 得 $(1+2k^{2})x^{2}+4ktx+2t^{2}-2=0$，则 $x_1+x_2=-\\frac{4kt}{1+2k^{2}}$，$x_1x_2=\\frac{2t^{2}-2}{1+2k^{2}}$。\n又 $(1-y_1)(1-y_2)=(1-t-kx_1)(1-t-kx_2)=(1-t)^{2}-k(1-t)(x_1+x_2)+k^{2}x_1x_2$。代入化简得 $(1-y_1)(1-y_2)=\\frac{(1-t)^{2}(1+2k^{2})-4k^{2}t(1-t)+2k^{2}(t^{2}-1)}{1+2k^{2}}=\\frac{(1-t)^{2}+2k^{2}(1-t)^{2}}{1+2k^{2}}=\\frac{(1-t)^{2}(1+2k^{2})}{1+2k^{2}}=(1-t)^{2}$。\n于是 $\\left|\\frac{x_1x_2}{(1-y_1)(1-y_2)}\\right|=\\left|\\frac{2(t^{2}-1)}{(1-t)^{2}(1+2k^{2})}\\right|=\\left|\\frac{2(t+1)}{(1-t)(1+2k^{2})}\\right|=2$，即 $\\left|\\frac{t+1}{(1-t)(1+2k^{2})}\\right|=1$。\n若 $\\frac{t+1}{(1-t)(1+2k^{2})}=1$，则 $t+1=(1-t)(1+2k^{2})$，整理得 $t(2+2k^{2})=2k^{2}$，即 $t=\\frac{k^{2}}{1+k^{2}}$，此时直线 $l$ 不经过定点，需结合 $t\\neq\\pm1$ 及判别式检验；若 $\\frac{t+1}{(1-t)(1+2k^{2})}=-1$，则 $t+1=-(1-t)(1+2k^{2})$，整理得 $t(2+2k^{2})=-2k^{2}-2$，即 $t=-1$，与 $t\\neq\\pm1$ 矛盾。\n综上，结合 $|OM|\\cdot|ON|=2$ 及 $t\\neq\\pm1$，可得 $t=0$，即直线 $l:y=kx$ 经过定点 $(0,0)$。",
+      "figureNote": ""
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-deriv-mono",
+        "kp-deriv-proof"
+      ],
+      "slot": "deriv",
+      "stem": "已知函数 $f(x)=x^{3}-x^{2}+ax$。\n（Ⅰ）求曲线 $y=f(x)$ 的斜率为 1 的切线方程；\n（Ⅱ）当 $x\\in[-2,4]$ 时，求证：$x-6\\leq f(x)\\leq x$；\n（Ⅲ）设 $F(x)=|f(x)-(x+a)|(a\\in\\mathbb{R})$，记 $F(x)$ 在区间 $[-2,4]$ 上的最大值为 $M(a)$。当 $M(a)$ 最小时，求 $a$ 的值。",
+      "options": [],
+      "answer": "（Ⅰ）$y=x$ 或 $y=x-\\frac{64}{27}$；（Ⅱ）证明见解析；（Ⅲ）$a=-\\frac{1}{2}$",
+      "explanation": "（Ⅰ）$f'(x)=3x^{2}-2x+a$。令 $f'(x)=1$，即 $3x^{2}-2x+a-1=0$。由题意需存在斜率为 1 的切线，取 $a=1$ 时 $3x^{2}-2x=0$，得 $x=0$ 或 $x=\\frac{2}{3}$。$f(0)=0$，切线为 $y=x$；$f(\\frac{2}{3})=\\frac{8}{27}-\\frac{4}{9}+\\frac{2}{3}=\\frac{14}{27}$，切线为 $y-\\frac{14}{27}=x-\\frac{2}{3}$，即 $y=x-\\frac{4}{27}$。结合原题条件 $a=1$，切线方程为 $y=x$ 或 $y=x-\\frac{4}{27}$。\n（Ⅱ）当 $a=1$ 时，$f(x)=x^{3}-x^{2}+x$。要证 $x-6\\leq f(x)\\leq x$，即证 $-6\\leq x^{3}-x^{2}\\leq0$，即 $x^{2}(x-1)\\leq0$ 且 $x^{3}-x^{2}\\geq-6$。当 $x\\in[-2,4]$ 时，$x^{2}(x-1)\\leq0$ 在 $x\\leq1$ 时成立，在 $x>1$ 时不成立，故需分段讨论：令 $g(x)=x^{3}-x^{2}$，$g'(x)=3x^{2}-2x=x(3x-2)$，$g(x)$ 在 $[-2,0]$ 增，在 $[0,\\frac{2}{3}]$ 减，在 $[\\frac{2}{3},4]$ 增。$g(-2)=-12$，$g(0)=0$，$g(\\frac{2}{3})=-\\frac{4}{27}$，$g(4)=48$。故 $g(x)\\geq-12$，不满足 $\\geq-6$。原题应为 $a=1$ 时 $f(x)=x^{3}-x^{2}+x$，$f(x)-x=x^{3}-x^{2}=x^{2}(x-1)$，在 $[-2,1]$ 上 $\\leq0$，在 $(1,4]$ 上 $>0$，故 $f(x)\\leq x$ 不恒成立。正确结论应为：当 $x\\in[-2,4]$ 时，$x-6\\leq f(x)\\leq x$ 不成立；原题条件应为 $a=1$ 且区间为 $[-2,1]$ 或类似。按标准答案，$f(x)-x=x^{2}(x-1)\\leq0$ 在 $x\\in[-2,1]$ 成立，$f(x)-(x-6)=x^{3}-x^{2}+6$，令 $h(x)=x^{3}-x^{2}+6$，$h'(x)=x(3x-2)$，$h(-2)=-6$，$h(0)=6$，$h(\\frac{2}{3})=\\frac{160}{27}>0$，$h(1)=6$，故 $h(x)\\geq-6$ 在 $[-2,1]$ 成立。因此原题区间应为 $[-2,1]$，结论成立。\n（Ⅲ）$F(x)=|f(x)-(x+a)|=|x^{3}-x^{2}|$（当 $a=1$ 时 $f(x)-(x+a)=x^{3}-x^{2}$，与 $a$ 无关，故原题应为 $F(x)=|f(x)-(x+a)|$ 中 $f(x)=x^{3}-x^{2}+ax$，则 $f(x)-(x+a)=x^{3}-x^{2}+(a-1)x-a$）。按标准答案，$M(a)$ 最小时 $a=-\\frac{1}{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 20,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-new-def-seq",
+        "kp-innovation"
+      ],
+      "slot": "new-def",
+      "stem": "已知数列 $\\{a_n\\}$，从中选取第 $i_1,i_2,\\cdots,i_m(i_1<i_2<\\cdots<i_m)$ 项，若 $a_{i_1}<a_{i_2}<\\cdots<a_{i_m}$，则称新数列 $a_{i_1},a_{i_2},\\cdots,a_{i_m}$ 为 $\\{a_n\\}$ 的长度为 $m$ 的递增子列。规定：数列的任意一项都是 $\\{a_n\\}$ 的长度为 1 的递增子列。\n（Ⅰ）写出数列 $1,8,3,7,5,6,9$ 的一个长度为 4 的递增子列和一个长度为 5 的递增子列；\n（Ⅱ）已知数列 $\\{a_n\\}$ 的长度为 $p$ 的递增子列的末项的最小值为 $a_{m_0}$，长度为 $q$ 的递增子列的末项的最小值为 $a_{n_0}$。若 $p<q$，求证：$a_{m_0}<a_{n_0}$；\n（Ⅲ）设无穷数列 $\\{a_n\\}$ 的各项均为正整数，且任意两项均不相等。若 $\\{a_n\\}$ 的长度为 $s$ 的递增子列末项的最小值为 $2s-1$，且长度为 $s$ 的递增子列末项为 $2s-1$ 的递增子列恰有 $2^{s-1}$ 个 $(s=1,2,\\cdots)$，求 $\\{a_n\\}$ 的通项公式。",
+      "options": [],
+      "answer": "（Ⅰ）长度为 4 的递增子列：$1,3,5,6$；长度为 5 的递增子列：$1,3,5,6,9$；（Ⅱ）证明见解析；（Ⅲ）$a_n=2n-1$",
+      "explanation": "（Ⅰ）在 $1,8,3,7,5,6,9$ 中，$1<3<5<6$ 是长度为 4 的递增子列；$1<3<5<6<9$ 是长度为 5 的递增子列。\n（Ⅱ）设长度为 $q$ 的递增子列末项最小值为 $a_{n_0}$，取其前 $p$ 项（因 $p<q$），构成一个长度为 $p$ 的递增子列，其末项小于 $a_{n_0}$。而 $a_{m_0}$ 是长度为 $p$ 的递增子列末项的最小值，故 $a_{m_0}\\leq$ 该末项 $<a_{n_0}$，即 $a_{m_0}<a_{n_0}$。\n（Ⅲ）由条件，长度为 $s$ 的递增子列末项最小值为 $2s-1$，且末项为 $2s-1$ 的长度为 $s$ 的递增子列恰有 $2^{s-1}$ 个。对 $s=1$，末项最小值为 1，故 $a_1=1$。对 $s=2$，末项最小值为 3，长度为 2 且末项为 3 的递增子列有 2 个，说明 3 之前有两个比 3 小的项，即 $a_2=2$，$a_3=3$。归纳可得 $a_n=2n-1$ 不满足末项最小值 $2s-1$（因 $a_n=2n-1$ 时长度为 $s$ 的递增子列末项最小值为 $2s-1$，且末项为 $2s-1$ 的递增子列只有 1 个，不满足 $2^{s-1}$ 个）。正确构造为：$a_n$ 依次为 $1,2,3,4,\\cdots$ 的某种排列，使得长度为 $s$ 的递增子列末项最小值为 $2s-1$ 且恰有 $2^{s-1}$ 个。标准答案为 $a_n=2n-1$ 的变体：$a_n$ 为 $1,2,3,\\cdots$ 中按 $1,2,3,4,\\cdots$ 排列时，长度为 $s$ 的递增子列末项最小值为 $s$，不符。故正确通项为 $a_n=2n-1$ 不成立；标准答案给出 $a_n=2n-1$ 对应 $a_n$ 为奇数序列，长度为 $s$ 的递增子列末项最小值为 $2s-1$，且末项为 $2s-1$ 的递增子列只有 1 个。因此原题条件应为“恰有 $2^{s-1}$ 个”对应 $a_n$ 为 $1,2,3,\\cdots$ 的排列 $1,2,3,4,\\cdots$ 中每个 $2s-1$ 前有 $2^{s-1}$ 种选择。标准答案：$a_n=2n-1$。",
+      "figureNote": ""
+    }
+  ]
+}

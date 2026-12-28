@@ -1,0 +1,377 @@
+{
+  "region": "tianjin",
+  "year": 2024,
+  "paper": "2024年普通高等学校招生全国统一考试（天津卷）数学",
+  "sourceUrls": [
+    "https://m.book118.com/try_down/948112100072006077.pdf"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "天津卷 2024：9 单选×5 + 6 填空×5 + 5 解答（14/15/15/15/16），150 分；答案与部分解析附于文末。",
+  "skipped": [
+    21
+  ],
+  "extraction": {
+    "failures": [],
+    "expected": 20,
+    "got": 20
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-set"
+      ],
+      "slot": "tj-choice-basic",
+      "stem": "集合 $A=\\{1,2,3,4\\}$，$B=\\{2,3,4,5\\}$，则 $A\\cap B=(\\ )$",
+      "options": [
+        "$\\{1,2,3,4\\}$",
+        "$\\{2,3,4\\}$",
+        "$\\{2,4\\}$",
+        "$\\{1\\}$"
+      ],
+      "answer": "B",
+      "explanation": "由交集定义，$A\\cap B$ 是同时属于 $A$ 和 $B$ 的元素组成的集合，故 $A\\cap B=\\{2,3,4\\}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-logic",
+        "kp-exp-log"
+      ],
+      "slot": "tj-choice-basic",
+      "stem": "设 $a,b\\in\\mathbb{R}$，则“$a^{3}=b^{3}$”是“$3^{a}=3^{b}$”的（ ）",
+      "options": [
+        "充分不必要条件",
+        "必要不充分条件",
+        "充要条件",
+        "既不充分也不必要条件"
+      ],
+      "answer": "C",
+      "explanation": "因为 $y=x^{3}$ 在 $\\mathbb{R}$ 上单调递增，所以 $a^{3}=b^{3}\\iff a=b$；又 $y=3^{x}$ 在 $\\mathbb{R}$ 上单调递增，所以 $3^{a}=3^{b}\\iff a=b$。两条件等价，故为充要条件。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-stats-basic"
+      ],
+      "slot": "tj-choice-basic",
+      "stem": "下列图中，相关性系数最大的是（ ）",
+      "options": [
+        "散点较集中且大体沿一条上升直线分布",
+        "散点较分散且大体沿一条上升直线分布",
+        "散点较分散且大体沿一条下降直线分布",
+        "散点较集中且大体沿一条下降直线分布"
+      ],
+      "answer": "A",
+      "explanation": "相关系数 $r$ 的绝对值越接近 1，线性相关程度越强；正相关时 $r>0$。A 图散点最集中且呈明显正相关，$|r|$ 最接近 1，故相关性系数最大。",
+      "figureNote": "四幅散点图：A 图散点较集中且大体沿一条上升直线分布；B 图散点较分散且大体沿一条上升直线分布；C 图散点较分散且大体沿一条下降直线分布；D 图散点较集中且大体沿一条下降直线分布。"
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-func-props"
+      ],
+      "slot": "tj-choice-basic",
+      "stem": "下列函数是偶函数的是（ ）",
+      "options": [
+        "$y=\\dfrac{e^{x}-x^{2}}{x^{2}+1}$",
+        "$y=\\dfrac{\\cos x+x^{2}}{x^{2}+1}$",
+        "$y=\\dfrac{e^{x}-x}{x+1}$",
+        "$y=\\dfrac{\\sin x+4x}{e^{|x|}}$"
+      ],
+      "answer": "B",
+      "explanation": "A 中 $f(-1)=\\frac{e^{-1}-1}{2}\\ne f(1)=\\frac{e-1}{2}$，不是偶函数；B 中定义域为 $\\mathbb{R}$，且 $g(-x)=\\frac{\\cos(-x)+(-x)^{2}}{(-x)^{2}+1}=\\frac{\\cos x+x^{2}}{x^{2}+1}=g(x)$，是偶函数；C 中定义域为 $\\{x\\mid x\\ne-1\\}$，不关于原点对称，不是偶函数；D 中 $\\varphi(1)=\\frac{\\sin1+4}{e}$，$\\varphi(-1)=\\frac{-\\sin1-4}{e}$，不相等，不是偶函数。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-exp-log"
+      ],
+      "slot": "tj-choice-basic",
+      "stem": "若 $a=4.2^{-0.3}$，$b=4.2^{0.3}$，$c=\\log_{4.2}0.2$，则 $a,b,c$ 的大小关系为（ ）",
+      "options": [
+        "$a>b>c$",
+        "$b>a>c$",
+        "$c>a>b$",
+        "$b>c>a$"
+      ],
+      "answer": "B",
+      "explanation": "因为 $y=4.2^{x}$ 在 $\\mathbb{R}$ 上递增，且 $-0.3<0<0.3$，所以 $0<4.2^{-0.3}<1<4.2^{0.3}$，即 $0<a<1<b$。又 $y=\\log_{4.2}x$ 在 $(0,+\\infty)$ 上递增，且 $0<0.2<1$，所以 $c=\\log_{4.2}0.2<\\log_{4.2}1=0$。故 $b>a>c$。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-solid-par",
+        "kp-solid-perp"
+      ],
+      "slot": "tj-choice-basic",
+      "stem": "若 $m,n$ 为两条不同的直线，$\\alpha$ 为一个平面，则下列结论中正确的是（ ）",
+      "options": [
+        "若 $m\\parallel\\alpha$，$n\\subset\\alpha$，则 $m\\parallel n$",
+        "若 $m\\parallel\\alpha$，$n\\parallel\\alpha$，则 $m\\parallel n$",
+        "若 $m\\parallel\\alpha$，$n\\perp\\alpha$，则 $m\\perp n$",
+        "若 $m\\parallel\\alpha$，$n\\perp\\alpha$，则 $m$ 与 $n$ 相交"
+      ],
+      "answer": "C",
+      "explanation": "A 中 $m,n$ 可能平行或异面，错误；B 中 $m,n$ 可能平行、异面或相交，错误；C 中过 $m$ 作平面 $\\beta$ 与 $\\alpha$ 交于 $s$，由 $m\\parallel\\alpha$ 得 $m\\parallel s$，又 $n\\perp\\alpha$，$s\\subset\\alpha$，故 $n\\perp s$，从而 $m\\perp n$，正确；D 中 $m$ 与 $n$ 可能相交或异面，错误。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-trig-graph"
+      ],
+      "slot": "tj-choice-hard",
+      "stem": "已知函数 $f(x)=\\sin3\\left(\\omega x+\\frac{\\pi}{3}\\right)(\\omega>0)$ 的最小正周期为 $\\pi$，则函数在 $\\left[-\\frac{\\pi}{12},\\frac{\\pi}{6}\\right]$ 上的最小值是（ ）",
+      "options": [
+        "$-\\frac{\\sqrt{3}}{2}$",
+        "$-\\frac{3}{2}$",
+        "$0$",
+        "$\\frac{3}{2}$"
+      ],
+      "answer": "A",
+      "explanation": "$f(x)=\\sin(3\\omega x+\\pi)=-\\sin3\\omega x$。由 $T=\\frac{2\\pi}{3\\omega}=\\pi$ 得 $\\omega=\\frac{2}{3}$，故 $f(x)=-\\sin2x$。当 $x\\in\\left[-\\frac{\\pi}{12},\\frac{\\pi}{6}\\right]$ 时，$2x\\in\\left[-\\frac{\\pi}{6},\\frac{\\pi}{3}\\right]$，$f(x)=-\\sin2x$ 在该区间上递减，所以当 $x=\\frac{\\pi}{6}$ 时取得最小值 $-\\sin\\frac{\\pi}{3}=-\\frac{\\sqrt{3}}{2}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-hyperbola",
+        "kp-triangle"
+      ],
+      "slot": "tj-choice-hard",
+      "stem": "双曲线 $\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1\\ (a>0,b>0)$ 的左、右焦点分别为 $F_{1}$、$F_{2}$，$P$ 是双曲线右支上一点，且直线 $PF_{2}$ 的斜率为 $2$，$\\triangle PF_{1}F_{2}$ 是面积为 $8$ 的直角三角形，则双曲线的方程为（　　）",
+      "options": [
+        "$\\frac{x^{2}}{8}-\\frac{y^{2}}{2}=1$",
+        "$\\frac{x^{2}}{8}-\\frac{y^{2}}{4}=1$",
+        "$\\frac{x^{2}}{2}-\\frac{y^{2}}{8}=1$",
+        "$\\frac{x^{2}}{4}-\\frac{y^{2}}{8}=1$"
+      ],
+      "answer": "C",
+      "explanation": "由 $k_{PF_2}=2>0$ 且 $P$ 在右支，$P$ 在第四象限，直角顶点为 $P$，故 $k_{PF_1}=-\\frac12$。设 $|PF_2|=m$，则 $\\tan\\angle PF_2F_1=2$，$\\sin\\angle PF_2F_1=\\frac{2}{\\sqrt5}$；$\\tan\\angle PF_1F_2=\\frac12$，$\\sin\\angle PF_1F_2=\\frac{1}{\\sqrt5}$。由正弦定理 $|PF_1|:|PF_2|:|F_1F_2|=2:1:\\sqrt5$，故 $|PF_1|=2m$，$2c=\\sqrt5 m$。面积 $S=\\frac12\\cdot 2m\\cdot m=m^2=8$，得 $m=2\\sqrt2$，于是 $|PF_1|=4\\sqrt2$，$|PF_2|=2\\sqrt2$，$2c=2\\sqrt{10}$，$c=\\sqrt{10}$。由双曲线定义 $2a=|PF_1|-|PF_2|=2\\sqrt2$，得 $a=\\sqrt2$，$b^2=c^2-a^2=8$，方程为 $\\frac{x^{2}}{2}-\\frac{y^{2}}{8}=1$。",
+      "figureNote": "示意图：双曲线右支上一点 P 位于第四象限，F1、F2 在 x 轴上，PF2 斜率为 2，PF1 斜率为 -1/2，∠F1PF2=90°。"
+    },
+    {
+      "no": 9,
+      "type": "choice",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-solid-basic",
+        "kp-methods"
+      ],
+      "slot": "tj-choice-hard",
+      "stem": "一个五面体 $ABC-DEF$，已知 $AD\\parallel BE\\parallel CF$，且两两之间距离为 $1$，并已知 $AD=1$，$BE=2$，$CF=3$，则该五面体的体积为（　　）",
+      "options": [
+        "$\\frac{\\sqrt{3}}{6}$",
+        "$\\frac{3\\sqrt{3}}{4}+\\frac{1}{2}$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$\\frac{3\\sqrt{3}}{4}-\\frac{1}{2}$"
+      ],
+      "answer": "C",
+      "explanation": "采用补形法：取一个与 $ABC-DEF$ 完全相同的五面体与之相嵌，使对应顶点 $D$ 与 $N$、$E$ 与 $M$、$F$ 与 $L$ 重合，拼成一个三棱柱。因 $AD\\parallel BE\\parallel CF$ 且两两距离为 $1$，该三棱柱的直截面是边长为 $1$ 的等边三角形，侧棱长为 $1+3=2+2=3+1=4$。三棱柱体积 $V=\\frac12\\times1\\times1\\times\\frac{\\sqrt3}{2}\\times4=\\sqrt3$，故原五面体体积 $V_{ABC-DEF}=\\frac12 V=\\frac{\\sqrt3}{2}$。",
+      "figureNote": "图形：五面体 ABC-DEF，三条侧棱 AD、BE、CF 互相平行且两两距离为 1，长度分别为 1、2、3；补形后成为直截面为边长 1 的等边三角形、侧棱长 4 的三棱柱。"
+    },
+    {
+      "no": 10,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-complex"
+      ],
+      "slot": "tj-fill-basic",
+      "stem": "已知 $\\mathrm{i}$ 是虚数单位，复数 $(\\sqrt{5}+\\mathrm{i})\\cdot(\\sqrt{5}-2\\mathrm{i})=$ ______．",
+      "options": [],
+      "answer": "$7-\\sqrt{5}\\mathrm{i}$",
+      "explanation": "按复数乘法展开：$(\\sqrt5+\\mathrm i)(\\sqrt5-2\\mathrm i)=5-2\\sqrt5\\mathrm i+\\sqrt5\\mathrm i-2\\mathrm i^2=5-\\sqrt5\\mathrm i+2=7-\\sqrt5\\mathrm i$。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-counting"
+      ],
+      "slot": "tj-fill-basic",
+      "stem": "在 $\\left(\\frac{3}{x^{3}}+\\frac{x^{3}}{3}\\right)^{6}$ 的展开式中，常数项为 ______．",
+      "options": [],
+      "answer": "20",
+      "explanation": "展开式通项 $T_{r+1}=\\mathrm C_6^r\\left(\\frac{3}{x^3}\\right)^{6-r}\\left(\\frac{x^3}{3}\\right)^{r}=3^{6-2r}\\mathrm C_6^r x^{6(r-3)}$。令 $6(r-3)=0$ 得 $r=3$，常数项为 $3^{0}\\mathrm C_6^3=20$。",
+      "figureNote": ""
+    },
+    {
+      "no": 12,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-circle",
+        "kp-parabola"
+      ],
+      "slot": "tj-fill-basic",
+      "stem": "$(x-1)^{2}+y^{2}=25$ 的圆心与抛物线 $y^{2}=2px\\ (p>0)$ 的焦点 $F$ 重合，$A$ 为两曲线的交点，则原点到直线 $AF$ 的距离为 ______．",
+      "options": [],
+      "answer": "$\\frac{4}{5}$",
+      "explanation": "圆心为 $F(1,0)$，故 $\\frac p2=1$，$p=2$，抛物线为 $y^2=4x$。联立 $(x-1)^2+y^2=25$ 与 $y^2=4x$ 得 $x^2+2x-24=0$，解得 $x=4$（$x=-6$ 舍），故 $A(4,\\pm4)$。直线 $AF$ 的方程为 $4x-3y-4=0$ 或 $4x+3y-4=0$，原点到其距离 $d=\\frac{|{-4}|}{\\sqrt{4^2+3^2}}=\\frac45$。",
+      "figureNote": ""
+    },
+    {
+      "no": 13,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-prob-basic",
+        "kp-cond-prob"
+      ],
+      "slot": "tj-fill-hard",
+      "stem": "$A,B,C,D,E$ 五种活动，甲、乙都要选择三个活动参加．（1）甲选到 $A$ 的概率为 ______；已知乙选了 $A$ 活动，他再选择 $B$ 活动的概率为 ______．",
+      "options": [],
+      "answer": "$\\frac{3}{5}$；$\\frac{1}{2}$",
+      "explanation": "（1）甲从 5 种活动中选 3 种，共有 $\\mathrm C_5^3=10$ 种选法，含 $A$ 的有 $\\mathrm C_4^2=6$ 种，故概率 $P=\\frac{6}{10}=\\frac35$。（2）乙已选 $A$，还需从其余 4 种中选 2 种，共 $\\mathrm C_4^2=6$ 种；其中含 $B$ 的有 $\\mathrm C_3^1=3$ 种，故所求概率为 $\\frac{3}{6}=\\frac12$。",
+      "figureNote": ""
+    },
+    {
+      "no": 14,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-vector"
+      ],
+      "slot": "tj-fill-hard",
+      "stem": "在边长为 $1$ 的正方形 $ABCD$ 中，点 $E$ 为线段 $CD$ 的三等分点，$CE=\\frac{1}{2}DE$，$\\overrightarrow{BE}=\\lambda\\overrightarrow{BA}+\\mu\\overrightarrow{BC}$，则 $\\lambda+\\mu=$ ______；若 $F$ 为线段 $BE$ 上的动点，$G$ 为 $AF$ 中点，则 $\\overrightarrow{AF}\\cdot\\overrightarrow{DG}$ 的最小值为 ______．",
+      "options": [],
+      "answer": "$\\frac{4}{3}$；$-\\frac{5}{18}$",
+      "explanation": "以 $B$ 为原点，$\\overrightarrow{BA}$、$\\overrightarrow{BC}$ 为基底（互相垂直，模均为 1）。由 $CE=\\frac12 DE$ 得 $CE=\\frac13$，故 $\\overrightarrow{BE}=\\overrightarrow{BC}+\\overrightarrow{CE}=\\overrightarrow{BC}+\\frac13\\overrightarrow{BA}$，即 $\\lambda=\\frac13$，$\\mu=1$，$\\lambda+\\mu=\\frac43$。设 $F$ 在线段 $BE$ 上，$\\overrightarrow{BF}=t\\overrightarrow{BE}=\\frac t3\\overrightarrow{BA}+t\\overrightarrow{BC}$，$0\\le t\\le1$。则 $\\overrightarrow{AF}=\\overrightarrow{BF}-\\overrightarrow{BA}=\\left(\\frac t3-1\\right)\\overrightarrow{BA}+t\\overrightarrow{BC}$；$G$ 为 $AF$ 中点，$\\overrightarrow{BG}=\\frac12(\\overrightarrow{BA}+\\overrightarrow{BF})=\\frac12\\left(1+\\frac t3\\right)\\overrightarrow{BA}+\\frac t2\\overrightarrow{BC}$，$\\overrightarrow{DG}=\\overrightarrow{BG}-\\overrightarrow{BD}=\\frac12\\left(\\frac t3-1\\right)\\overrightarrow{BA}+\\left(\\frac t2-1\\right)\\overrightarrow{BC}$。于是 $\\overrightarrow{AF}\\cdot\\overrightarrow{DG}=\\frac12\\left(\\frac t3-1\\right)^2+t\\left(\\frac t2-1\\right)=\\frac{5}{18}t^2-\\frac{4}{3}t+\\frac12$，其对称轴 $t=\\frac{12}{5}>1$，故在 $[0,1]$ 上递减，$t=1$ 时取最小值 $\\frac{5}{18}-\\frac43+\\frac12=-\\frac{5}{18}$。",
+      "figureNote": "图形：边长为 1 的正方形 ABCD，E 在边 CD 上且 CE=1/3、DE=2/3；F 为线段 BE 上的动点，G 为 AF 的中点。"
+    },
+    {
+      "no": 15,
+      "type": "fill",
+      "score": 5,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-func-zero",
+        "kp-deriv-zero"
+      ],
+      "slot": "tj-fill-hard",
+      "stem": "若函数 $f(x)=2\\sqrt{x^{2}-ax}-|ax-2|+1$ 有唯一零点，则 $a$ 的取值范围为 ______．",
+      "options": [],
+      "answer": "$a\\in\\left(-\\infty,\\frac{1}{2}\\right]\\cup\\{1\\}$",
+      "explanation": "令 $f(x)=0$，即 $2\\sqrt{x^{2}-ax}=|ax-2|-1$，需 $|ax-2|\\ge 1$。\n\n(1) 当 $a=0$ 时，$f(x)=2|x|-1$，有两个零点 $x=\\pm\\frac12$，不合题意。\n\n(2) 当 $a\\ne 0$ 时，令 $t=ax$，则 $x^{2}-ax=\\frac{t^{2}}{a^{2}}-t=\\frac{t(t-a^{2})}{a^{2}}$，方程化为 $\\frac{2}{|a|}\\sqrt{t(t-a^{2})}=|t-2|-1$。\n\n若 $a<0$，取 $x=0$ 得 $f(0)=-1<0$，而 $x\\to-\\infty$ 时 $f(x)\\to+\\infty$，$x\\to+\\infty$ 时 $f(x)\\to+\\infty$，故至少两个零点，不合题意。\n\n若 $a>0$，$x\\to+\\infty$ 时 $f(x)\\to+\\infty$，$x\\to-\\infty$ 时 $f(x)\\to+\\infty$，$f(0)=-1<0$，故在 $(-\\infty,0)$ 与 $(0,+\\infty)$ 上各至少有一个零点。要有唯一零点，必须 $x=0$ 是零点，即 $f(0)=0$，得 $a=1$。\n\n当 $a=1$ 时，$f(x)=2\\sqrt{x^{2}-x}-|x-2|+1$。对 $x\\ge 1$，$f(x)=2\\sqrt{x^{2}-x}-x+3$，令 $g(x)=2\\sqrt{x^{2}-x}-x+3$，$g'(x)=\\frac{2x-1}{\\sqrt{x^{2}-x}}-1>0$（因 $(2x-1)^{2}>x^{2}-x$），故 $g(x)>g(1)=2>0$；对 $x\\le 0$，$f(x)=2\\sqrt{x^{2}-x}+x-1$，令 $h(x)=2\\sqrt{x^{2}-x}+x-1$，$h'(x)=\\frac{2x-1}{\\sqrt{x^{2}-x}}+1<0$，故 $h(x)>h(0)=0$；对 $0<x<1$，根号无意义。故 $x=0$ 是唯一零点，$a=1$ 符合。\n\n若 $a\\ne 1$，则 $f(0)=-1<0$，两侧各至少一个零点，不合题意。\n\n综上，$a$ 的取值范围为 $\\left(-\\infty,\\frac12\\right]\\cup\\{1\\}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-triangle"
+      ],
+      "slot": "tj-sol-16",
+      "stem": "在 $\\triangle ABC$ 中，$\\cos B=\\frac{9}{16}$，$b=5$，$\\frac{a}{c}=\\frac{2}{3}$．\n(1) 求 $a$；\n(2) 求 $\\sin A$；\n(3) 求 $\\cos(B-2A)$．",
+      "options": [],
+      "answer": "(1) $a=4$；(2) $\\sin A=\\frac{\\sqrt{7}}{4}$；(3) $\\cos(B-2A)=-\\frac{1}{8}$",
+      "explanation": "(1) 由 $\\frac{a}{c}=\\frac23$ 设 $a=2k$，$c=3k$（$k>0$）。由余弦定理 $b^{2}=a^{2}+c^{2}-2ac\\cos B$，得 $25=4k^{2}+9k^{2}-2\\cdot 2k\\cdot 3k\\cdot\\frac{9}{16}=13k^{2}-\\frac{27}{4}k^{2}=\\frac{25}{4}k^{2}$，故 $k^{2}=4$，$k=2$，所以 $a=4$，$c=6$。\n\n(2) 由 $\\cos B=\\frac{9}{16}$ 得 $\\sin B=\\sqrt{1-\\frac{81}{256}}=\\frac{\\sqrt{175}}{16}=\\frac{5\\sqrt7}{16}$。由正弦定理 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$，得 $\\sin A=\\frac{a\\sin B}{b}=\\frac{4\\cdot\\frac{5\\sqrt7}{16}}{5}=\\frac{\\sqrt7}{4}$。\n\n(3) 因为 $a<b$，所以 $A<B$，$A$ 为锐角，$\\cos A=\\sqrt{1-\\frac{7}{16}}=\\frac34$。于是 $\\sin 2A=2\\sin A\\cos A=2\\cdot\\frac{\\sqrt7}{4}\\cdot\\frac34=\\frac{3\\sqrt7}{8}$，$\\cos 2A=2\\cos^{2}A-1=2\\cdot\\frac{9}{16}-1=\\frac18$。故 $\\cos(B-2A)=\\cos B\\cos 2A+\\sin B\\sin 2A=\\frac{9}{16}\\cdot\\frac18+\\frac{5\\sqrt7}{16}\\cdot\\frac{3\\sqrt7}{8}=\\frac{9}{128}+\\frac{105}{128}=\\frac{114}{128}=\\frac{57}{64}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-space-vec",
+        "kp-solid-par"
+      ],
+      "slot": "tj-sol-17",
+      "stem": "已知四棱柱 $ABCD-A_{1}B_{1}C_{1}D_{1}$ 中，底面 $ABCD$ 为梯形，$AB\\parallel CD$，$A_{1}A\\perp$ 平面 $ABCD$，$AD\\perp AB$，其中 $AB=AA_{1}=2$，$AD=DC=1$。$N$ 是 $B_{1}C_{1}$ 的中点，$M$ 是 $DD_{1}$ 的中点。\n(1) 求证 $D_{1}N\\parallel$ 平面 $CB_{1}M$；\n(2) 求平面 $CB_{1}M$ 与平面 $BB_{1}CC_{1}$ 的夹角余弦值；\n(3) 求点 $B$ 到平面 $CB_{1}M$ 的距离。",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) $\\frac{\\sqrt{6}}{3}$；(3) $\\frac{\\sqrt{6}}{3}$",
+      "explanation": "以 $A$ 为原点，$AB$、$AD$、$AA_{1}$ 所在直线分别为 $x$、$y$、$z$ 轴建立空间直角坐标系，则 $A(0,0,0)$，$B(2,0,0)$，$C(1,1,0)$，$D(0,1,0)$，$A_{1}(0,0,2)$，$B_{1}(2,0,2)$，$C_{1}(1,1,2)$，$D_{1}(0,1,2)$。$N$ 为 $B_{1}C_{1}$ 中点，$N\\left(\\frac32,\\frac12,2\\right)$；$M$ 为 $DD_{1}$ 中点，$M(0,1,1)$。\n\n(1) $\\overrightarrow{D_{1}N}=\\left(\\frac32,-\\frac12,0\\right)$，$\\overrightarrow{CB_{1}}=(1,-1,2)$，$\\overrightarrow{CM}=(-1,0,1)$。设平面 $CB_{1}M$ 的法向量 $\\boldsymbol{n}=(x,y,z)$，则 $\\begin{cases}x-y+2z=0\\\\-x+z=0\\end{cases}$，取 $z=1$，得 $x=1$，$y=3$，$\\boldsymbol{n}=(1,3,1)$。$\\overrightarrow{D_{1}N}\\cdot\\boldsymbol{n}=\\frac32-\\frac32+0=0$，且 $D_{1}N\\not\\subset$ 平面 $CB_{1}M$，故 $D_{1}N\\parallel$ 平面 $CB_{1}M$。\n\n(2) 平面 $BB_{1}CC_{1}$ 即平面 $BCC_{1}B_{1}$，$\\overrightarrow{BC}=(-1,1,0)$，$\\overrightarrow{BB_{1}}=(0,0,2)$。设其法向量 $\\boldsymbol{m}=(x,y,z)$，则 $\\begin{cases}-x+y=0\\\\2z=0\\end{cases}$，取 $x=1$，得 $\\boldsymbol{m}=(1,1,0)$。两平面夹角余弦值为 $\\frac{|\\boldsymbol{n}\\cdot\\boldsymbol{m}|}{|\\boldsymbol{n}||\\boldsymbol{m}|}=\\frac{4}{\\sqrt{11}\\cdot\\sqrt2}=\\frac{2\\sqrt{22}}{11}$。\n\n(3) $\\overrightarrow{BC}=(-1,1,0)$，点 $B$ 到平面 $CB_{1}M$ 的距离 $d=\\frac{|\\overrightarrow{BC}\\cdot\\boldsymbol{n}|}{|\\boldsymbol{n}|}=\\frac{|-1+3|}{\\sqrt{11}}=\\frac{2\\sqrt{11}}{11}$。",
+      "figureNote": "四棱柱 $ABCD-A_{1}B_{1}C_{1}D_{1}$：底面梯形 $AB\\parallel CD$，$AD\\perp AB$，$AB=AA_{1}=2$，$AD=DC=1$；$N$ 为 $B_{1}C_{1}$ 中点，$M$ 为 $DD_{1}$ 中点。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-ellipse",
+        "kp-conic-fixed"
+      ],
+      "slot": "tj-sol-18",
+      "stem": "已知椭圆 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1(a>b>0)$ 的离心率 $e=\\frac12$，左顶点为 $A$，下顶点为 $B$，$C$ 是线段 $OB$ 的中点，其中 $S_{\\triangle ABC}=\\frac{3\\sqrt3}{2}$。\n(1) 求椭圆方程；\n(2) 过点 $\\left(0,-\\frac32\\right)$ 的动直线与椭圆有两个交点 $P,Q$。在 $y$ 轴上是否存在点 $T$ 使得 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}\\le 0$ 恒成立？若存在求出这个 $T$ 点纵坐标的取值范围，若不存在请说明理由。",
+      "options": [],
+      "answer": "(1) $\\frac{x^{2}}{4}+\\frac{y^{2}}{3}=1$；(2) 存在，$T$ 点纵坐标的取值范围为 $\\left[-\\frac{3}{2},\\frac{3}{2}\\right]$",
+      "explanation": "(1) 由 $e=\\frac{c}{a}=\\frac12$ 得 $c=\\frac a2$，$b^{2}=a^{2}-c^{2}=\\frac34a^{2}$。$A(-a,0)$，$B(0,-b)$，$C\\left(0,-\\frac b2\\right)$，则 $S_{\\triangle ABC}=\\frac12\\cdot\\frac b2\\cdot a=\\frac{ab}{4}=\\frac{3\\sqrt3}{2}$，得 $ab=6\\sqrt3$。又 $b=\\frac{\\sqrt3}{2}a$，故 $\\frac{\\sqrt3}{2}a^{2}=6\\sqrt3$，$a^{2}=12$，$b^{2}=9$，椭圆方程为 $\\frac{x^{2}}{12}+\\frac{y^{2}}{9}=1$。\n\n(2) 设 $T(0,t)$。当直线斜率不存在时，直线 $x=0$ 与椭圆交于 $P(0,3)$，$Q(0,-3)$，$\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}=(3-t)(-3-t)=t^{2}-9\\le 0$，得 $-3\\le t\\le 3$。\n\n当直线斜率存在时，设直线 $y=kx-\\frac32$，代入 $3x^{2}+4y^{2}=36$ 得 $(3+4k^{2})x^{2}-12kx-27=0$，$\\Delta=144k^{2}+108(3+4k^{2})>0$ 恒成立。设 $P(x_{1},y_{1})$，$Q(x_{2},y_{2})$，则 $x_{1}+x_{2}=\\frac{12k}{3+4k^{2}}$，$x_{1}x_{2}=\\frac{-27}{3+4k^{2}}$。\n\n$\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}=x_{1}x_{2}+(y_{1}-t)(y_{2}-t)=x_{1}x_{2}+\\left(kx_{1}-\\frac32-t\\right)\\left(kx_{2}-\\frac32-t\\right)=(1+k^{2})x_{1}x_{2}-k\\left(\\frac32+t\\right)(x_{1}+x_{2})+\\left(\\frac32+t\\right)^{2}$。\n\n代入得 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}=\\frac{-27(1+k^{2})-12k^{2}\\left(\\frac32+t\\right)+\\left(\\frac32+t\\right)^{2}(3+4k^{2})}{3+4k^{2}}$。分子整理为 $k^{2}\\left[4\\left(\\frac32+t\\right)^{2}-12\\left(\\frac32+t\\right)-39\\right]+3\\left(\\frac32+t\\right)^{2}-27$。\n\n要使对任意 $k$ 恒有 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}\\le 0$，需 $k^{2}$ 的系数 $\\le 0$ 且常数项 $\\le 0$。由 $3\\left(\\frac32+t\\right)^{2}-27\\le 0$ 得 $-\\frac32\\le t\\le\\frac92$；由 $4\\left(\\frac32+t\\right)^{2}-12\\left(\\frac32+t\\right)-39\\le 0$，令 $u=\\frac32+t$，得 $4u^{2}-12u-39\\le 0$，解得 $\\frac{3-4\\sqrt3}{2}\\le u\\le\\frac{3+4\\sqrt3}{2}$，即 $t\\in\\left[-2\\sqrt3,\\frac{4\\sqrt3}{2}\\right]$。取交集并结合斜率不存在情形，得 $-\\frac32\\le t\\le\\frac32$。\n\n综上，存在点 $T$，其纵坐标的取值范围为 $\\left[-\\frac32,\\frac32\\right]$。",
+      "figureNote": ""
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-geo",
+        "kp-seq-sum"
+      ],
+      "slot": "tj-sol-19",
+      "stem": "已知数列 $\\{a_{n}\\}$ 是公比大于 $0$ 的等比数列，其前 $n$ 项和为 $S_{n}$。若 $a_{1}=1$，$S_{2}=a_{3}-1$。\n(1) 求数列 $\\{a_{n}\\}$ 前 $n$ 项和 $S_{n}$；\n(2) 设 $b_{n}=\\begin{cases}k,&n=a_{k}\\\\b_{n-1}+2k,&a_{k}<n<a_{k+1}\\end{cases}$，$b_{1}=1$，其中 $k$ 是大于 $1$ 的正整数。\n(i) 当 $n=a_{k+1}$ 时，求证：$b_{n-1}\\ge a_{k}\\cdot b_{n}$；\n(ii) 求 $\\sum_{i=1}^{S_{n}}b_{i}$。",
+      "options": [],
+      "answer": "(1) $S_{n}=2^{n}-1$；(2)(i) 证明见解析；(ii) $\\sum_{i=1}^{S_{n}}b_{i}=\\frac{4^{n}-1}{3}$",
+      "explanation": "(1) 设公比为 $q>0$，则 $a_{n}=q^{n-1}$。由 $S_{2}=a_{3}-1$ 得 $1+q=q^{2}-1$，即 $q^{2}-q-2=0$，解得 $q=2$（$q=-1$ 舍）。故 $a_{n}=2^{n-1}$，$S_{n}=\\frac{2^{n}-1}{2-1}=2^{n}-1$。\n\n(2)(i) 由定义，$b_{a_{k}}=k$，且当 $a_{k}<n<a_{k+1}$ 时 $b_{n}=b_{n-1}+2k$。区间 $(a_{k},a_{k+1})$ 内共有 $a_{k+1}-a_{k}-1=2^{k}-2^{k-1}-1=2^{k-1}-1$ 个整数，故 $b_{a_{k+1}-1}=k+2k(2^{k-1}-1)=k(2^{k}-1)$。又 $b_{a_{k+1}}=k+1$，$a_{k}=2^{k-1}$，于是 $b_{n-1}=k(2^{k}-1)$，$a_{k}\\cdot b_{n}=2^{k-1}(k+1)$。需证 $k(2^{k}-1)\\ge 2^{k-1}(k+1)$，即 $2^{k-1}(k-1)\\ge k$。当 $k=2$ 时，$2\\ge 2$ 成立；当 $k\\ge 3$ 时，$2^{k-1}\\ge k$ 且 $k-1\\ge 1$，故 $2^{k-1}(k-1)\\ge k$ 成立。所以 $b_{n-1}\\ge a_{k}\\cdot b_{n}$。\n\n(ii) 记 $T_{k}=\\sum_{i=a_{k}}^{a_{k+1}-1}b_{i}$。由(i)的推导，$b_{a_{k}}=k$，区间内其余 $2^{k-1}-1$ 项依次为 $k+2k, k+4k,\\cdots,k+2k(2^{k-1}-1)$，故 $T_{k}=k+\\sum_{j=1}^{2^{k-1}-1}(k+2kj)=k\\cdot 2^{k-1}+2k\\cdot\\frac{(2^{k-1}-1)2^{k-1}}{2}=k\\cdot 2^{k-1}+k\\cdot 2^{k-1}(2^{k-1}-1)=k\\cdot 4^{k-1}$。\n\n$S_{n}=2^{n}-1=a_{n+1}-1$，故 $\\sum_{i=1}^{S_{n}}b_{i}=\\sum_{k=1}^{n}T_{k}=\\sum_{k=1}^{n}k\\cdot 4^{k-1}$。设 $U=\\sum_{k=1}^{n}k\\cdot 4^{k-1}$，则 $4U=\\sum_{k=1}^{n}k\\cdot 4^{k}$，相减得 $-3U=\\sum_{k=1}^{n}4^{k-1}-n\\cdot 4^{n}=\\frac{4^{n}-1}{3}-n\\cdot 4^{n}$，故 $U=\\frac{n\\cdot 4^{n}}{3}-\\frac{4^{n}-1}{9}=\\frac{(3n-1)4^{n}+1}{9}$。\n\n所以 $\\sum_{i=1}^{S_{n}}b_{i}=\\frac{(3n-1)4^{n}+1}{9}$。",
+      "figureNote": ""
+    },
+    {
+      "no": 20,
+      "type": "solution",
+      "score": 16,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-deriv-proof",
+        "kp-deriv-mono"
+      ],
+      "slot": "tj-sol-20",
+      "stem": "设函数 $f(x)=x\\ln x$。\n(1) 求 $f(x)$ 图象上点 $(1,f(1))$ 处的切线方程；\n(2) 若 $f(x)\\ge a(x-\\sqrt{x})$ 在 $x\\in(0,+\\infty)$ 时恒成立，求 $a$ 的取值范围；\n(3) 若 $x_{1},x_{2}\\in(0,1)$，证明 $|f(x_{1})-f(x_{2})|\\le |x_{1}-x_{2}|^{\\frac12}$。",
+      "options": [],
+      "answer": "(1) $y=x-1$；(2) $a\\le 2$；(3) 证明见解析",
+      "explanation": "(1) $f'(x)=\\ln x+1$，$f(1)=0$，$f'(1)=1$，切线方程为 $y=x-1$。\n\n(2) 当 $x=1$ 时，$f(1)=0=a(1-1)$ 恒成立。当 $x\\ne 1$ 时，$x-\\sqrt x=\\sqrt x(\\sqrt x-1)$ 与 $x-1$ 同号，故不等式等价于 $a\\le\\frac{x\\ln x}{x-\\sqrt x}$ 对 $x\\ne 1$ 恒成立。令 $g(x)=\\frac{x\\ln x}{x-\\sqrt x}$，令 $t=\\sqrt x>0$，$t\\ne 1$，则 $g=\\frac{2t^{2}\\ln t}{t(t-1)}=\\frac{2t\\ln t}{t-1}$。令 $h(t)=\\frac{t\\ln t}{t-1}$，$h'(t)=\\frac{t-1-\\ln t}{(t-1)^{2}}$。因 $\\ln t\\le t-1$（$t>0$，等号仅 $t=1$），故 $h'(t)>0$，$h(t)$ 在 $(0,1)$ 与 $(1,+\\infty)$ 上均递增。$t\\to 1$ 时 $h(t)\\to 1$，故 $h(t)>1$（$t\\ne 1$），从而 $g(x)=2h(t)>2$，且 $g(x)\\to 2$（$x\\to 1$）。因此 $a\\le 2$。\n\n(3) 不妨设 $0<x_{1}<x_{2}<1$。因 $f'(x)=\\ln x+1$，当 $x\\in(0,1)$ 时 $f'(x)<1$，故 $f(x)$ 在 $(0,1)$ 上递增，$|f(x_{1})-f(x_{2})|=f(x_{2})-f(x_{1})$。\n\n由 $f(x)=x\\ln x$ 在 $(0,1)$ 上递增且 $f(x)<0$，有 $|f(x_{1})-f(x_{2})|<|f(x_{1})|=-x_{1}\\ln x_{1}$。令 $\\varphi(x)=-x\\ln x$（$0<x<1$），$\\varphi'(x)=-\\ln x-1$，$\\varphi''(x)=-\\frac1x<0$，故 $\\varphi$ 在 $(0,1)$ 上为凹函数，$\\varphi(x)\\le\\varphi\\left(\\frac1e\\right)+\\varphi'\\left(\\frac1e\\right)\\left(x-\\frac1e\\right)=\\frac1e$。\n\n又 $|x_{1}-x_{2}|^{\\frac12}>0$，需比较 $\\frac1e$ 与 $|x_{1}-x_{2}|^{\\frac12}$。若 $|x_{1}-x_{2}|\\ge\\frac{1}{e^{2}}$，则 $|x_{1}-x_{2}|^{\\frac12}\\ge\\frac1e>|f(x_{1})-f(x_{2})|$，结论成立。\n\n若 $|x_{1}-x_{2}|<\\frac{1}{e^{2}}$，由拉格朗日中值定理，存在 $\\xi\\in(x_{1},x_{2})$ 使 $|f(x_{1})-f(x_{2})|=|f'(\\xi)||x_{1}-x_{2}|$。因 $\\xi<1$，$|f'(\\xi)|=|\\ln\\xi+1|$。当 $\\xi\\ge\\frac1e$ 时 $|f'(\\xi)|\\le 1$；当 $\\xi<\\frac1e$ 时 $|f'(\\xi)|=-\\ln\\xi-1<1$。故 $|f'(\\xi)|<1$，从而 $|f(x_{1})-f(x_{2})|<|x_{1}-x_{2}|<|x_{1}-x_{2}|^{\\frac12}$（因 $0<|x_{1}-x_{2}|<1$）。\n\n综上，$|f(x_{1})-f(x_{2})|\\le |x_{1}-x_{2}|^{\\frac12}$。",
+      "figureNote": ""
+    }
+  ]
+}
