@@ -35,10 +35,10 @@ import LicenseRequiredModal from './components/LicenseRequiredModal';
 
 const NAV_LEARN = [
   { to: '/', label: '今日学习', icon: Home, end: true },
-  { to: '/bridge', label: '初高衔接', icon: BookOpen },
   { to: '/plan', label: '学习计划', icon: CalendarCheck },
   { to: '/campaign', label: '百日作战', icon: Flag },
   { to: '/map', label: '学习地图', icon: MapIcon },
+  { to: '/bridge', label: '初高衔接', icon: BookOpen },
   { to: '/quick10', label: '10分钟小测', icon: Swords },
   { to: '/flashcards', label: '公式闪卡', icon: Layers },
   { to: '/bank', label: '智能题库', icon: Library },

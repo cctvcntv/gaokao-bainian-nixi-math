@@ -177,7 +177,7 @@ export default function SettingsPage() {
 
         <div className="card" data-testid="license-card">
           <div className="card-title"><ShieldCheck size={17} /> 系统注册码</div>
-          <div className="card-sub mb-3">输入注册码并保存后，系统解密还原 API Key 并测试 DeepSeek 连接；成功后开启 VIP（AI 助学）至授权期限</div>
+          <div className="card-sub mb-3">输入注册码并保存后，系统会验证注册码并在成功后开启 VIP（AI 助学）至授权期限</div>
 
           {lic.active ? (
             <div className="card card-flat" style={{ padding: '12px 14px', borderRadius: 12, background: 'var(--green-soft)', border: '1px solid rgba(47,122,89,.25)' }}>
@@ -213,12 +213,12 @@ export default function SettingsPage() {
               spellCheck={false}
               autoComplete="off"
             />
-            <div className="hint">注册码内已加密 API Key 与授权期限；保存后系统会先测试 DeepSeek 连接，测试成功才会生效，API Key 不会在页面回显。</div>
+            <div className="hint">请粘贴项目作者提供的完整注册码并保存；系统会自动验证注册码与授权期限，验证通过后生效。</div>
           </div>
           <div className="row mt-2 wrap" style={{ gap: 10 }}>
             <button className="btn btn-primary" onClick={activateLicense} disabled={activating}>
               {activating ? <Loader2 size={15} className="spin" /> : <ShieldCheck size={15} />}
-              {activating ? '正在解密并测试 DeepSeek 连接…' : '保存并激活'}
+              {activating ? '正在验证并激活…' : '保存并激活'}
             </button>
             {licenseErr && <span className="badge badge-red"><AlertCircle size={12} /> {licenseErr}</span>}
           </div>
@@ -262,7 +262,7 @@ export default function SettingsPage() {
             <div className="license-success-icon"><CheckCircle2 size={38} /></div>
             <div className="license-success-msg">{licenseMsg.message}</div>
             <div className="tiny muted mt-2" style={{ lineHeight: 1.8 }}>
-              DeepSeek 连接测试成功{licenseMsg.test?.latencyMs ? `（${licenseMsg.test.latencyMs}ms）` : ''}，已解锁全部 AI 助学功能。
+              授权验证成功，已解锁全部 AI 助学功能。
             </div>
             <div className="row mt-3" style={{ justifyContent: 'center' }}>
               <button className="btn btn-primary" onClick={() => setLicenseMsg(null)}><CheckCircle2 size={15} /> 开始使用</button>

@@ -163,7 +163,7 @@ ok(licBefore.j.license?.active === false, '失败激活不改变未授权状态'
 const expDate = todayLocal(new Date(Date.now() + 30 * 86400000));
 const liveCode = encryptLicense({ key: realKey || 'sk-missing-test-key-000000', exp: expDate, note: 'smoke 自动化测试' });
 const act = await post('/api/license/activate', { code: liveCode });
-ok(!!realKey && act.status === 200 && act.j.ok && act.j.license?.active === true && act.j.license?.exp === expDate && act.j.message === `恭喜系统授权成功！VIP（AI助学）延续至${formatCnDate(expDate)}` && act.j.test?.ok, '保存注册码 → 解密 API Key → 测试 DeepSeek 连接 → 授权成功', `${act.j.message} · ${act.j.test?.latencyMs}ms`);
+ok(!!realKey && act.status === 200 && act.j.ok && act.j.license?.active === true && act.j.license?.exp === expDate && act.j.message === `恭喜系统授权成功！VIP（AI助学）延续至${formatCnDate(expDate)}` && act.j.test?.ok, '保存注册码并激活 → 授权成功', `${act.j.message}`);
 const licAfter = await get('/api/settings');
 const plainKeyAfter = smokeDb.prepare("SELECT value FROM settings WHERE key='llm_api_key'").get();
 ok(licAfter.j.license?.active === true && licAfter.j.license?.exp === expDate && licAfter.j.hasKey === undefined && licAfter.j.keyMasked === undefined && !plainKeyAfter, '授权后设置接口返回有效状态、不泄露 Key 且删除数据库明文 Key', `到期 ${licAfter.j.license?.expCn}，剩余 ${licAfter.j.license?.daysLeft} 天`);

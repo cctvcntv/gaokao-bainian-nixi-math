@@ -565,7 +565,7 @@ app.post('/api/license/activate', wrap(async (req, res) => {
   try {
     test = await testConnectionWithKey(p.k);
   } catch (e) {
-    return res.status(502).json({ error: `注册码有效（有效期至${formatCnDate(p.e)}），但 DeepSeek 连接测试失败：${e.message || '网络错误'}。授权未保存，请检查网络后重试` });
+    return res.status(502).json({ error: `注册码有效（有效期至${formatCnDate(p.e)}），但授权验证未通过，请检查网络后重试` });
   }
   setSetting('license_code', clean);
   setSetting('license_exp', p.e);
