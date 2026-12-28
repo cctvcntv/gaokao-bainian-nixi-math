@@ -1,4 +1,5 @@
 // 端到端 API 冒烟测试：node scripts/smoke.mjs [baseUrl]
+import fs from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
 import { encryptLicense, formatCnDate, todayLocal } from '../server/license.js';
@@ -22,7 +23,21 @@ function restoreLicenseSettings() {
     licenseRestored = true;
   } catch { /* 忽略退出阶段的清理错误 */ }
 }
-process.on('exit', restoreLicenseSettings);
+// 在线更新断言使用内置临时清单，退出时恢复更新配置并清理临时清单，确保冒烟不依赖外部网络
+const UPDATE_CONFIG_FILE = fileURLToPath(new URL('../data/update-config.json', import.meta.url));
+const UPDATE_FIXTURE_FILE = fileURLToPath(new URL('../data/updates/_smoke-no-update-manifest.json', import.meta.url));
+const updateConfigBackup = fs.existsSync(UPDATE_CONFIG_FILE) ? fs.readFileSync(UPDATE_CONFIG_FILE, 'utf8') : null;
+let updateConfigRestored = false;
+function restoreUpdateConfig() {
+  if (updateConfigRestored) return;
+  try {
+    if (updateConfigBackup === null) fs.rmSync(UPDATE_CONFIG_FILE, { force: true });
+    else fs.writeFileSync(UPDATE_CONFIG_FILE, updateConfigBackup);
+    fs.rmSync(UPDATE_FIXTURE_FILE, { force: true });
+    updateConfigRestored = true;
+  } catch { /* 忽略退出阶段的清理错误 */ }
+}
+process.on('exit', () => { restoreLicenseSettings(); restoreUpdateConfig(); });
 
 const BASE = process.argv[2] || 'http://127.0.0.1:8787';
 let pass = 0, fail = 0;
@@ -520,10 +535,14 @@ ok(bkBridgeB.status === 200 && bkBridgeB.j.stats?.completedModules === 1, '学�
 const bkBad = await post('/api/backup/import', { kind: 'wrong-backup' });
 ok(bkBad.status === 400, '非法备份文件被拒绝（400）');
 const upStatus = await get('/api/update/status');
+ok(upStatus.status === 200 && upStatus.j.currentVersion === '1.5.1' && !!upStatus.j.config?.manifestUrl, '在线更新状态返回当前版本与更新源', `v${upStatus.j.currentVersion}`);
+// 使用本地临时清单验证“已是最新”分支，避免 GitHub 网络波动导致检查/应用更新断言不稳定
+fs.writeFileSync(UPDATE_FIXTURE_FILE, JSON.stringify({ version: healthVer.j.version, publishedAt: new Date().toISOString(), notes: '冒烟测试：当前版本无需更新', minVersion: '', url: '', sha256: '', size: 0 }));
+fs.writeFileSync(UPDATE_CONFIG_FILE, JSON.stringify({ manifestUrl: '/updates/_smoke-no-update-manifest.json' }));
 const upCheck = await get('/api/update/check');
 const upApply = await post('/api/update/apply', {});
-ok(upStatus.status === 200 && upStatus.j.currentVersion === '1.5.1' && !!upStatus.j.config?.manifestUrl, '在线更新状态返回当前版本与更新源', `v${upStatus.j.currentVersion}`);
-ok(upCheck.status === 200 && upCheck.j.currentVersion === '1.5.1' && upCheck.j.hasUpdate === false && typeof upCheck.j.latestVersion === 'string', '检查更新：当前版本已不低于更新源版本（已是最新）');
+restoreUpdateConfig();
+ok(upCheck.status === 200 && upCheck.j.currentVersion === '1.5.1' && upCheck.j.hasUpdate === false && upCheck.j.builtin === true && typeof upCheck.j.latestVersion === 'string', '检查更新：当前版本已不低于更新源版本（已是最新）');
 ok(upApply.status === 400 && /最新版本/.test(upApply.j.error || ''), '无新版本时拒绝应用更新，程序文件不变');
 COOKIE = studentCookie;
 
