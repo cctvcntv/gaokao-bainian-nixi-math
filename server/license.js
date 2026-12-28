@@ -6,8 +6,8 @@ import crypto from 'node:crypto';
 
 export const LICENSE_PREFIX = 'GKL1';
 export const LICENSE_PLAN = 'VIP（AI助学）';
-export const LICENSE_CONTACT = Object.freeze({ name: '吴兵', phones: ['13520011319', '17611186113'] });
-export const LICENSE_REQUIRED_MESSAGE = '请联系项目作者（吴兵，13520011319、17611186113）获取注册码';
+export const LICENSE_CONTACT = Object.freeze({ name: '乐呵', phones: ['13520011319', '17611186113'] });
+export const LICENSE_REQUIRED_MESSAGE = '请联系项目作者（乐呵，13520011319、17611186113）获取注册码';
 
 // 仅用于本机授权校验的共享密钥；授权工具与网站必须保持一致
 const SHARED_SECRET = '1fe7d0dcccb249d9e814b4a95e075a119d85efa03e2f157d33404bdae61996ee';

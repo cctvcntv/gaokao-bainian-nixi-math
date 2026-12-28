@@ -27,7 +27,7 @@
 
 - **允许**：个人学习、研究、实验、教学等非商业目的的使用、复制、修改与分发（须保留 LICENSE 与版权声明）。
 - **禁止**：任何形式的商业用途，包括但不限于销售本项目或修改版本、付费课程/付费培训/付费辅导、作为商业产品或服务的一部分、企业内部营利性使用、基于本项目提供收费服务等。
-- **商业授权**：如需商业使用，必须事先取得版权所有者 **吴兵** 的书面授权（电话：13520011319 / 17611186113）。
+- **商业授权**：如需商业使用，必须事先取得版权所有者 **乐呵** 的书面授权（电话：13520011319 / 17611186113）。
 - 说明：由于限制商业用途，本协议属于「开放源码、非商业使用（source-available / noncommercial）」许可，不属于 OSI 严格定义的开源许可。
 
 <details>
@@ -210,7 +210,7 @@ DeepSeek API（可替换为任意 OpenAI 兼容 /chat/completions 服务）
 - 上传文件：`data/uploads/`；示意图静态目录 `/diagrams`（`data/diagrams/`）。
 - 前端构建产物：`dist/`，由 Express 同源托管（`/api/*`、`/uploads/*` 之外全部回退到 `index.html`）。
 - 种子热更新：服务每 20 秒检测 `data/corpus/*.json`、`data/practice-seed.json`、`data/lessons-seed.json` 变化并自动增量入库；也可在「设置 → 重新导入题库」或 `POST /api/admin/reimport` 手动触发。
-- 系统授权（替代原大模型配置）：`settings` 表保存 `license_code / license_exp / license_plan / license_activated_at`；注册码格式 `GKL1.<iv>.<cipher>.<hmac>`（AES-256-CBC + HMAC-SHA256，Encrypt-then-MAC，载荷含 API Key、到期日、签发日、备注）。`server/license.js` 负责完整性与有效期校验，`server/licenseService.js` 每次请求实时判定有效期（到期日当天有效，过期自动停用）。用户在「设置 → 系统注册码」输入并保存后，系统验证注册码与授权期限，验证通过才保存授权并删除旧版明文 `llm_api_key`；接口只返回 `{active,reason,exp,expCn,daysLeft,plan,activatedAt}`，绝不回显 API Key。`/api/ai/*` 统一经 `requireLicense` 门禁，未授权/过期返回 403 `{code:'LICENSE_REQUIRED', contact:{name:'吴兵',phones:[...]}}`，前端 `api.ts` 捕获后全局弹出 `LicenseRequiredModal`。
+- 系统授权（替代原大模型配置）：`settings` 表保存 `license_code / license_exp / license_plan / license_activated_at`；注册码格式 `GKL1.<iv>.<cipher>.<hmac>`（AES-256-CBC + HMAC-SHA256，Encrypt-then-MAC，载荷含 API Key、到期日、签发日、备注）。`server/license.js` 负责完整性与有效期校验，`server/licenseService.js` 每次请求实时判定有效期（到期日当天有效，过期自动停用）。用户在「设置 → 系统注册码」输入并保存后，系统验证注册码与授权期限，验证通过才保存授权并删除旧版明文 `llm_api_key`；接口只返回 `{active,reason,exp,expCn,daysLeft,plan,activatedAt}`，绝不回显 API Key。`/api/ai/*` 统一经 `requireLicense` 门禁，未授权/过期返回 403 `{code:'LICENSE_REQUIRED', contact:{name:'乐呵',phones:[...]}}`，前端 `api.ts` 捕获后全局弹出 `LicenseRequiredModal`。
 
 ### 数据备份与迁移
 - **应用内学习数据备份（推荐给用户）**：在「备份与更新」页面导出当前账号 `.json` 学习数据；重装系统并重新安装后，登录**相同试卷地区**账号并导入该文件即可恢复。备份不包含账号密码、系统授权/注册码/API Key、题库内容和原始视频文件。
@@ -249,7 +249,7 @@ pwsh -File scripts/make-update.ps1 -Version 1.4.1 -Notes "更新说明" -MinVers
    - 贵州账号：`/learn/kp-set` 的“贵州卷（新课标Ⅱ卷）怎么考”板块与教程均为贵州卷内容（无北京卷）；`/bank` 只显示贵州卷（345 题）；`/quick10` 开场→发题（第 1/10 题，09:59）→交卷结果页（得分位 + 2 条薄弱点处方）；`/flashcards` 显示 5 张卡、翻面与“记住了/没记住”；`/campaign` 三营+Boss+徽章、无横向滚动；`/weekly` 显示 10 个得分位涨跌与家长链接按钮；`/report` 含错因画像与周报/导出入口；`/export` 生成完整导出文档；`/parent/:token` 免登录只读视图正常、无侧栏。
    - 北京账号：`/question/bj2026-01` 答错后出现错因标签、**同源巩固一题**（选错提示正确答案）；点击 AI 讲解 9 秒内流式完成并被分步白板切成 5 步（下一步 1→2）；`/question/bj2025-16` 解答题显示 2 个分问输入框与 AI 阅卷按钮，AI 批改后“采用 AI 评分（9.1 分）”结果为“部分正确：拿到 9.1 / 13 分，已加入错题本”；首页“生成今日战报”弹出 Canvas 海报预览（646 KB PNG）与下载/复制/分享按钮；番茄钟面板可看到关联知识点下拉。
    - 护盾逻辑另用脚本验证：本周 5 天有效学习触发 1 张护盾，漏学昨天且护盾 >0 时自动补签（`repaired_json` 记录日期、连续天数延续）。
-   - 系统授权实测（Chrome DevTools 独立上下文）：未授权时 `/settings` 显示「系统注册码 / 未授权（仅基础功能可用）」且无「大模型配置」；`/tutor` 点击提问后弹出「需要系统注册码」，含“请联系项目作者（吴兵，13520011319、17611186113）获取注册码”；点击去设置粘贴工具生成的注册码并激活，弹出“恭喜系统授权成功！VIP（AI助学）延续至2027年06月30日”，设置卡片变为已授权且 AI 对话恢复可用；测试后恢复未授权状态并清理临时账号。
+   - 系统授权实测（Chrome DevTools 独立上下文）：未授权时 `/settings` 显示「系统注册码 / 未授权（仅基础功能可用）」且无「大模型配置」；`/tutor` 点击提问后弹出「需要系统注册码」，含“请联系项目作者（乐呵，13520011319、17611186113）获取注册码”；点击去设置粘贴工具生成的注册码并激活，弹出“恭喜系统授权成功！VIP（AI助学）延续至2027年06月30日”，设置卡片变为已授权且 AI 对话恢复可用；测试后恢复未授权状态并清理临时账号。
    - 系统授权校验实测：注册码加解密、防篡改与 Windows DPAPI 授权记录保护通过（授权工具仅由项目作者本地保管，不随仓库/安装包分发）。
    - v1.4 备份与更新实测：API 专项 16/16 通过（含未登录 401、备份不含敏感字段、跨区拒绝、损坏备份 400、同地区恢复计数一致、原账号不受影响、更新状态/检查/无新版本拒绝）；浏览器独立上下文验证 `/backup` 页面、导航入口、当前版本 v1.4.0、检查更新显示“已是最新版本 v1.4.0”、备份文件选择后弹出恢复确认预览并可取消；在线更新端到端 9/9 通过（测试副本 v1.4.0 → v1.4.1，含 SHA-256 篡改拒绝、自动重启、数据保留、旧版本备份）。
    - 截图见 `docs/screenshots/`（01–09 原有页面，10 通俗教程与图解、11 学习计划、12 番茄钟与宠物、13 登录页、14 贵州卷模考）。

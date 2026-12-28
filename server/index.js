@@ -556,7 +556,7 @@ app.post('/api/license/activate', wrap(async (req, res) => {
   const ev = evaluateLicensePayload(p);
   if (!ev.valid) {
     const msg = ev.reason === 'expired'
-      ? `该注册码已过期（有效期至${formatCnDate(p.e)}），请联系项目作者（吴兵，13520011319、17611186113）获取新的注册码`
+      ? `该注册码已过期（有效期至${formatCnDate(p.e)}），请联系项目作者（乐呵，13520011319、17611186113）获取新的注册码`
       : '注册码内容无效';
     return res.status(400).json({ error: msg });
   }

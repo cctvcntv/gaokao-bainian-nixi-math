@@ -245,7 +245,7 @@ export default function SettingsPage() {
           <div className="card-title"><BookOpen size={17} /> 使用说明</div>
           <div className="mt-2 small" style={{ lineHeight: 1.9 }}>
             <div><span className="strong">启动：</span>项目根目录执行 <span className="kbd">npm run build</span> 后 <span className="kbd">npm start</span>，浏览器打开 <span className="kbd">http://127.0.0.1:8787</span>。</div>
-            <div><span className="strong">系统授权：</span>联系项目作者吴兵（13520011319 / 17611186113）获取注册码后，在本页「系统注册码」中粘贴并激活；授权成功后解锁 AI 助教、AI 讲解、AI 阅卷、AI 变式题、AI 讲义、AI 学习规划与视频转教材，基础功能无需授权即可使用。</div>
+            <div><span className="strong">系统授权：</span>联系项目作者乐呵（13520011319 / 17611186113）获取注册码后，在本页「系统注册码」中粘贴并激活；授权成功后解锁 AI 助教、AI 讲解、AI 阅卷、AI 变式题、AI 讲义、AI 学习规划与视频转教材，基础功能无需授权即可使用。</div>
             <div><span className="strong">每日闭环：</span>间隔复习 → 核心精学（零基础通俗教程 + 图解 + 系统讲义 + 入门三题）→ 变式闯关 → 每日真题；每步都有即时反馈、掌握度变化与 XP。</div>
             <div><span className="strong">学习计划与番茄钟：</span>「学习计划」可一键生成 7 天模板或让 AI 规划，支持勾选/顺延/增删；右下角小π是 25 分钟番茄钟 + 陪学宠物，专注时长就是宠物成长值。</div>
             <div><span className="strong">增分解锁：</span>基础池掌握度 ≥72% 或预估分 ≥90 解锁中档进阶池；中档池 ≥55% 或预估分 ≥120 解锁清北冲刺池。</div>

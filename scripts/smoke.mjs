@@ -150,7 +150,7 @@ for (const k of ['license_code', 'license_exp', 'license_plan', 'license_activat
 const lic0 = await get('/api/settings');
 ok(lic0.j.license?.active === false && lic0.j.license?.reason === 'missing' && lic0.j.hasKey === undefined && lic0.j.keyMasked === undefined, '未授权状态：设置接口返回 license=false 且不泄露 API Key', JSON.stringify(lic0.j.license));
 const aiBlocked = await post('/api/ai/test', {});
-ok(aiBlocked.status === 403 && aiBlocked.j.code === 'LICENSE_REQUIRED' && /吴兵/.test(aiBlocked.j.error || '') && /13520011319/.test(aiBlocked.j.error || '') && /17611186113/.test(aiBlocked.j.error || ''), '未授权时 AI 接口被 403 拦截并提示联系作者', aiBlocked.j.error);
+ok(aiBlocked.status === 403 && aiBlocked.j.code === 'LICENSE_REQUIRED' && /乐呵/.test(aiBlocked.j.error || '') && /13520011319/.test(aiBlocked.j.error || '') && /17611186113/.test(aiBlocked.j.error || ''), '未授权时 AI 接口被 403 拦截并提示联系作者', aiBlocked.j.error);
 const basicOk = await get('/api/today');
 ok(basicOk.status === 200, '未授权时基础学习功能仍可正常访问');
 const badAct = await post('/api/license/activate', { code: 'GKL1.bad.code.mac' });
