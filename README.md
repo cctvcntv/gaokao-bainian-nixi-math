@@ -21,6 +21,15 @@
 > **GitHub 仓库**：https://github.com/cctvcntv/gaokao-bainian-nixi-math  
 > **在线更新源**：`https://github.com/cctvcntv/gaokao-bainian-nixi-math/releases/latest/download/manifest.json`（已写入 `data/update-config.json`；新版本发布到 GitHub Releases 并上传 `manifest.json` + 更新包 zip 后，客户端点击「检查更新」即可获取）
 
+## 开源授权协议（禁止商业用途）
+
+本项目采用 **PolyForm Noncommercial License 1.0.0**（非商业许可协议），详见 [LICENSE](LICENSE)。
+
+- **允许**：个人学习、研究、实验、教学等非商业目的的使用、复制、修改与分发（须保留 LICENSE 与版权声明）。
+- **禁止**：任何形式的商业用途，包括但不限于销售本项目或修改版本、付费课程/付费培训/付费辅导、作为商业产品或服务的一部分、企业内部营利性使用、基于本项目提供收费服务等。
+- **商业授权**：如需商业使用，必须事先取得版权所有者 **吴兵** 的书面授权（电话：13520011319 / 17611186113）。
+- 说明：由于限制商业用途，本协议属于「开放源码、非商业使用（source-available / noncommercial）」许可，不属于 OSI 严格定义的开源许可。
+
 <details>
 <summary><strong>版本更新记录（v1.1 – v1.5）</strong></summary>
 
