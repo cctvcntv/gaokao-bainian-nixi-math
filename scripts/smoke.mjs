@@ -483,7 +483,7 @@ ok(brSave.status === 200 && brSave.j.progress?.completed === true && brList2.j.s
 
 console.log('== 学习数据备份与在线更新 ==');
 const healthVer = await get('/api/health');
-ok(healthVer.j.version === '1.5.0', '健康检查返回应用版本号 v1.5.0', healthVer.j.version);
+ok(healthVer.j.version === '1.5.1', '健康检查返回应用版本号 v1.5.1', healthVer.j.version);
 const unauthBackup = await rawGet('/api/backup/export');
 ok(unauthBackup.status === 401, '未登录不能导出学习数据备份（401）');
 const bkStamp = Date.now().toString(36).slice(-5);
@@ -522,8 +522,8 @@ ok(bkBad.status === 400, '非法备份文件被拒绝（400）');
 const upStatus = await get('/api/update/status');
 const upCheck = await get('/api/update/check');
 const upApply = await post('/api/update/apply', {});
-ok(upStatus.status === 200 && upStatus.j.currentVersion === '1.5.0' && !!upStatus.j.config?.manifestUrl, '在线更新状态返回当前版本与更新源', `v${upStatus.j.currentVersion}`);
-ok(upCheck.status === 200 && upCheck.j.currentVersion === '1.5.0' && upCheck.j.hasUpdate === false && typeof upCheck.j.latestVersion === 'string', '检查更新：当前版本已不低于更新源版本（已是最新）');
+ok(upStatus.status === 200 && upStatus.j.currentVersion === '1.5.1' && !!upStatus.j.config?.manifestUrl, '在线更新状态返回当前版本与更新源', `v${upStatus.j.currentVersion}`);
+ok(upCheck.status === 200 && upCheck.j.currentVersion === '1.5.1' && upCheck.j.hasUpdate === false && typeof upCheck.j.latestVersion === 'string', '检查更新：当前版本已不低于更新源版本（已是最新）');
 ok(upApply.status === 400 && /最新版本/.test(upApply.j.error || ''), '无新版本时拒绝应用更新，程序文件不变');
 COOKIE = studentCookie;
 
